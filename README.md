@@ -1168,15 +1168,11 @@ This is not a notebook prototype. AetherCV is a deployed-style research assistan
 
 ## Resume Summary
 
-> Copy-ready for technical resumes and LinkedIn project sections.
-
 Built **AetherCV** — a production-grade Graph-RAG research engine for computer vision literature. The system integrates semantic routing with OOD rejection, hybrid FAISS/BM25 retrieval with RRF fusion, cross-encoder reranking, BFS-based graph expansion over citation and semantic graphs, and grounded answer synthesis across 12,288 indexed chunks from 238 papers. Infrastructure includes seven Redis cache layers (exact + semantic), Prometheus/Grafana observability, MLflow experiment tracking, RAGAS evaluation (0.94 context recall, 0% hallucination), JWT-authenticated FastAPI backend, and full Docker Compose deployment with Nginx. Optimized for CPU-only inference with lazy model loading, adaptive latency budgeting, and cache-first serving architecture.
 
 ---
 
 ## GitHub Topics
-
-> Add these as repository topics when publishing for maximum search and ATS discoverability.
 
 ```
 rag  graph-rag  retrieval-augmented-generation  fastapi  computer-vision
