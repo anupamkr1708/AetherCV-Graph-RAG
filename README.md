@@ -409,16 +409,20 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-    API[FastAPI] --> Middleware[Prometheus Middleware]
-    Middleware --> Metrics[/metrics]
+    API[FastAPI API] --> Middleware[Prometheus Middleware]
+    Middleware --> Metrics[Metrics Endpoint]
+
     Agent[Agent Pipeline] --> Hooks[Instrumentation Hooks]
-    Retrieval[Retrieval] --> Hooks
+    Retrieval[Retrieval Pipeline] --> Hooks
     Cache[Redis Cache] --> Hooks
     LLM[Groq LLM Calls] --> Hooks
+
     Hooks --> Metrics
+
     Metrics --> Prometheus[Prometheus]
     Prometheus --> Grafana[Grafana Dashboards]
-    Evaluation[Fast Metrics + RAGAS] --> MLflow[MLflow Tracking]
+
+    Evaluation[Evaluation Pipeline] --> MLflow[MLflow Tracking]
 ```
 
 <details>
