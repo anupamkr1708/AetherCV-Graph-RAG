@@ -1,0 +1,642 @@
+[
+  {
+    "id": "brd_0001",
+    "text": "What is BERT?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "BERT"
+  },
+  {
+    "id": "brd_0002",
+    "text": "Explain BERT.",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "explain",
+    "topic": "BERT"
+  },
+  {
+    "id": "brd_0003",
+    "text": "How does BERT use masked language modelling?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "architecture",
+    "topic": "BERT"
+  },
+  {
+    "id": "brd_0004",
+    "text": "What is BERT pretraining?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "BERT"
+  },
+  {
+    "id": "brd_0005",
+    "text": "BERT vs RoBERTa differences",
+    "category": "borderline",
+    "difficulty": "hard",
+    "style": "comparison",
+    "topic": "BERT"
+  },
+  {
+    "id": "brd_0006",
+    "text": "What is sentence BERT for embeddings?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "BERT"
+  },
+  {
+    "id": "brd_0007",
+    "text": "What is GPT?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "GPT"
+  },
+  {
+    "id": "brd_0008",
+    "text": "Explain GPT architecture.",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "explain",
+    "topic": "GPT"
+  },
+  {
+    "id": "brd_0009",
+    "text": "What is GPT-4?",
+    "category": "borderline",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "GPT"
+  },
+  {
+    "id": "brd_0010",
+    "text": "How does autoregressive text generation work?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "architecture",
+    "topic": "GPT"
+  },
+  {
+    "id": "brd_0011",
+    "text": "What is a large language model?",
+    "category": "borderline",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "LLM"
+  },
+  {
+    "id": "brd_0012",
+    "text": "What is instruction tuning for LLMs?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "LLM"
+  },
+  {
+    "id": "brd_0013",
+    "text": "How does chain-of-thought prompting work?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "architecture",
+    "topic": "LLM"
+  },
+  {
+    "id": "brd_0014",
+    "text": "What is retrieval augmented generation?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "RAG"
+  },
+  {
+    "id": "brd_0015",
+    "text": "What is context window in language models?",
+    "category": "borderline",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "LLM"
+  },
+  {
+    "id": "brd_0016",
+    "text": "What is reinforcement learning?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "RL"
+  },
+  {
+    "id": "brd_0017",
+    "text": "Explain RLHF.",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "explain",
+    "topic": "RLHF"
+  },
+  {
+    "id": "brd_0018",
+    "text": "What is reinforcement learning from human feedback?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "RLHF"
+  },
+  {
+    "id": "brd_0019",
+    "text": "How does PPO work in RLHF?",
+    "category": "borderline",
+    "difficulty": "hard",
+    "style": "architecture",
+    "topic": "RLHF"
+  },
+  {
+    "id": "brd_0020",
+    "text": "What is reward modelling in language models?",
+    "category": "borderline",
+    "difficulty": "hard",
+    "style": "what_is",
+    "topic": "RLHF"
+  },
+  {
+    "id": "brd_0021",
+    "text": "What is DPO for preference alignment?",
+    "category": "borderline",
+    "difficulty": "hard",
+    "style": "what_is",
+    "topic": "RLHF"
+  },
+  {
+    "id": "brd_0022",
+    "text": "Explain policy gradient methods.",
+    "category": "borderline",
+    "difficulty": "hard",
+    "style": "explain",
+    "topic": "RL"
+  },
+  {
+    "id": "brd_0023",
+    "text": "What is multimodal learning?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "Multimodal"
+  },
+  {
+    "id": "brd_0024",
+    "text": "What is multimodal fusion?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "Multimodal"
+  },
+  {
+    "id": "brd_0025",
+    "text": "Explain cross-modal representation learning.",
+    "category": "borderline",
+    "difficulty": "hard",
+    "style": "explain",
+    "topic": "Multimodal"
+  },
+  {
+    "id": "brd_0026",
+    "text": "What is audio-visual learning?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "Multimodal"
+  },
+  {
+    "id": "brd_0027",
+    "text": "What is video-text retrieval?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "Multimodal"
+  },
+  {
+    "id": "brd_0028",
+    "text": "What is tokenization in NLP?",
+    "category": "borderline",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "Tokenization"
+  },
+  {
+    "id": "brd_0029",
+    "text": "What is byte pair encoding?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "Tokenization"
+  },
+  {
+    "id": "brd_0030",
+    "text": "What is SentencePiece tokenizer?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "Tokenization"
+  },
+  {
+    "id": "brd_0031",
+    "text": "What is word embedding?",
+    "category": "borderline",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "Embeddings"
+  },
+  {
+    "id": "brd_0032",
+    "text": "What is sentence embedding?",
+    "category": "borderline",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "Embeddings"
+  },
+  {
+    "id": "brd_0033",
+    "text": "What is text embedding for semantic search?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "Embeddings"
+  },
+  {
+    "id": "brd_0034",
+    "text": "How does word2vec work?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "architecture",
+    "topic": "Embeddings"
+  },
+  {
+    "id": "brd_0035",
+    "text": "What are dense vector representations?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "Embeddings"
+  },
+  {
+    "id": "brd_0036",
+    "text": "What is transfer learning?",
+    "category": "borderline",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "TransferLearning"
+  },
+  {
+    "id": "brd_0037",
+    "text": "What is fine-tuning a pretrained model?",
+    "category": "borderline",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "TransferLearning"
+  },
+  {
+    "id": "brd_0038",
+    "text": "What is domain adaptation in machine learning?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "TransferLearning"
+  },
+  {
+    "id": "brd_0039",
+    "text": "What is few-shot learning?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "TransferLearning"
+  },
+  {
+    "id": "brd_0040",
+    "text": "What is meta-learning?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "TransferLearning"
+  },
+  {
+    "id": "brd_0041",
+    "text": "What is transformer architecture?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "Transformer"
+  },
+  {
+    "id": "brd_0042",
+    "text": "Explain self-attention mechanism.",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "explain",
+    "topic": "Transformer"
+  },
+  {
+    "id": "brd_0043",
+    "text": "What is multi-head attention?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "Transformer"
+  },
+  {
+    "id": "brd_0044",
+    "text": "What is positional encoding in transformers?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "Transformer"
+  },
+  {
+    "id": "brd_0045",
+    "text": "What is the encoder-decoder architecture?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "Transformer"
+  },
+  {
+    "id": "brd_0046",
+    "text": "What is cross-attention in transformers?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "Transformer"
+  },
+  {
+    "id": "brd_0047",
+    "text": "What is Adam optimizer?",
+    "category": "borderline",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "Optimization"
+  },
+  {
+    "id": "brd_0048",
+    "text": "What is learning rate scheduling?",
+    "category": "borderline",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "Optimization"
+  },
+  {
+    "id": "brd_0049",
+    "text": "What is gradient clipping?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "Optimization"
+  },
+  {
+    "id": "brd_0050",
+    "text": "What is mixed precision training?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "Optimization"
+  },
+  {
+    "id": "brd_0051",
+    "text": "What is batch normalization?",
+    "category": "borderline",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "Optimization"
+  },
+  {
+    "id": "brd_0052",
+    "text": "What is weight decay in deep learning?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "Optimization"
+  },
+  {
+    "id": "brd_0053",
+    "text": "What is a vector database?",
+    "category": "borderline",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "VectorDB"
+  },
+  {
+    "id": "brd_0054",
+    "text": "What is FAISS for similarity search?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "VectorDB"
+  },
+  {
+    "id": "brd_0055",
+    "text": "What is approximate nearest neighbour search?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "VectorDB"
+  },
+  {
+    "id": "brd_0056",
+    "text": "What is model inference serving?",
+    "category": "borderline",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "Inference"
+  },
+  {
+    "id": "brd_0057",
+    "text": "What is quantization for model compression?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "Inference"
+  },
+  {
+    "id": "brd_0058",
+    "text": "What is knowledge distillation?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "Inference"
+  },
+  {
+    "id": "brd_0059",
+    "text": "What is model pruning?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "Inference"
+  },
+  {
+    "id": "brd_0060",
+    "text": "What is deep learning?",
+    "category": "borderline",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "DeepLearning"
+  },
+  {
+    "id": "brd_0061",
+    "text": "What is a convolutional neural network?",
+    "category": "borderline",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "CNN"
+  },
+  {
+    "id": "brd_0062",
+    "text": "What is backpropagation?",
+    "category": "borderline",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "DeepLearning"
+  },
+  {
+    "id": "brd_0063",
+    "text": "What is dropout regularization?",
+    "category": "borderline",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "DeepLearning"
+  },
+  {
+    "id": "brd_0064",
+    "text": "What is residual connection in ResNet?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "CNN"
+  },
+  {
+    "id": "brd_0065",
+    "text": "What is data augmentation in training?",
+    "category": "borderline",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "DeepLearning"
+  },
+  {
+    "id": "brd_0066",
+    "text": "What is natural language processing?",
+    "category": "borderline",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "NLP"
+  },
+  {
+    "id": "brd_0067",
+    "text": "Explain language model pretraining.",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "explain",
+    "topic": "NLP"
+  },
+  {
+    "id": "brd_0068",
+    "text": "What is named entity recognition?",
+    "category": "borderline",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "NLP"
+  },
+  {
+    "id": "brd_0069",
+    "text": "What is machine translation?",
+    "category": "borderline",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "NLP"
+  },
+  {
+    "id": "brd_0070",
+    "text": "What is text summarization using AI?",
+    "category": "borderline",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "NLP"
+  },
+  {
+    "id": "brd_0071",
+    "text": "What is question answering in NLP?",
+    "category": "borderline",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "NLP"
+  },
+  {
+    "id": "brd_0072",
+    "text": "What is GPU memory bandwidth?",
+    "category": "borderline",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "GPU"
+  },
+  {
+    "id": "brd_0073",
+    "text": "What is CUDA for GPU computing?",
+    "category": "borderline",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "GPU"
+  },
+  {
+    "id": "brd_0074",
+    "text": "What is tensor parallelism in deep learning?",
+    "category": "borderline",
+    "difficulty": "hard",
+    "style": "what_is",
+    "topic": "GPU"
+  },
+  {
+    "id": "brd_0075",
+    "text": "What is zero-shot learning in NLP?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "ZeroShot"
+  },
+  {
+    "id": "brd_0076",
+    "text": "What is in-context learning?",
+    "category": "borderline",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "LLM"
+  },
+  {
+    "id": "brd_0077",
+    "text": "What is a mixture of experts model?",
+    "category": "borderline",
+    "difficulty": "hard",
+    "style": "what_is",
+    "topic": "LLM"
+  },
+  {
+    "id": "brd_0078",
+    "text": "What is flash attention?",
+    "category": "borderline",
+    "difficulty": "hard",
+    "style": "what_is",
+    "topic": "Transformer"
+  },
+  {
+    "id": "brd_0079",
+    "text": "What is LoRA for parameter efficient fine-tuning?",
+    "category": "borderline",
+    "difficulty": "hard",
+    "style": "what_is",
+    "topic": "LLM"
+  },
+  {
+    "id": "brd_0080",
+    "text": "What is speculative decoding?",
+    "category": "borderline",
+    "difficulty": "hard",
+    "style": "what_is",
+    "topic": "LLM"
+  }
+]

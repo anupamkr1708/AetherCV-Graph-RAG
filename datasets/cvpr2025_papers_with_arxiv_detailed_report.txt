@@ -1,0 +1,2839 @@
+CVPR 2025 arXiv Link Extraction Report
+======================================================================
+
+Total papers: 940
+With arXiv: 725
+Coverage: 77.1%
+
+METHODOLOGY:
+----------------------------------------------------------------------
+1. arXiv API search with fuzzy title matching (threshold: 70%)
+2. Project page scraping with BeautifulSoup
+3. Multiple regex patterns for arXiv detection
+4. Search up to 15 results per paper
+
+PAPERS WITH ARXIV LINKS:
+----------------------------------------------------------------------
+BiM-VFI: Bidirectional Motion Field-Guided Frame Interpolation for Video with Non-uniform Motions
+  → https://arxiv.org/abs/2412.11365
+
+HumanMM: Global Human Motion Recovery from Multi-shot Videos
+  → https://arxiv.org/abs/2503.07597
+
+VideoScene: Distilling Video Diffusion Model to Generate 3D Scenes in One Step
+  → https://arxiv.org/abs/2504.01956
+
+MINIMA: Modality Invariant Image Matching
+  → https://arxiv.org/abs/2412.19412
+
+Causal Composition Diffusion Model for Closed-loop Traffic Generation
+  → https://arxiv.org/abs/2412.17920
+
+BADGR: Bundle Adjustment Diffusion Conditioned by Gradients for Wide-Baseline Floor Plan Reconstruction
+  → https://arxiv.org/abs/2503.19340
+
+Scaling Mesh Generation via Compressive Tokenization
+  → https://arxiv.org/abs/2411.07025
+
+RipVIS: Rip Currents Video Instance Segmentation Benchmark for Beach Monitoring and Safety
+  → https://arxiv.org/abs/2504.01128
+
+MirrorVerse: Pushing Diffusion Models to Realistically Reflect the World
+  → https://arxiv.org/abs/2504.15397
+
+GigaHands: A Massive Annotated Dataset of Bimanual Hand Activities
+  → https://arxiv.org/abs/2412.04244
+
+Self-Supervised Spatial Correspondence Across Modalities
+  → https://arxiv.org/abs/2506.03148
+
+Mind the Gap: Confidence Discrepancy Can Guide Federated Semi-Supervised Learning Across Pseudo-Mismatch
+  → https://arxiv.org/abs/2503.13227
+
+Perceptually Accurate 3D Talking Head Generation: New Definitions, Speech-Mesh Representation, and Evaluation Metrics
+  → https://arxiv.org/abs/2503.20308
+
+Re-HOLD: Video Hand Object Interaction Reenactment via adaptive Layout-instructed Diffusion Model
+  → https://arxiv.org/abs/2503.16942
+
+SATA: Spatial Autocorrelation Token Analysis for Enhancing the Robustness of Vision Transformers
+  → https://arxiv.org/abs/2409.19850
+
+Spiking Transformer with Spatial-Temporal Attention
+  → https://arxiv.org/abs/2409.19764
+
+Geometric Knowledge-Guided Localized Global Distribution Alignment for Federated Learning
+  → https://arxiv.org/abs/2503.06457
+
+Unveiling the Mist over 3D Vision-Language Understanding: Object-centric Evaluation with Chain-of-Analysis
+  → https://arxiv.org/abs/2503.22420
+
+3D Convex Splatting: Radiance Field Rendering with 3D Smooth Convexes
+  → https://arxiv.org/abs/2411.14974
+
+Towards More General Video-based Deepfake Detection through Facial Component Guided Adaptation for Foundation Model
+  → https://arxiv.org/abs/2404.05583
+
+Reversible Decoupling Network for Single Image Reflection Removal
+  → https://arxiv.org/abs/2410.08063
+
+WF-VAE: Enhancing Video VAE by Wavelet-Driven Energy Flow for Latent Video Diffusion Model
+  → https://arxiv.org/abs/2411.17459
+
+MIMO: Controllable Character Video Synthesis with Spatial Decomposed Modeling
+  → https://arxiv.org/abs/2409.16160
+
+SymDPO: Boosting In-Context Learning of Large Multimodal Models with Symbol Demonstration Direct Preference Optimization
+  → https://arxiv.org/abs/2411.11909
+
+Birth and Death of a Rose
+  → https://arxiv.org/abs/2412.05278
+
+REWIND: Real-Time Egocentric Whole-Body Motion Diffusion with Exemplar-Based Identity Conditioning
+  → https://arxiv.org/abs/2504.04956
+
+Tiled Diffusion
+  → https://arxiv.org/abs/2412.15185
+
+Gaussian Eigen Models for Human Heads
+  → https://arxiv.org/abs/2407.04545
+
+FastVLM: Efficient Vision Encoding for Vision Language Models
+  → https://arxiv.org/abs/2412.13303
+
+CATANet: Efficient Content-Aware Token Aggregation for Lightweight Image Super-Resolution
+  → https://arxiv.org/abs/2503.06896
+
+Gradient-Guided Annealing for Domain Generalization
+  → https://arxiv.org/abs/2502.20162
+
+End-to-End HOI Reconstruction Transformer with Graph-based Encoding
+  → https://arxiv.org/abs/2503.06012
+
+PhysicsGen: Can Generative Models Learn from Images to Predict Complex Physical Relations?
+  → https://arxiv.org/abs/2503.05333
+
+Leveraging Perturbation Robustness to Enhance Out-of-Distribution Detection
+  → https://arxiv.org/abs/2503.18784
+
+Neural Motion Simulator Pushing the Limit of World Models in Reinforcement Learning
+  → https://arxiv.org/abs/2504.07095
+
+LLMDet: Learning Strong Open-Vocabulary Object Detectors under the Supervision of Large Language Models
+  → https://arxiv.org/abs/2501.18954
+
+UPME: An Unsupervised Peer Review Framework for Multimodal Large Language Model Evaluation
+  → https://arxiv.org/abs/2503.14941
+
+MLVU: Benchmarking Multi-task Long Video Understanding
+  → https://arxiv.org/abs/2406.04264
+
+TopoCellGen: Generating Histopathology Cell Topology with a Diffusion Model
+  → https://arxiv.org/abs/2412.06011
+
+CoMapGS: Covisibility Map-based Gaussian Splatting for Sparse Novel View Synthesis
+  → https://arxiv.org/abs/2503.20998
+
+Believing is Seeing: Unobserved Object Detection using Generative Models
+  → https://arxiv.org/abs/2410.05869
+
+PBR-NeRF: Inverse Rendering with Physics-Based Neural Fields
+  → https://arxiv.org/abs/2412.09680
+
+Stretching Each Dollar: Diffusion Training from Scratch on a Micro-Budget
+  → https://arxiv.org/abs/2407.15811
+
+Vision-Language Model IP Protection via Prompt-based Learning
+  → https://arxiv.org/abs/2503.02393
+
+DiTASK: Multi-Task Fine-Tuning with Diffeomorphic Transformations
+  → https://arxiv.org/abs/2502.06029
+
+Using Powerful Prior Knowledge of Diffusion Model in Deep Unfolding Networks for Image Compressive Sensing
+  → https://arxiv.org/abs/2503.08429
+
+Spatiotemporal Skip Guidance for Enhanced Video Diffusion Sampling
+  → https://arxiv.org/abs/2411.18664
+
+SAR3D: Autoregressive 3D Object Generation and Understanding via Multi-scale 3D VQVAE
+  → https://arxiv.org/abs/2411.16856
+
+Self-Evolving Visual Concept Library using Vision-Language Critics
+  → https://arxiv.org/abs/2504.00185
+
+Diffusion-4K: Ultra-High-Resolution Image Synthesis with Latent Diffusion Models
+  → https://arxiv.org/abs/2503.18352
+
+Image Generation Diversity Issues and How to Tame Them
+  → https://arxiv.org/abs/1706.08500
+
+Critic-V: VLM Critics Help Catch VLM Errors in Multimodal Reasoning
+  → https://arxiv.org/abs/2411.18203
+
+Parametric Point Cloud Completion for Polygonal Surface Reconstruction
+  → https://arxiv.org/abs/2503.08363
+
+LookingGlass: Generative Anamorphoses via Laplacian Pyramid Warping
+  → https://arxiv.org/abs/2504.08902
+
+Paint by Inpaint: Learning to Add Image Objects by Removing Them First
+  → https://arxiv.org/abs/2404.18212
+
+AnomalyNCD: Towards Novel Anomaly Class Discovery in Industrial Scenarios
+  → https://arxiv.org/abs/2410.14379
+
+Synthetic Prior for Few-Shot Drivable Head Avatar Inversion
+  → https://arxiv.org/abs/2501.06903
+
+Nonisotropic Gaussian Diffusion for Realistic 3D Human Motion Prediction
+  → https://arxiv.org/abs/2501.06035
+
+LookCloser: Frequency-aware Radiance Field for Tiny-Detail Scene
+  → https://arxiv.org/abs/2503.18513
+
+Mamba as a Bridge: Where Vision Foundation Models Meet Vision Language Models for Domain-Generalized Semantic Segmentation
+  → https://arxiv.org/abs/2504.03193
+
+ProAPO: Progressively Automatic Prompt Optimization for Visual Classification
+  → https://arxiv.org/abs/2502.19844
+
+ShapeWords: Guiding Text-to-Image Synthesis with 3D Shape-Aware Prompts
+  → https://arxiv.org/abs/2412.02912
+
+4Deform: Neural Surface Deformation for Robust Shape Interpolation
+  → https://arxiv.org/abs/2502.20208
+
+Interpreting Object-level Foundation Models via Visual Precision Search
+  → https://arxiv.org/abs/2411.16198
+
+Dyn-HaMR: Recovering 4D Interacting Hand Motion from a Dynamic Camera
+  → https://arxiv.org/abs/2412.12861
+
+MergeVQ: A Unified Framework for Visual Generation and Representation with Disentangled Token Merging and Quantization
+  → https://arxiv.org/abs/2504.00999
+
+A Data-Centric Revisit of Pre-Trained Vision Models for Robot Learning
+  → https://arxiv.org/abs/2503.06960
+
+BioX-CPath: Biologically-driven Explainable Diagnostics for Multistain IHC Computational Pathology
+  → https://arxiv.org/abs/2503.20880
+
+Seeing the Abstract: Translating the Abstract Language for Vision Language Models
+  → https://arxiv.org/abs/2505.03242
+
+Reference-Based 3D-Aware Image Editing with Triplanes
+  → https://arxiv.org/abs/2404.03632
+
+Decompositional Neural Scene Reconstruction with Generative Diffusion Prior
+  → https://arxiv.org/abs/2503.14830
+
+Speedy-Splat: Fast 3D Gaussian Splatting with Sparse Pixels and Sparse Primitives
+  → https://arxiv.org/abs/2412.00578
+
+SuperPC: A Single Diffusion Model for Point Cloud Completion, Upsampling, Denoising, and Colorization
+  → https://arxiv.org/abs/2503.14558
+
+SyncVP: Joint Diffusion for Synchronous Multi-Modal Video Prediction
+  → https://arxiv.org/abs/2104.09125
+
+STPro: Spatial and Temporal Progressive Learning for Weakly Supervised Spatio-Temporal Grounding
+  → https://arxiv.org/abs/2501.17053
+
+SALOVA: Segment-Augmented Long Video Assistant for Targeted Retrieval and Routing in Long-Form Video Analysis
+  → https://arxiv.org/abs/2411.16173
+
+Good, Cheap, and Fast: Overfitted Image Compression with Wasserstein Distortion
+  → https://arxiv.org/abs/2310.03629
+
+UNOPose: Unseen Object Pose Estimation with an Unposed RGB-D Reference Image
+  → https://arxiv.org/abs/2411.16106
+
+Spotting the Unexpected (STU): A 3D LiDAR Dataset for Anomaly Segmentation in Autonomous Driving
+  → https://arxiv.org/abs/2505.02148
+
+Is `Right' Right? Enhancing Object Orientation Understanding in Multimodal Large Language Models through Egocentric Instruction Tuning
+  → https://arxiv.org/abs/2411.16761
+
+GCC: Generative Color Constancy via Diffusing a Color Checker
+  → https://arxiv.org/abs/2502.17435
+
+Luminance-GS: Adapting 3D Gaussian Splatting to Challenging Lighting Conditions with View-Adaptive Curve Adjustment
+  → https://arxiv.org/abs/2504.01503
+
+Pathways on the Image Manifold: Image Editing via Video Generation
+  → https://arxiv.org/abs/2411.16819
+
+Unveiling Visual Perception in Language Models: An Attention Head Analysis Approach
+  → https://arxiv.org/abs/2412.18108
+
+SemanticDraw: Towards Real-Time Interactive Content Creation from Image Diffusion Models
+  → https://arxiv.org/abs/2403.09055
+
+Crab: A Unified Audio-Visual Scene Understanding Model with Explicit Cooperation
+  → https://arxiv.org/abs/2503.13068
+
+Silent Branding Attack: Trigger-free Data Poisoning Attack on Text-to-Image Diffusion Models
+  → https://arxiv.org/abs/2503.09669
+
+AutoLUT: LUT-Based Image Super-Resolution with Automatic Sampling and Adaptive Residual Learning
+  → https://arxiv.org/abs/2503.01565
+
+BlobGEN-Vid: Compositional Text-to-Video Generation with Blob Video Representations
+  → https://arxiv.org/abs/2501.07647
+
+Zero-Shot Image Restoration Using Few-Step Guidance of Consistency Models (and Beyond)
+  → https://arxiv.org/abs/2412.20596
+
+LidarGait++: Learning Local Features and Size Awareness from LiDAR Point Clouds for 3D Gait Recognition
+  → https://arxiv.org/abs/2104.09125
+
+FALCON: Fairness Learning via Contrastive Attention Approach to Continual Semantic Scene Understanding
+  → https://arxiv.org/abs/2311.15965
+
+Localizing Events in Videos with Multimodal Queries
+  → https://arxiv.org/abs/2406.10079
+
+Structured 3D Latents for Scalable and Versatile 3D Generation
+  → https://arxiv.org/abs/2412.01506
+
+MAGiC-SLAM: Multi-Agent Gaussian Globally Consistent SLAM
+  → https://arxiv.org/abs/2411.16785
+
+DyMO: Training-Free Diffusion Model Alignment with Dynamic Multi-Objective Scheduling
+  → https://arxiv.org/abs/2412.00759
+
+HiMoR: Monocular Deformable Gaussian Reconstruction with Hierarchical Motion Representation
+  → https://arxiv.org/abs/2504.06210
+
+ProbPose: A Probabilistic Approach to 2D Human Pose Estimation
+  → https://arxiv.org/abs/2412.02254
+
+EfficientViM: Efficient Vision Mamba with Hidden State Mixer based State Space Duality
+  → https://arxiv.org/abs/2411.15241
+
+Exploring Timeline Control for Facial Motion Generation
+  → https://arxiv.org/abs/2505.20861
+
+PolarFree: Polarization-based Reflection-Free Imaging
+  → https://arxiv.org/abs/2503.18055
+
+H-MoRe: Learning Human-centric Motion Representation for Action Analysis
+  → https://arxiv.org/abs/2504.10676
+
+VidBot: Learning Generalizable 3D Actions from In-the-Wild 2D Human Videos for Zero-Shot Robotic Manipulation
+  → https://arxiv.org/abs/2503.07135
+
+TIMotion: Temporal and Interactive Framework for Efficient Human-Human Motion Generation
+  → https://arxiv.org/abs/2408.17135
+
+SelfSplat: Pose-Free and 3D Prior-Free Generalizable 3D Gaussian Splatting
+  → https://arxiv.org/abs/2411.17190
+
+EmotiveTalk: Expressive Talking Head Generation through Audio Information Decoupling and Emotional Video Diffusion
+  → https://arxiv.org/abs/2411.16726
+
+Temporal Alignment-Free Video Matching for Few-shot Action Recognition
+  → https://arxiv.org/abs/2504.05956
+
+OSLoPrompt: Bridging Low-Supervision Challenges and Open-Set Domain Generalization in CLIP
+  → https://arxiv.org/abs/2503.16106
+
+Interactive Medical Image Segmentation: A Benchmark Dataset and Baseline
+  → https://arxiv.org/abs/2411.12814
+
+Magma: A Foundation Model for Multimodal AI Agents
+  → https://arxiv.org/abs/2406.00439
+
+AutoSSVH: Exploring Automated Frame Sampling for Efficient Self-Supervised Video Hashing
+  → https://arxiv.org/abs/2504.03587
+
+Augmenting Multimodal LLMs with Self-Reflective Tokens for Knowledge-based Visual Question Answering
+  → https://arxiv.org/abs/2411.16863
+
+EMOVA: Empowering Language Models to See, Hear and Speak with Vivid Emotions
+  → https://arxiv.org/abs/2409.18042
+
+Assessing and Learning Alignment of Unimodal Vision and Language Models
+  → https://arxiv.org/abs/2412.04616
+
+SMILE: Infusing Spatial and Motion Semantics in Masked Video Learning
+  → https://arxiv.org/abs/2504.00527
+
+CRISP: Object Pose and Shape Estimation with Test-Time Adaptation
+  → https://arxiv.org/abs/2412.01052
+
+Track4Gen: Teaching Video Diffusion Models to Track Points Improves Video Generation
+  → https://arxiv.org/abs/2412.06016
+
+Mask^2DiT: Dual Mask-based Diffusion Transformer for Multi-Scene Long Video Generation
+  → https://arxiv.org/abs/2503.19881
+
+SAT-HMR: Real-Time Multi-Person 3D Mesh Estimation via Scale-Adaptive Tokens
+  → https://arxiv.org/abs/2411.19824
+
+UniK3D: Universal Camera Monocular 3D Estimation
+  → https://arxiv.org/abs/2503.16591
+
+PersonaBooth: Personalized Text-to-Motion Generation
+  → https://arxiv.org/abs/2503.07390
+
+Benchmarking Object Detectors under Real-World Distribution Shifts in Satellite Imagery
+  → https://arxiv.org/abs/2503.19202
+
+CoLLM: A Large Language Model for Composed Image Retrieval
+  → https://arxiv.org/abs/2503.19910
+
+HyperNVD: Accelerating Neural Video Decomposition via Hypernetworks
+  → https://arxiv.org/abs/2503.17276
+
+Masked Point-Entity Contrast for Open-Vocabulary 3D Scene Understanding
+  → https://arxiv.org/abs/2504.19500
+
+GLane3D: Detecting Lanes with Graph of 3D Keypoints
+  → https://arxiv.org/abs/2503.23882
+
+MotionPro: A Precise Motion Controller for Image-to-Video Generation
+  → https://arxiv.org/abs/2505.20287
+
+Sparse Voxels Rasterization: Real-time High-fidelity Radiance Field Rendering
+  → https://arxiv.org/abs/2412.04459
+
+SGFormer: Satellite-Ground Fusion for 3D Semantic Scene Completion
+  → https://arxiv.org/abs/2503.16825
+
+MARVEL-40M+: Multi-Level Visual Elaboration for High-Fidelity Text-to-3D Content Creation
+  → https://arxiv.org/abs/2405.03660
+
+Community Forensics: Using Thousands of Generators to Train Fake Image Detectors
+  → https://arxiv.org/abs/2411.04125
+
+VideoGuide: Improving Video Diffusion Models without Training Through a Teacher's Guide
+  → https://arxiv.org/abs/2410.04364
+
+Improving Transferable Targeted Attacks with Feature Tuning Mixup
+  → https://arxiv.org/abs/2411.15553
+
+Subnet-Aware Dynamic Supernet Training for Neural Architecture Search
+  → https://arxiv.org/abs/2503.10740
+
+Towards Zero-Shot Anomaly Detection and Reasoning with Multimodal Large Language Models
+  → https://arxiv.org/abs/2502.07601
+
+Video-Guided Foley Sound Generation with Multimodal Controls
+  → https://arxiv.org/abs/2411.17698
+
+SACB-Net: Spatial-awareness Convolutions for Medical Image Registration
+  → https://arxiv.org/abs/2503.19592
+
+3D Occupancy Prediction with Low-Resolution Queries via Prototype-aware View Transformation
+  → https://arxiv.org/abs/2503.15185
+
+Can Large Vision-Language Models Correct Semantic Grounding Errors By Themselves?
+  → https://arxiv.org/abs/2404.06510
+
+Hash3D: Training-free Acceleration for 3D Generation
+  → https://arxiv.org/abs/2404.06091
+
+OpenMIBOOD: Open Medical Imaging Benchmarks for Out-Of-Distribution Detection
+  → https://arxiv.org/abs/2503.16247
+
+Reloc3r: Large-Scale Training of Relative Camera Pose Regression for Generalizable, Fast, and Accurate Visual Localization
+  → https://arxiv.org/abs/2412.08376
+
+HaWoR: World-Space Hand Motion Reconstruction from Egocentric Videos
+  → https://arxiv.org/abs/2501.02973
+
+SharpDepth: Sharpening Metric Depth Predictions Using Diffusion Distillation
+  → https://arxiv.org/abs/2411.18229
+
+MambaVision: A Hybrid Mamba-Transformer Vision Backbone
+  → https://arxiv.org/abs/2407.08083
+
+MoFlow: One-Step Flow Matching for Human Trajectory Forecasting via Implicit Maximum Likelihood Estimation based Distillation
+  → https://arxiv.org/abs/2503.09950
+
+Narrating the Video: Boosting Text-Video Retrieval via Comprehensive Utilization of Frame-Level Captions
+  → https://arxiv.org/abs/2503.05186
+
+SAMWISE: Infusing Wisdom in SAM2 for Text-Driven Video Segmentation
+  → https://arxiv.org/abs/2411.17646
+
+Embracing Collaboration Over Competition: Condensing Multiple Prompts for Visual In-Context Learning
+  → https://arxiv.org/abs/2504.21263
+
+Unbiasing through Textual Descriptions: Mitigating Representation Bias in Video Benchmarks
+  → https://arxiv.org/abs/2503.18637
+
+Scene-Centric Unsupervised Panoptic Segmentation
+  → https://arxiv.org/abs/2504.01955
+
+MotiF: Making Text Count in Image Animation with Motion Focal Loss
+  → https://arxiv.org/abs/2412.16153
+
+StoryGPT-V: Large Language Models as Consistent Story Visualizers
+  → https://arxiv.org/abs/2312.02252
+
+Dissecting and Mitigating Diffusion Bias via Mechanistic Interpretability
+  → https://arxiv.org/abs/2503.20483
+
+Learning Physics-Based Full-Body Human Reaching and Grasping from Brief Walking References
+  → https://arxiv.org/abs/2503.07481
+
+LoRACLR: Contrastive Adaptation for Customization of Diffusion Models
+  → https://arxiv.org/abs/2412.09622
+
+ArtFormer: Controllable Generation of Diverse 3D Articulated Objects
+  → https://arxiv.org/abs/2412.07237
+
+DiSRT-In-Bed: Diffusion-Based Sim-to-Real Transfer Framework for In-Bed Human Mesh Recovery
+  → https://arxiv.org/abs/2504.03006
+
+SnapGen-V: Generating a Five-Second Video within Five Seconds on a Mobile Device
+  → https://arxiv.org/abs/2412.10494
+
+Let's Verify and Reinforce Image Generation Step by Step
+  → https://arxiv.org/abs/2501.13926
+
+HybridMQA: Exploring Geometry-Texture Interactions for Colored Mesh Quality Assessment
+  → https://arxiv.org/abs/2412.01986
+
+Low-Biased General Annotated Dataset Generation
+  → https://arxiv.org/abs/2412.10831
+
+TKG-DM: Training-free Chroma Key Content Generation Diffusion Model
+  → https://arxiv.org/abs/2411.15580
+
+From Sparse to Dense: Camera Relocalization with Scene-Specific Detector from Feature Gaussian Splatting
+  → https://arxiv.org/abs/2503.19358
+
+CityWalker: Learning Embodied Urban Navigation from Web-Scale Videos
+  → https://arxiv.org/abs/2411.17820
+
+Prof. Robot: Differentiable Robot Rendering Without Static and Self-Collisions
+  → https://arxiv.org/abs/2503.11269
+
+Attention IoU: Examining Biases in CelebA using Attention Maps
+  → https://arxiv.org/abs/2503.19846
+
+PatchDEMUX: A Certifiably Robust Framework for Multi-label Classifiers Against Adversarial Patches
+  → https://arxiv.org/abs/2505.24703
+
+GASP: Gaussian Avatars with Synthetic Priors
+  → https://arxiv.org/abs/2412.07739
+
+Object Detection using Event Camera: A MoE Heat Conduction based Detector and A New Benchmark Dataset
+  → https://arxiv.org/abs/2505.12908
+
+Explaining in Diffusion: Explaining a Classifier with Diffusion Semantics
+  → https://arxiv.org/abs/2412.18604
+
+Attention Distillation: A Unified Approach to Visual Characteristics Transfer
+  → https://arxiv.org/abs/2502.20235
+
+Point-Cache: Test-time Dynamic and Hierarchical Cache for Robust and Generalizable Point Cloud Analysis
+  → https://arxiv.org/abs/2503.12150
+
+Ref-GS: Directional Factorization for 2D Gaussian Splatting
+  → https://arxiv.org/abs/2412.00905
+
+TurboFill: Adapting Few-step Text-to-image Model for Fast Image Inpainting
+  → https://arxiv.org/abs/2504.00996
+
+AnyMoLe: Any Character Motion In-betweening Leveraging Video Diffusion Models
+  → https://arxiv.org/abs/2503.08417
+
+Towards Effective and Sparse Adversarial Attack on Spiking Neural Networks via Breaking Invisible Surrogate Gradients
+  → https://arxiv.org/abs/2503.03272
+
+Generative Multiview Relighting for 3D Reconstruction under Extreme Illumination Variation
+  → https://arxiv.org/abs/2412.15211
+
+TASTE-Rob: Advancing Video Generation of Task-Oriented Hand-Object Interaction for Generalizable Robotic Manipulation
+  → https://arxiv.org/abs/2503.11423
+
+ParaHome: Parameterizing Everyday Home Activities Towards 3D Generative Modeling of Human-Object Interactions
+  → https://arxiv.org/abs/2401.10232
+
+LamRA: Large Multimodal Model as Your Advanced Retrieval Assistant
+  → https://arxiv.org/abs/2412.01720
+
+ScaleLSD: Scalable Deep Line Segment Detection Streamlined
+  → https://arxiv.org/abs/2506.09369
+
+ComfyBench: Benchmarking LLM-based Agents in ComfyUI for Autonomously Designing Collaborative AI Systems
+  → https://arxiv.org/abs/2409.01392
+
+VideoGLaMM : A Large Multimodal Model for Pixel-Level Visual Grounding in Videos
+  → https://arxiv.org/abs/2411.04923
+
+Diffusion Renderer: Neural Inverse and Forward Rendering with Video Diffusion Models
+  → https://arxiv.org/abs/2501.18590
+
+Transformers without Normalization
+  → https://arxiv.org/abs/2503.10622
+
+SGC-Net: Stratified Granular Comparison Network for Open-Vocabulary HOI Detection
+  → https://arxiv.org/abs/2503.00414
+
+Img-Diff: Contrastive Data Synthesis for Multimodal Large Language Models
+  → https://arxiv.org/abs/2408.04594
+
+Repurposing Pre-trained Video Diffusion Models for Event-based Video Interpolation
+  → https://arxiv.org/abs/2412.07761
+
+VideoTree: Adaptive Tree-based Video Representation for LLM Reasoning on Long Videos
+  → https://arxiv.org/abs/2405.19209
+
+Progress-Aware Video Frame Captioning
+  → https://arxiv.org/abs/2412.02071
+
+MM-OR: A Large Multimodal Operating Room Dataset for Semantic Understanding of High-Intensity Surgical Environments
+  → https://arxiv.org/abs/2503.02579
+
+MagicArticulate: Make Your 3D Models Articulation-Ready
+  → https://arxiv.org/abs/2502.12135
+
+Boltzmann Attention Sampling for Image Analysis with Small Objects
+  → https://arxiv.org/abs/2503.02841
+
+Generalized Recorrupted-to-Recorrupted: Self-Supervised Learning Beyond Gaussian Noise
+  → https://arxiv.org/abs/2412.04648
+
+MERGE: Multi-faceted Hierarchical Graph-based GNN for Gene Expression Prediction from Whole Slide Histopathology Images
+  → https://arxiv.org/abs/2412.02601
+
+Masked Scene Modeling: Narrowing the Gap Between Supervised and Self-Supervised Learning in 3D Scene Understanding
+  → https://arxiv.org/abs/2504.06719
+
+EDM: Equirectangular Projection-Oriented Dense Kernelized Feature Matching
+  → https://arxiv.org/abs/2502.20685
+
+Dinomaly: The Less Is More Philosophy in Multi-Class Unsupervised Anomaly Detection
+  → https://arxiv.org/abs/2405.14325
+
+MeshGen: Generating PBR Textured Mesh with Render-Enhanced Auto-Encoder and Generative Data Augmentation
+  → https://arxiv.org/abs/2505.04656
+
+GIFStream: 4D Gaussian-based Immersive Video with Feature Stream
+  → https://arxiv.org/abs/2505.07539
+
+Pippo: High-Resolution Multi-View Humans from a Single Image
+  → https://arxiv.org/abs/2502.07785
+
+EasyHOI: Unleashing the Power of Large Models for Reconstructing Hand-Object Interactions in the Wild
+  → https://arxiv.org/abs/2402.13853
+
+Structure-Aware Correspondence Learning for Relative Pose Estimation
+  → https://arxiv.org/abs/2503.18671
+
+Generative Inbetweening through Frame-wise Conditions-Driven Video Generation
+  → https://arxiv.org/abs/2412.11755
+
+Exploring Temporally-Aware Features for Point Tracking
+  → https://arxiv.org/abs/2501.12218
+
+CrossOver: 3D Scene Cross-Modal Alignment
+  → https://arxiv.org/abs/2502.15011
+
+ZoomLDM: Latent Diffusion Model for Multi-scale Image Generation
+  → https://arxiv.org/abs/2411.16969
+
+Adapter Merging with Centroid Prototype Mapping for Scalable Class-Incremental Learning
+  → https://arxiv.org/abs/2412.18219
+
+DiG: Scalable and Efficient Diffusion Models with Gated Linear Attention
+  → https://arxiv.org/abs/2405.18428
+
+Locally Orderless Images for Optimization in Differentiable Rendering
+  → https://arxiv.org/abs/2503.21931
+
+ILIAS: Instance-Level Image retrieval At Scale
+  → https://arxiv.org/abs/2502.11748
+
+Robust 3D Shape Reconstruction in Zero-Shot from a Single Image in the Wild
+  → https://arxiv.org/abs/2403.14539
+
+Efficient Event-Based Object Detection: A Hybrid Neural Network with Spatial and Temporal Attention
+  → https://arxiv.org/abs/2403.10173
+
+DiffPortrait360: Consistent Portrait Diffusion for 360 View Synthesis
+  → https://arxiv.org/abs/2503.15667
+
+RAP: Retrieval-Augmented Personalization for Multimodal Large Language Models
+  → https://arxiv.org/abs/2410.13360
+
+FoundHand: Large-Scale Domain-Specific Learning for Controllable Hand Image Generation
+  → https://arxiv.org/abs/2412.02690
+
+A Distractor-Aware Memory for Visual Object Tracking with SAM2
+  → https://arxiv.org/abs/2411.17576
+
+CholecTrack20: A Multi-Perspective Tracking Dataset for Surgical Tools
+  → https://arxiv.org/abs/2312.07352
+
+Conditional Balance: Improving Multi-Conditioning Trade-Offs in Image Generation
+  → https://arxiv.org/abs/2412.19853
+
+KeyFace: Expressive Audio-Driven Facial Animation for Long Sequences via KeyFrame Interpolation
+  → https://arxiv.org/abs/2503.01715
+
+Mitigating Ambiguities in 3D Classification with Gaussian Splatting
+  → https://arxiv.org/abs/2503.08352
+
+Light Transport-aware Diffusion Posterior Sampling for Single-View Reconstruction of 3D Volumes
+  → https://arxiv.org/abs/2501.05226
+
+DyCON: Dynamic Uncertainty-aware Consistency and Contrastive Learning for Semi-supervised Medical Image Segmentation
+  → https://arxiv.org/abs/2306.11207
+
+Adaptive Non-Uniform Timestep Sampling for Accelerating Diffusion Model Training
+  → https://arxiv.org/abs/2411.09998
+
+Continuous 3D Perception Model with Persistent State
+  → https://arxiv.org/abs/2501.12387
+
+FOCUS: Knowledge-enhanced Adaptive Visual Compression for Few-shot Whole Slide Image Classification
+  → https://arxiv.org/abs/2411.14743
+
+MAR-3D: Progressive Masked Auto-regressor for High-Resolution 3D Generation
+  → https://arxiv.org/abs/2503.20519
+
+Improving Editability in Image Generation with Layer-wise Memory
+  → https://arxiv.org/abs/2505.01079
+
+Design2GarmentCode: Turning Design Concepts to Tangible Garments Through Program Synthesis
+  → https://arxiv.org/abs/2412.08603
+
+Efficient Dynamic Scene Editing via 4D Gaussian-based Static-Dynamic Separation
+  → https://arxiv.org/abs/2502.02091
+
+BF-STVSR: B-Splines and Fourier---Best Friends for High Fidelity Spatial-Temporal Video Super-Resolution
+  → https://arxiv.org/abs/2501.11043
+
+Olympus: A Universal Task Router for Computer Vision Tasks
+  → https://arxiv.org/abs/2412.09612
+
+Circumventing Shortcuts in Audio-visual Deepfake Detection Datasets with Unsupervised Learning
+  → https://arxiv.org/abs/2412.00175
+
+Video Motion Transfer with Diffusion Transformers
+  → https://arxiv.org/abs/2412.07776
+
+SeeGround: See and Ground for Zero-Shot Open-Vocabulary 3D Visual Grounding
+  → https://arxiv.org/abs/2412.04383
+
+DeCLIP: Decoupled Learning for Open-Vocabulary Dense Perception
+  → https://arxiv.org/abs/2505.04410
+
+Question-Aware Gaussian Experts for Audio-Visual Question Answering
+  → https://arxiv.org/abs/2503.04459
+
+Multitwine: Multi-Object Compositing with Text and Layout Control
+  → https://arxiv.org/abs/2502.05165
+
+Harnessing Frozen Unimodal Encoders for Flexible Multimodal Alignment
+  → https://arxiv.org/abs/2409.19425
+
+Prompt2Perturb (P2P): Text-Guided Diffusion-Based Adversarial Attack on Breast Ultrasound Images
+  → https://arxiv.org/abs/2412.09910
+
+Automated Generation of Challenging Multiple-Choice Questions for Vision Language Model Evaluation
+  → https://arxiv.org/abs/2501.03225
+
+VerbDiff: Text-Only Diffusion Models with Enhanced Interaction Awareness
+  → https://arxiv.org/abs/2503.16406
+
+The Power of Context: How Multimodality Improves Image Super-Resolution
+  → https://arxiv.org/abs/2503.14503
+
+DepthSplat: Connecting Gaussian Splatting and Depth
+  → https://arxiv.org/abs/2410.13862
+
+GCE-Pose: Global Context Enhancement for Category-level Object Pose Estimation
+  → https://arxiv.org/abs/2502.04293
+
+Material Anything: Generating Materials for Any 3D Object via Diffusion
+  → https://arxiv.org/abs/2411.15138
+
+TokenHSI: Unified Synthesis of Physical Human-Scene Interactions through Task Tokenization
+  → https://arxiv.org/abs/2503.19901
+
+DarkIR: Robust Low-Light Image Restoration
+  → https://arxiv.org/abs/2412.13443
+
+Parallelized Autoregressive Visual Generation
+  → https://arxiv.org/abs/2412.15119
+
+AnyDressing: Customizable Multi-Garment Virtual Dressing via Latent Diffusion Models
+  → https://arxiv.org/abs/2412.04146
+
+Learning to Highlight Audio by Watching Movies
+  → https://arxiv.org/abs/2505.12154
+
+Kiss3DGen: Repurposing Image Diffusion Models for 3D Asset Generation
+  → https://arxiv.org/abs/2503.01370
+
+Resilient Sensor Fusion Under Adverse Sensor Failures via Multi-Modal Expert Fusion
+  → https://arxiv.org/abs/2503.19776
+
+VidTwin: Video VAE with Decoupled Structure and Dynamics
+  → https://arxiv.org/abs/2412.17726
+
+Preserve or Modify? Context-Aware Evaluation for Balancing Preservation and Modification in Text-Guided Image Editing
+  → https://arxiv.org/abs/2410.11374
+
+Color Alignment in Diffusion
+  → https://arxiv.org/abs/2503.06746
+
+Conical Visual Concentration for Efficient Large Vision-Language Models
+  → https://arxiv.org/abs/2410.17247
+
+Functionality Understanding and Segmentation in 3D Scenes
+  → https://arxiv.org/abs/2411.16310
+
+SimLingo: Vision-Only Closed-Loop Autonomous Driving with Language-Action Alignment
+  → https://arxiv.org/abs/2503.09594
+
+ODHSR: Online Dense 3D Reconstruction of Humans and Scenes from Monocular Videos
+  → https://arxiv.org/abs/2504.13167
+
+PUP 3D-GS: Principled Uncertainty Pruning for 3D Gaussian Splatting
+  → https://arxiv.org/abs/2406.10219
+
+3DTopia-XL: Scaling High-quality 3D Asset Generation via Primitive Diffusion
+  → https://arxiv.org/abs/2409.12957
+
+Unraveling Normal Anatomy via Fluid-Driven Anomaly Randomization
+  → https://arxiv.org/abs/2501.13370
+
+ShapeShifter: 3D Variations Using Multiscale and Sparse Point-Voxel Diffusion
+  → https://arxiv.org/abs/2502.02187
+
+Bridging the Vision-Brain Gap with an Uncertainty-Aware Blur Prior
+  → https://arxiv.org/abs/2503.04207
+
+Scalable Video-to-Dataset Generation for Cross-Platform Mobile Agents
+  → https://arxiv.org/abs/2505.12632
+
+Hypergraph Vision Transformers: Images are More than Nodes, More than Edges
+  → https://arxiv.org/abs/2504.08710
+
+Token Cropr: Faster ViTs for Quite a Few Tasks
+  → https://arxiv.org/abs/2412.00965
+
+FreeCloth: Free-form Generation Enhances Challenging Clothed Human Modeling
+  → https://arxiv.org/abs/2411.19942
+
+Stereo Anywhere: Robust Zero-Shot Deep Stereo Matching Even Where Either Stereo or Mono Fail
+  → https://arxiv.org/abs/2412.04472
+
+Self-Cross Diffusion Guidance for Text-to-Image Synthesis of Similar Subjects
+  → https://arxiv.org/abs/2411.18936
+
+LLaVA-Critic: Learning to Evaluate Multimodal Models
+  → https://arxiv.org/abs/2410.02712
+
+MotionPRO: Exploring the Role of Pressure in Human MoCap and Beyond
+  → https://arxiv.org/abs/2504.05046
+
+On the Consistency of Video Large Language Models in Temporal Comprehension
+  → https://arxiv.org/abs/2411.12951
+
+CLIP is Strong Enough to Fight Back: Test-time Counterattacks towards Zero-shot Adversarial Robustness of CLIP
+  → https://arxiv.org/abs/2503.03613
+
+OverLoCK: An Overview-first-Look-Closely-next ConvNet with Context-Mixing Dynamic Kernels
+  → https://arxiv.org/abs/2502.20087
+
+MAtCha Gaussians: Atlas of Charts for High-Quality Geometry and Photorealism From Sparse Views
+  → https://arxiv.org/abs/2303.03315
+
+Extreme Rotation Estimation in the Wild
+  → https://arxiv.org/abs/2411.07096
+
+Exploration-Driven Generative Interactive Environments
+  → https://arxiv.org/abs/2504.02515
+
+Relation-Rich Visual Document Generator for Visual Information Extraction
+  → https://arxiv.org/abs/2504.10659
+
+ReCap: Better Gaussian Relighting with Cross-Environment Captures
+  → https://arxiv.org/abs/2412.07534
+
+SAM-I2V: Upgrading SAM to Support Promptable Video Segmentation with Less than 0.2% Training Cost
+  → https://arxiv.org/abs/2506.01304
+
+PGC: Physics-Based Gaussian Cloth from a Single Pose
+  → https://arxiv.org/abs/2503.20779
+
+WildGS-SLAM: Monocular Gaussian Splatting SLAM in Dynamic Environments
+  → https://arxiv.org/abs/2504.03886
+
+Show and Tell: Visually Explainable Deep Neural Nets via Spatially-Aware Concept Bottleneck Models
+  → https://arxiv.org/abs/2502.20134
+
+Re-thinking Temporal Search for Long-Form Video Understanding
+  → https://arxiv.org/abs/2504.02259
+
+D^3: Scaling Up Deepfake Detection by Learning from Discrepancy
+  → https://arxiv.org/abs/2404.04584
+
+Light3R-SfM: Towards Feed-forward Structure-from-Motion
+  → https://arxiv.org/abs/2501.14914
+
+Cross-modal Information Flow in Multimodal Large Language Models
+  → https://arxiv.org/abs/2411.18620
+
+Consistent and Controllable Image Animation with Motion Diffusion Models
+  → https://arxiv.org/abs/2407.15642
+
+HybridGS: Decoupling Transients and Statics with 2D and 3D Gaussian Splatting
+  → https://arxiv.org/abs/2412.03844
+
+Video Summarization with Large Language Models
+  → https://arxiv.org/abs/2504.11199
+
+3D-HGS: 3D Half-Gaussian Splatting
+  → https://arxiv.org/abs/2406.02720
+
+InteractVLM: 3D Interaction Reasoning from 2D Foundational Models
+  → https://arxiv.org/abs/2504.05303
+
+Reconstructing Animals and the Wild
+  → https://arxiv.org/abs/2411.18807
+
+Controllable Human Image Generation with Personalized Multi-Garments
+  → https://arxiv.org/abs/2411.16801
+
+DeSplat: Decomposed Gaussian Splatting for Distractor-Free Rendering
+  → https://arxiv.org/abs/2411.19756
+
+PhysVLM: Enabling Visual Language Models to Understand Robotic Physical Reachability
+  → https://arxiv.org/abs/2503.08481
+
+Logits DeConfusion with CLIP for Few-Shot Learning
+  → https://arxiv.org/abs/2504.12104
+
+Reasoning to Attend: Try to Understand How <SEG> Token Works
+  → https://arxiv.org/abs/2412.17741
+
+RoboSense: Large-scale Dataset and Benchmark for Egocentric Robot Perception and Navigation in Crowded and Unstructured Environments
+  → https://arxiv.org/abs/2408.15503
+
+Forensics-Bench: A Comprehensive Forgery Detection Benchmark Suite for Large Vision Language Models
+  → https://arxiv.org/abs/2503.15024
+
+One-Way Ticket: Time-Independent Unified Encoder for Distilling Text-to-Image Diffusion Models
+  → https://arxiv.org/abs/2505.21960
+
+S2Gaussian: Sparse-View Super-Resolution 3D Gaussian Splatting
+  → https://arxiv.org/abs/2503.04314
+
+MonoDGP: Monocular 3D Object Detection with Decoupled-Query and Geometry-Error Priors
+  → https://arxiv.org/abs/2410.19590
+
+PCDreamer: Point Cloud Completion Through Multi-view Diffusion Priors
+  → https://arxiv.org/abs/2411.19036
+
+APHQ-ViT: Post-Training Quantization with Average Perturbation Hessian Based Reconstruction for Vision Transformers
+  → https://arxiv.org/abs/2504.02508
+
+SGCR: Spherical Gaussians for Efficient 3D Curve Reconstruction
+  → https://arxiv.org/abs/2505.04668
+
+DiscoVLA: Discrepancy Reduction in Vision, Language, and Alignment for Parameter-Efficient Video-Text Retrieval
+  → https://arxiv.org/abs/2506.08887
+
+NeighborRetr: Balancing Hub Centrality in Cross-Modal Retrieval
+  → https://arxiv.org/abs/2503.10526
+
+PoseTraj: Pose-Aware Trajectory Control in Video Diffusion
+  → https://arxiv.org/abs/2503.16068
+
+GuardSplat: Efficient and Robust Watermarking for 3D Gaussian Splatting
+  → https://arxiv.org/abs/2411.19895
+
+Enhanced Contrastive Learning with Multi-view Longitudinal Data for Chest X-ray Report Generation
+  → https://arxiv.org/abs/2502.20056
+
+MIDI: Multi-Instance Diffusion for Single Image to 3D Scene Generation
+  → https://arxiv.org/abs/2412.03558
+
+World-consistent Video Diffusion with Explicit 3D Modeling
+  → https://arxiv.org/abs/2412.01821
+
+From Poses to Identity: Training-Free Person Re-Identification via Feature Centralization
+  → https://arxiv.org/abs/2503.00938
+
+A Unified Model for Compressed Sensing MRI Across Undersampling Patterns
+  → https://arxiv.org/abs/2410.16290
+
+DRiVE: Diffusion-based Rigging Empowers Generation of Versatile and Expressive Characters
+  → https://arxiv.org/abs/2411.17423
+
+ReconDreamer: Crafting World Models for Driving Scene Reconstruction via Online Restoration
+  → https://arxiv.org/abs/2410.13571
+
+EDEN: Enhanced Diffusion for High-quality Large-motion Video Frame Interpolation
+  → https://arxiv.org/abs/2503.15831
+
+Disco4D: Disentangled 4D Human Generation and Animation from a Single Image
+  → https://arxiv.org/abs/2409.17280
+
+BARD-GS: Blur-Aware Reconstruction of Dynamic Scenes via Gaussian Splatting
+  → https://arxiv.org/abs/2503.15835
+
+AI-Face: A Million-Scale Demographically Annotated AI-Generated Face Dataset and Fairness Benchmark
+  → https://arxiv.org/abs/2406.00783
+
+Physical Plausibility-aware Trajectory Prediction via Locomotion Embodiment
+  → https://arxiv.org/abs/2503.17267
+
+Noise-Consistent Siamese-Diffusion for Medical Image Synthesis and Segmentation
+  → https://arxiv.org/abs/2505.06068
+
+MarkushGrapher: Joint Visual and Textual Recognition of Markush Structures
+  → https://arxiv.org/abs/2212.02623
+
+Towards Lossless Implicit Neural Representation via Bit Plane Decomposition
+  → https://arxiv.org/abs/2502.21001
+
+OSDFace: One-Step Diffusion Model for Face Restoration
+  → https://arxiv.org/abs/2411.17163
+
+Identity-preserving Distillation Sampling by Fixed-Point Iterator
+  → https://arxiv.org/abs/2502.19930
+
+PICO: Reconstructing 3D People In Contact with Objects
+  → https://arxiv.org/abs/2504.17695
+
+Convex Relaxation for Robust Vanishing Point Estimation in Manhattan World
+  → https://arxiv.org/abs/2505.04788
+
+Through-The-Mask: Mask-based Motion Trajectories for Image-to-Video Generation
+  → https://arxiv.org/abs/2501.03059
+
+AIM-Fair: Advancing Algorithmic Fairness via Selectively Fine-Tuning Biased Models with Contextual Synthetic Data
+  → https://arxiv.org/abs/2503.05665
+
+CLOC: Contrastive Learning for Ordinal Classification with Multi-Margin N-pair Loss
+  → https://arxiv.org/abs/2504.17813
+
+Universal Actions for Enhanced Embodied Foundation Models
+  → https://arxiv.org/abs/2501.10105
+
+LiMoE: Mixture of LiDAR Representation Learners from Automotive Scenes
+  → https://arxiv.org/abs/2501.04004
+
+CXPMRG-Bench: Pre-training and Benchmarking for X-ray Medical Report Generation on CheXpert Plus Dataset
+  → https://arxiv.org/abs/2508.03426
+
+EmoEdit: Evoking Emotions through Image Manipulation
+  → https://arxiv.org/abs/2405.12661
+
+MVPaint: Synchronized Multi-View Diffusion for Painting Anything 3D
+  → https://arxiv.org/abs/2411.02336
+
+DriveDreamer4D: World Models Are Effective Data Machines for 4D Driving Scene Representation
+  → https://arxiv.org/abs/2410.13571
+
+ARKit LabelMaker: A New Scale for Indoor 3D Scene Understanding
+  → https://arxiv.org/abs/2410.13924
+
+Dr. Splat: Directly Referring 3D Gaussian Splatting via Direct Language Embedding Registration
+  → https://arxiv.org/abs/2502.16652
+
+EgoTextVQA: Towards Egocentric Scene-Text Aware Video Question Answering
+  → https://arxiv.org/abs/2502.07411
+
+AirRoom: Objects Matter in Room Reidentification
+  → https://arxiv.org/abs/2503.01130
+
+AuraFusion360: Augmented Unseen Region Alignment for Reference-based 360° Unbounded Scene Inpainting
+  → https://arxiv.org/abs/2502.05176
+
+Conformal Prediction for Zero-Shot Models
+  → https://arxiv.org/abs/2505.24693
+
+PhysAnimator: Physics-Guided Generative Cartoon Animation
+  → https://arxiv.org/abs/2501.16550
+
+Video Depth Anything: Consistent Depth Estimation for Super-Long Videos
+  → https://arxiv.org/abs/2501.12375
+
+RaCFormer: Towards High-Quality 3D Object Detection via Query-based Radar-Camera Fusion
+  → https://arxiv.org/abs/2412.12725
+
+EVOS: Efficient Implicit Neural Training via EVOlutionary Selector
+  → https://arxiv.org/abs/2412.10153
+
+Reconstructing Humans with a Biomechanically Accurate Skeleton
+  → https://arxiv.org/abs/2503.21751
+
+TexGaussian: Generating High-quality PBR Material via Octree-based 3D Gaussian Splatting
+  → https://arxiv.org/abs/2411.19654
+
+LineArt: A Knowledge-guided Training-free High-quality Appearance Transfer for Design Drawing with Diffusion Model
+  → https://arxiv.org/abs/2412.11519
+
+Diff-Palm: Realistic Palmprint Generation with Polynomial Creases and Intra-Class Variation Controllable Diffusion Models
+  → https://arxiv.org/abs/2503.18312
+
+Arbitrary-steps Image Super-resolution via Diffusion Inversion
+  → https://arxiv.org/abs/2412.09013
+
+Movie Weaver: Tuning-Free Multi-Concept Video Personalization with Anchored Prompts
+  → https://arxiv.org/abs/2502.07802
+
+F-LMM: Grounding Frozen Large Multimodal Models
+  → https://arxiv.org/abs/2406.05821
+
+Don't Shake the Wheel: Momentum-Aware Planning in End-to-End Autonomous Driving
+  → https://arxiv.org/abs/2503.03125
+
+Generative Omnimatte: Learning to Decompose Video into Layers
+  → https://arxiv.org/abs/2411.16683
+
+HeatFormer: A Neural Optimizer for Multiview Human Mesh Recovery
+  → https://arxiv.org/abs/2412.04456
+
+ResCLIP: Residual Attention for Training-free Dense Vision-language Inference
+  → https://arxiv.org/abs/2411.15851
+
+ACE: Anti-Editing Concept Erasure in Text-to-Image Models
+  → https://arxiv.org/abs/2501.01633
+
+LPOSS: Label Propagation Over Patches and Pixels for Open-vocabulary Semantic Segmentation
+  → https://arxiv.org/abs/2503.19777
+
+HuPerFlow: A Comprehensive Benchmark for Human vs. Machine Motion Estimation Comparison
+  → https://arxiv.org/abs/2305.09156
+
+Iterative Predictor-Critic Code Decoding for Real-World Image Dehazing
+  → https://arxiv.org/abs/2503.13147
+
+Realistic Test-Time Adaptation of Vision-Language Models
+  → https://arxiv.org/abs/2501.03729
+
+Towards Enhanced Image Inpainting: Mitigating Unwanted Object Insertion and Preserving Color Consistency
+  → https://arxiv.org/abs/2312.04831
+
+GOAL: Global-local Object Alignment Learning
+  → https://arxiv.org/abs/2503.17782
+
+SPC-GS: Gaussian Splatting with Semantic-Prompt Consistency for Indoor Open-World Free-view Synthesis from Sparse Inputs
+  → https://arxiv.org/abs/2503.12535
+
+IRGS: Inter-Reflective Gaussian Splatting with 2D Gaussian Ray Tracing
+  → https://arxiv.org/abs/2412.15867
+
+Learning Temporally Consistent Video Depth from Video Diffusion Priors
+  → https://arxiv.org/abs/2406.01493
+
+PAVE: Patching and Adapting Video Large Language Models
+  → https://arxiv.org/abs/2503.19794
+
+LesionLocator: Zero-Shot Universal Tumor Segmentation and Tracking in 3D Whole-Body Imaging
+  → https://arxiv.org/abs/2503.08373
+
+Yo’Chameleon: Personalized Vision and Language Generation
+  → https://arxiv.org/abs/2504.20998
+
+Your ViT is Secretly an Image Segmentation Model
+  → https://arxiv.org/abs/2503.19108
+
+Thin-Shell-SfT: Fine-Grained Monocular Non-rigid 3D Surface Tracking with Neural Deformation Fields
+  → https://arxiv.org/abs/2503.19976
+
+PerLA: Perceptive 3D Language Assistant
+  → https://arxiv.org/abs/2411.19774
+
+PACT: Pruning and Clustering-Based Token Reduction for Faster Visual Language Models
+  → https://arxiv.org/abs/2504.08966
+
+GENIUS: A Generative Framework for Universal Multimodal Search
+  → https://arxiv.org/abs/2503.19868
+
+EBS-EKF: Accurate and High Frequency Event-based Star Tracking
+  → https://arxiv.org/abs/2503.20101
+
+Time of the Flight of the Gaussians: Optimizing Depth Indirectly in Dynamic Radiance Fields
+  → https://arxiv.org/abs/2505.05356
+
+Compositional Caching for Training-free Open-vocabulary Attribute Detection
+  → https://arxiv.org/abs/2503.19145
+
+Unleashing the Potential of Multi-modal Foundation Models and Video Diffusion for 4D Dynamic Physical Scene Simulation
+  → https://arxiv.org/abs/2411.14423
+
+Long Video Diffusion Generation with Segmented Cross-Attention and Content-Rich Video Data Curation
+  → https://arxiv.org/abs/2412.01316
+
+NitroFusion: High-Fidelity Single-Step Diffusion through Dynamic Adversarial Training
+  → https://arxiv.org/abs/2412.02030
+
+InsTaG: Learning Personalized 3D Talking Head from Few-Second Video
+  → https://arxiv.org/abs/2502.20387
+
+Hyperbolic Safety-Aware Vision-Language Models
+  → https://arxiv.org/abs/2503.12127
+
+GEAL: Generalizable 3D Affordance Learning with Cross-Modal Consistency
+  → https://arxiv.org/abs/2412.09511
+
+FlipSketch: Flipping Static Drawings to Text-Guided Sketch Animations
+  → https://arxiv.org/abs/2411.10818
+
+Interpretable Generative Models through Post-hoc Concept Bottlenecks
+  → https://arxiv.org/abs/2503.19377
+
+ITA-MDT: Image-Timestep-Adaptive Masked Diffusion Transformer Framework for Image-Based Virtual Try-On
+  → https://arxiv.org/abs/2503.20418
+
+RoboGround: Robotic Manipulation with Grounded Vision-Language Priors
+  → https://arxiv.org/abs/2504.21530
+
+AIpparel: A Multimodal Foundation Model for Digital Garments
+  → https://arxiv.org/abs/2412.03937
+
+Geometry in Style: 3D Stylization via Surface Normal Deformation
+  → https://arxiv.org/abs/2503.23241
+
+Multi-modal Vision Pre-training for Medical Image Analysis
+  → https://arxiv.org/abs/2410.10604
+
+SegMAN: Omni-scale Context Modeling with State Space Models and Local Attention for Semantic Segmentation
+  → https://arxiv.org/abs/2412.11890
+
+Generative Photomontage
+  → https://arxiv.org/abs/2408.07116
+
+EvEnhancer: Empowering Effectiveness, Efficiency and Generalizability for Continuous Space-Time Video Super-Resolution with Events
+  → https://arxiv.org/abs/2505.04657
+
+Simulator HC: Regression-based Online Simulation of Starting Problem-Solution Pairs for Homotopy Continuation in Geometric Vision
+  → https://arxiv.org/abs/2411.03745
+
+Enhanced OoD Detection through Cross-Modal Alignment of Multi-Modal Representations
+  → https://arxiv.org/abs/2503.18817
+
+MOS: Modeling Object-Scene Associations in Generalized Category Discovery
+  → https://arxiv.org/abs/2503.12035
+
+Bridge Frame and Event: Common Spatiotemporal Fusion for High-Dynamic Scene Optical Flow
+  → https://arxiv.org/abs/2601.02020
+
+Seeing A 3D World in A Grain of Sand
+  → https://arxiv.org/abs/2503.00260
+
+Retrieving Semantics from the Deep: an RAG Solution for Gesture Synthesis
+  → https://arxiv.org/abs/2412.06786
+
+One Diffusion to Generate Them All
+  → https://arxiv.org/abs/2411.16318
+
+RoboSpatial: Teaching Spatial Understanding to 2D and 3D Vision-Language Models for Robotics
+  → https://arxiv.org/abs/2411.16537
+
+JanusFlow: Harmonizing Autoregression and Rectified Flow for Unified Multimodal Understanding and Generation
+  → https://arxiv.org/abs/2411.07975
+
+HandOS: 3D Hand Reconstruction in One Stage
+  → https://arxiv.org/abs/2412.01537
+
+Instant Gaussian Stream: Fast and Generalizable Streaming of Dynamic Scene Reconstruction via Gaussian Splatting
+  → https://arxiv.org/abs/2503.16979
+
+LotusFilter: Fast Diverse Nearest Neighbor Search via a Learned Cutoff Table
+  → https://arxiv.org/abs/2506.04790
+
+VDocRAG: Retrieval-Augmented Generation over Visually-Rich Documents
+  → https://arxiv.org/abs/2504.09795
+
+X-Dyna: Expressive Dynamic Human Image Animation
+  → https://arxiv.org/abs/2501.10021
+
+Vid2Avatar-Pro: Authentic Avatar from Videos in the Wild via Universal Prior
+  → https://arxiv.org/abs/2503.01610
+
+Matrix3D: Large Photogrammetry Model All-in-One
+  → https://arxiv.org/abs/2502.07685
+
+ChatHuman: Chatting about 3D Humans with Tools
+  → https://arxiv.org/abs/2405.04533
+
+Dynamic Neural Surfaces for Elastic 4D Shape Representation and Analysis
+  → https://arxiv.org/abs/2503.03132
+
+DiffLocks: Generating 3D Hair from a Single Image using Diffusion Models
+  → https://arxiv.org/abs/2505.06166
+
+PhD: A ChatGPT-Prompted Visual Hallucination Evaluation Dataset
+  → https://arxiv.org/abs/2403.11116
+
+Estimating Body and Hand Motion in an Ego‑sensed World
+  → https://arxiv.org/abs/2410.03665
+
+A Bias-Free Training Paradigm for More General AI-generated Image Detection
+  → https://arxiv.org/abs/2412.17671
+
+Multi-Granularity Class Prototype Topology Distillation for Class-Incremental Source-Free Unsupervised Domain Adaptation
+  → https://arxiv.org/abs/2411.16064
+
+WiLoR: End-to-end 3D Hand Localization and Reconstruction in-the-wild
+  → https://arxiv.org/abs/2409.12259
+
+COSMIC: Clique-Oriented Semantic Multi-space Integration for Robust CLIP Test-Time Adaptation
+  → https://arxiv.org/abs/2503.23388
+
+Online Video Understanding: OVBench and VideoChat-Online
+  → https://arxiv.org/abs/2501.00584
+
+LibraGrad: Balancing Gradient Flow for Universally Better Vision Transformer Attributions
+  → https://arxiv.org/abs/2411.16760
+
+SUM Parts: Benchmarking Part-Level Semantic Segmentation of Urban Meshes
+  → https://arxiv.org/abs/2503.15300
+
+O-TPT: Orthogonality Constraints for Calibrating Test-time Prompt Tuning in Vision-Language Models
+  → https://arxiv.org/abs/2503.12096
+
+Prior Does Matter: Visual Navigation via Denoising Diffusion Bridge Models
+  → https://arxiv.org/abs/2504.10041
+
+SegEarth-OV: Towards Training-Free Open-Vocabulary Segmentation for Remote Sensing Images
+  → https://arxiv.org/abs/2410.01768
+
+FruitNinja: 3D Object Interior Texture Generation with Gaussian Splatting
+  → https://arxiv.org/abs/2411.12089
+
+LSceneLLM: Enhancing Large 3D Scene Understanding Using Adaptive Visual Preferences
+  → https://arxiv.org/abs/2412.01292
+
+Style-Editor: Text-driven Object-centric Style Editing
+  → https://arxiv.org/abs/2408.08461
+
+FLAME: Frozen Large Language Models Enable Data-Efficient Language-Image Pre-training
+  → https://arxiv.org/abs/2411.11927
+
+OpenSDI: Spotting Diffusion-Generated Images in the Open World
+  → https://arxiv.org/abs/2503.19653
+
+Make-It-Animatable: An Efficient Framework for Authoring Animation-Ready 3D Characters
+  → https://arxiv.org/abs/2411.18197
+
+Towards Training-free Anomaly Detection with Vision and Language Foundation Models
+  → https://arxiv.org/abs/2503.18325
+
+From Slow Bidirectional to Fast Autoregressive Video Diffusion Models
+  → https://arxiv.org/abs/2412.07772
+
+Latent Drifting in Diffusion Models for Counterfactual Medical Image Synthesis
+  → https://arxiv.org/abs/2412.20651
+
+ProxyTransformation: Preshaping Point Cloud Manifold With Proxy Attention For 3D Visual Grounding
+  → https://arxiv.org/abs/2502.19247
+
+Unlocking the Potential of Unlabeled Data in Semi-Supervised Domain Generalization
+  → https://arxiv.org/abs/2503.13915
+
+VidMuse: A Simple Video-to-Music Generation Framework with Long-Short-Term Modeling
+  → https://arxiv.org/abs/2406.04321
+
+A Dataset for Semantic Segmentation in the Presence of Unknowns
+  → https://arxiv.org/abs/2104.14812
+
+HierarQ: Task-Aware Hierarchical Q-Former for Enhanced Video Understanding
+  → https://arxiv.org/abs/2503.08585
+
+Generative Photography: Scene-Consistent Camera Control for Realistic Text-to-Image Synthesis
+  → https://arxiv.org/abs/2412.02168
+
+Automatic Joint Structured Pruning and Quantization for Efficient Neural Network Training and Compression
+  → https://arxiv.org/abs/2502.16638
+
+Latent Space Super-Resolution for Higher-Resolution Image Generation with Diffusion Models
+  → https://arxiv.org/abs/2503.18446
+
+DFormerv2: Geometry Self-Attention for RGBD Semantic Segmentation
+  → https://arxiv.org/abs/2309.09668
+
+VisionZip: Longer is Better but Not Necessary in Vision Language Models
+  → https://arxiv.org/abs/2412.04467
+
+FFaceNeRF: Few-shot Face Editing in Neural Radiance Fields
+  → https://arxiv.org/abs/2503.17095
+
+VL-RewardBench: A Challenging Benchmark for Vision-Language Generative Reward Models
+  → https://arxiv.org/abs/2411.17451
+
+Unveiling Differences in Generative Models: A Scalable Differential Clustering Approach
+  → https://arxiv.org/abs/1512.00567
+
+Recover and Match: Open-Vocabulary Multi-Label Recognition through Knowledge-Constrained Optimal Transport
+  → https://arxiv.org/abs/2503.15337
+
+RelationField: Relate Anything in Radiance Fields
+  → https://arxiv.org/abs/2412.13652
+
+DyFo: A Training-Free Dynamic Focus Visual Search for Enhancing LMMs in Fine-Grained Visual Understanding
+  → https://arxiv.org/abs/2504.14920
+
+From Head to Tail: Towards Balanced Representation in Large Vision-Language Models through Adaptive Data Calibration
+  → https://arxiv.org/abs/2503.12821
+
+Mind the Time: Temporally-Controlled Multi-Event Video Generation
+  → https://arxiv.org/abs/2412.05263
+
+3D-Mem: 3D Scene Memory for Embodied Exploration and Reasoning
+  → https://arxiv.org/abs/2411.17735
+
+Finding Local Diffusion Schrödinger Bridge using Kolmogorov-Arnold Network
+  → https://arxiv.org/abs/2502.19754
+
+Adaptive Rectangular Convolution for Remote Sensing Pansharpening
+  → https://arxiv.org/abs/2503.00467
+
+Video Depth without Video Models
+  → https://arxiv.org/abs/2411.19189
+
+EventFly: Event Camera Perception from Ground to the Sky
+  → https://arxiv.org/abs/2405.05259
+
+VinTAGe: Joint Video and Text Conditioning for Holistic Audio Generation
+  → https://arxiv.org/abs/2412.10768
+
+Exploiting Deblurring Networks for Radiance Fields
+  → https://arxiv.org/abs/2502.14454
+
+From Alexnet to Transformers: Measuring the Non-linearity of Deep Neural Networks with Affine Optimal Transport
+  → https://arxiv.org/abs/2310.11439
+
+FRESA: Feedforward Reconstruction of Personalized Skinned Avatars from Few Images
+  → https://arxiv.org/abs/2503.19207
+
+Any3DIS: Class-Agnostic 3D Instance Segmentation by 2D Mask Tracking
+  → https://arxiv.org/abs/2411.16183
+
+MultiMorph: On-demand Atlas Construction
+  → https://arxiv.org/abs/2504.00247
+
+MOVIS: Enhancing Multi-Object Novel View Synthesis for Indoor Scenes
+  → https://arxiv.org/abs/2412.11457
+
+LSNet: See Large, Focus Small
+  → https://arxiv.org/abs/2503.23135
+
+BiomedCoOp: Learning to Prompt for Biomedical Vision-Language Models
+  → https://arxiv.org/abs/2411.15232
+
+DiTCtrl: Exploring Attention Control in Multi-Modal Diffusion Transformer for Tuning-Free Multi-Prompt Longer Video Generation
+  → https://arxiv.org/abs/2412.18597
+
+Continuous, Subject-Specific Attribute Control in T2I Models by Identifying Semantic Directions
+  → https://arxiv.org/abs/2403.17064
+
+MP-GUI: Modality Perception with MLLMs for GUI Understanding
+  → https://arxiv.org/abs/2503.14021
+
+VoCo-LLaMA: Towards Vision Compression with Large Language Models
+  → https://arxiv.org/abs/2406.12275
+
+SnapGen: Taming High-Resolution Text-to-Image Models for Mobile Devices with Efficient Architectures and Training
+  → https://arxiv.org/abs/2412.09619
+
+GaussHDR: High Dynamic Range Gaussian Splatting via Learning Unified 3D and 2D Local Tone Mapping
+  → https://arxiv.org/abs/2503.10143
+
+SpatialDreamer: Self-supervised Stereo Video Synthesis from Monocular Input
+  → https://arxiv.org/abs/2411.11934
+
+From Sparse Signal to Smooth Motion: Real-Time Motion Generation with Rolling Prediction Models
+  → https://arxiv.org/abs/2504.05265
+
+AC3D: Analyzing and Improving 3D Camera Control in Video Diffusion Transformers
+  → https://arxiv.org/abs/2411.18673
+
+Efficient Personalization of Quantized Diffusion Model without Backpropagation
+  → https://arxiv.org/abs/2503.14868
+
+Vid2Sim: Realistic and Interactive Simulation from Video for Urban Navigation
+  → https://arxiv.org/abs/2501.06693
+
+Detecting Backdoor Attacks in Federated Learning via Direction Alignment Inspection
+  → https://arxiv.org/abs/2503.07978
+
+Doppelgangers++: Improved Visual Disambiguation with Geometric 3D Features
+  → https://arxiv.org/abs/2412.05826
+
+From Faces to Voices: Learning Hierarchical Representations for High-quality Video-to-Speech
+  → https://arxiv.org/abs/2503.16956
+
+From Zero to Detail: Deconstructing Ultra-High-Definition Image Restoration from Progressive Spectral Perspective
+  → https://arxiv.org/abs/2503.13165
+
+CacheQuant: Comprehensively Accelerated Diffusion Models
+  → https://arxiv.org/abs/2503.01323
+
+Neuro-Symbolic Evaluation of Text-to-Video Models using Formal Verification
+  → https://arxiv.org/abs/2411.16718
+
+LinGen: Towards High-Resolution Minute-Length Text-to-Video Generation with Linear Computational Complexity
+  → https://arxiv.org/abs/2412.09856
+
+EditSplat: Multi-View Fusion and Attention-Guided Optimization for View-Consistent 3D Scene Editing with 3D Gaussian Splatting
+  → https://arxiv.org/abs/2412.11520
+
+Motion Prompting: Controlling Video Generation with Motion Trajectories
+  → https://arxiv.org/abs/2412.02700
+
+VERA: Explainable Video Anomaly Detection via Verbalized Learning of Vision-Language Models
+  → https://arxiv.org/abs/2412.01095
+
+ProHOC: Probabilistic Hierarchical Out-of-Distribution Classification via Multi-Depth Networks
+  → https://arxiv.org/abs/2503.21397
+
+Comprehensive Relighting: Generalizable and Consistent Monocular Human Relighting and Harmonization
+  → https://arxiv.org/abs/2504.03011
+
+HumanDreamer: Generating Controllable Human-Motion Videos via Decoupled Generation
+  → https://arxiv.org/abs/2503.24026
+
+ReVisionLLM: Recursive Vision-Language Model for Temporal Grounding in Hour-Long Videos
+  → https://arxiv.org/abs/2411.14901
+
+Towards Scalable Human-aligned Benchmark for Text-guided Image Editing
+  → https://arxiv.org/abs/2505.00502
+
+Vision-Language Models Do Not Understand Negation
+  → https://arxiv.org/abs/2501.09425
+
+ID-Patch: Robust ID Association for Group Photo Personalization
+  → https://arxiv.org/abs/2411.13632
+
+ActiveGAMER: Active GAussian Mapping through Efficient Rendering
+  → https://arxiv.org/abs/2501.06897
+
+RePerformer: Immersive Human-centric Volumetric Videos from Playback to Photoreal Reperformance
+  → https://arxiv.org/abs/2103.15595
+
+Open-World Amodal Appearance Completion
+  → https://arxiv.org/abs/2411.13019
+
+DepthCrafter: Generating Consistent Long Depth Sequences for Open-world Videos
+  → https://arxiv.org/abs/2409.02095
+
+LiDAR-RT: Gaussian-based Ray Tracing for Dynamic LiDAR Re-simulation
+  → https://arxiv.org/abs/2412.15199
+
+Large-Scale Text-to-Image Model with Inpainting is a Zero-Shot Subject-Driven Image Generator
+  → https://arxiv.org/abs/2411.15466
+
+SimLTD: Simple Supervised and Semi-Supervised Long-Tailed Object Detection
+  → https://arxiv.org/abs/2412.20047
+
+DepthCues: Evaluating Monocular Depth Perception in Large Vision Models
+  → https://arxiv.org/abs/2411.17385
+
+What’s in the Image? A Deep-Dive into the Vision of Vision Language Models
+  → https://arxiv.org/abs/2411.17491
+
+InterDyn: Controllable Interactive Dynamics with Video Diffusion Models
+  → https://arxiv.org/abs/2412.11785
+
+Scalable Autoregressive Monocular Depth Estimation
+  → https://arxiv.org/abs/2411.11361
+
+Blurry-Edges: Photon-Limited Depth Estimation from Defocused Boundaries
+  → https://arxiv.org/abs/2503.23606
+
+When the Future Becomes the Past: Taming Temporal Correspondence for Self-supervised Video Representation Learning
+  → https://arxiv.org/abs/2503.15096
+
+OccMamba: Semantic Occupancy Prediction with State Space Models
+  → https://arxiv.org/abs/2408.09859
+
+FIMA-Q: Post-Training Quantization for Vision Transformers by Fisher Information Matrix Approximation
+  → https://arxiv.org/abs/2506.11543
+
+FinePhys: Fine-grained Human Action Generation by Explicitly Incorporating Physical Laws for Effective Skeletal Guidance
+  → https://arxiv.org/abs/2404.02101
+
+Feat2GS: Probing Visual Foundation Models with Gaussian Splatting
+  → https://arxiv.org/abs/2412.09606
+
+Dispider: Enabling Video LLMs with Active Real-Time Interaction via Disentangled Perception, Decision, and Reaction
+  → https://arxiv.org/abs/2501.03218
+
+MambaIC: State Space Models for High-Performance Learned Image Compression
+  → https://arxiv.org/abs/2503.12461
+
+HVI: A New Color Space for Low-light Image Enhancement
+  → https://arxiv.org/abs/2402.05809
+
+Insight-V: Exploring Long-Chain Visual Reasoning with Multimodal Large Language Models
+  → https://arxiv.org/abs/2411.14432
+
+IDOL: Instant Photorealistic 3D Human Creation from a Single Image
+  → https://arxiv.org/abs/2412.14963
+
+ShowMak3r: Compositional TV Show Reconstruction
+  → https://arxiv.org/abs/2504.19584
+
+S^3-Face: SSS-Compliant Facial Reflectance Estimation via Diffusion Priors
+  → https://arxiv.org/abs/2404.00301
+
+GA3CE: Unconstrained 3D Gaze Estimation with Gaze-Aware 3D Context Encoding
+  → https://arxiv.org/abs/2505.10671
+
+FreeUV: Ground-Truth-Free Realistic Facial UV Texture Recovery via Cross-Assembly Inference Strategy
+  → https://arxiv.org/abs/2503.17197
+
+HarmonySet: A Comprehensive Dataset for Understanding Video-Music Semantic Alignment and Temporal Synchronization
+  → https://arxiv.org/abs/2503.01725
+
+Rethinking Diffusion for Text-Driven Human Motion Generation: Redundant Representations, Evaluation, and Masked Autoregression
+  → https://arxiv.org/abs/2411.16575
+
+VidComposition: Can MLLMs Analyze Compositions in Compiled Videos?
+  → https://arxiv.org/abs/2411.10979
+
+Sharp-It: A Multi-view to Multi-view Diffusion Model for 3D Synthesis and Manipulation
+  → https://arxiv.org/abs/2412.02631
+
+Invisible Backdoor Attack against Self-supervised Learning
+  → https://arxiv.org/abs/2405.14672
+
+CAP4D: Creating Animatable 4D Portrait Avatars with Morphable Multi-View Diffusion Models
+  → https://arxiv.org/abs/2412.12093
+
+StyleStudio: Text-Driven Style Transfer with Selective Control of Style Elements
+  → https://arxiv.org/abs/2412.08503
+
+TraF-Align: Trajectory-aware Feature Alignment for Asynchronous Multi-agent Perception
+  → https://arxiv.org/abs/2503.19391
+
+3D Gaussian Inpainting with Depth-Guided Cross-View Consistency
+  → https://arxiv.org/abs/2502.11801
+
+Can Text-to-Video Generation help Video-Language Alignment?
+  → https://arxiv.org/abs/2503.18507
+
+RoadSocial: A Diverse VideoQA Dataset and Benchmark for Road Event Understanding from Social Video Narratives
+  → https://arxiv.org/abs/2503.21459
+
+Bridging Past and Future: End-to-End Autonomous Driving with Historical Prediction and Planning
+  → https://arxiv.org/abs/2503.14182
+
+TAET: Two-Stage Adversarial Equalization Training on Long-Tailed Distributions
+  → https://arxiv.org/abs/2503.01924
+
+DiffFNO: Diffusion Fourier Neural Operator
+  → https://arxiv.org/abs/2411.09911
+
+DexGrasp Anything: Towards Universal Robotic Dexterous Grasping with Physics Awareness
+  → https://arxiv.org/abs/2503.08257
+
+EgoPressure: A Dataset for Hand Pressure and Pose Estimation in Egocentric Vision
+  → https://arxiv.org/abs/2409.02224
+
+Unlocking Generalization Power in LiDAR Point Cloud Registration
+  → https://arxiv.org/abs/2503.10149
+
+3DGUT: Enabling Distorted Cameras and Secondary Rays in Gaussian Splatting
+  → https://arxiv.org/abs/2412.12507
+
+Tokenize Image Patches: Global Context Fusion for Effective Haze Removal in Large Images
+  → https://arxiv.org/abs/2504.09621
+
+MixerMDM: Learnable Composition of Human Motion Diffusion Models
+  → https://arxiv.org/abs/2504.01019
+
+A Stitch in Time Saves Nine: Small VLM is a Precise Guidance for Accelerating Large VLMs
+  → https://arxiv.org/abs/2412.03324
+
+AdaCM^2: On Understanding Extremely Long-Term Video with Adaptive Cross-Modality Memory Reduction
+  → https://arxiv.org/abs/2411.12593
+
+Enhancing Facial Privacy Protection via Weakening Diffusion Purification
+  → https://arxiv.org/abs/2503.10350
+
+Few-Shot Recognition via Stage-Wise Retrieval-Augmented Finetuning
+  → https://arxiv.org/abs/2406.11148
+
+CleanDIFT: Diffusion Features without Noise
+  → https://arxiv.org/abs/2412.03439
+
+AMO Sampler: Enhancing Text Rendering with Overshooting
+  → https://arxiv.org/abs/2411.19415
+
+SPMTrack: Spatio-Temporal Parameter-Efficient Fine-Tuning with Mixture of Experts for Scalable Visual Tracking
+  → https://arxiv.org/abs/2503.18338
+
+MultimodalStudio: A Heterogeneous Sensor Dataset and Framework for Neural Rendering across Multiple Imaging Modalities
+  → https://arxiv.org/abs/2503.19673
+
+Adaptive Keyframe Sampling for Long Video Understanding
+  → https://arxiv.org/abs/2502.21271
+
+LT3SD: Latent Trees for 3D Scene Diffusion
+  → https://arxiv.org/abs/2409.08215
+
+Optimus-2: Multimodal Minecraft Agent with Goal-Observation-Action Conditioned Policy
+  → https://arxiv.org/abs/2502.19902
+
+HyperPose: Hypernetwork-Infused Camera Pose Localization and an Extended Cambridge Landmarks Dataset
+  → https://arxiv.org/abs/2303.02610
+
+FrugalNeRF: Fast Convergence for Extreme Few-shot Novel View Synthesis without Learned Priors
+  → https://arxiv.org/abs/2410.16271
+
+3D-GSW: 3D Gaussian Splatting for Robust Watermarking
+  → https://arxiv.org/abs/2409.13222
+
+Sketch Down the FLOPs: Towards Efficient Networks for Human Sketch
+  → https://arxiv.org/abs/2505.23763
+
+Skip Tuning: Pre-trained Vision-Language Models are Effective and Efficient Adapters Themselves
+  → https://arxiv.org/abs/2412.11509
+
+SimVS: Simulating World Inconsistencies for Robust View Synthesis
+  → https://arxiv.org/abs/2412.07696
+
+SplineGS: Robust Motion-Adaptive Spline for Real-Time Dynamic 3D Gaussians from Monocular Video
+  → https://arxiv.org/abs/2412.09982
+
+SCSA: A Plug-and-Play Semantic Continuous-Sparse Attention for Arbitrary Semantic Style Transfer
+  → https://arxiv.org/abs/2503.04119
+
+Nearly Zero-Cost Protection Against Mimicry by Personalized Diffusion Models
+  → https://arxiv.org/abs/2412.11423
+
+DyCoke: Dynamic Compression of Tokens for Fast Video Large Language Models
+  → https://arxiv.org/abs/2411.15024
+
+Any-Resolution AI-Generated Image Detection by Spectral Learning
+  → https://arxiv.org/abs/2411.19417
+
+VideoMage: Multi-Subject and Motion Customization of Text-to-Video Diffusion Models
+  → https://arxiv.org/abs/2503.21781
+
+DIFIX3D+: Improving 3D Reconstructions with Single-Step Diffusion Models
+  → https://arxiv.org/abs/2503.01774
+
+Ges3ViG : Incorporating Pointing Gestures into Language-Based 3D Visual Grounding for Embodied Reference Understanding
+  → https://arxiv.org/abs/2004.01658
+
+Hardware-Rasterized Ray-Based Gaussian Splatting
+  → https://arxiv.org/abs/2503.18682
+
+4DTAM: Non-Rigid Tracking and Mapping via Dynamic Surface Gaussians
+  → https://arxiv.org/abs/2505.22859
+
+Relative Pose Estimation through Affine Corrections of Monocular Depth Priors
+  → https://arxiv.org/abs/2501.05446
+
+Occlusion-aware Text-Image-Point Cloud Pretraining for Open-World 3D Object Recognition
+  → https://arxiv.org/abs/2502.10674
+
+Locality-Aware Zero-Shot Human-Object Interaction Detection
+  → https://arxiv.org/abs/2505.19503
+
+PEACE: Empowering Geologic Map Holistic Understanding with MLLMs
+  → https://arxiv.org/abs/2501.06184
+
+Language Guided Concept Bottleneck Models for Interpretable Continual Learning
+  → https://arxiv.org/abs/2503.23283
+
+Recovering Dynamic 3D Sketches from Videos
+  → https://arxiv.org/abs/2503.20321
+
+Lessons and Insights from a Unifying Study of Parameter-Efficient Fine-Tuning (PEFT) in Visual Recognition
+  → https://arxiv.org/abs/2409.16434
+
+2DMamba: Efficient State Space Model for Image Representation with Applications on Giga-Pixel Whole Slide Image Classification
+  → https://arxiv.org/abs/2412.00678
+
+Arc2Avatar: Generating Expressive 3D Avatars from a Single Image via ID Guidance
+  → https://arxiv.org/abs/2501.05379
+
+LIM: Large Interpolator Model for Dynamic Reconstruction
+  → https://arxiv.org/abs/2503.22537
+
+Multiple Object Tracking as ID Prediction
+  → https://arxiv.org/abs/2403.16848
+
+SLAM3R: Real-Time Dense Scene Reconstruction from Monocular RGB Videos
+  → https://arxiv.org/abs/2412.09401
+
+DynRefer: Delving into Region-level Multimodal Tasks via Dynamic Resolution
+  → https://arxiv.org/abs/2405.16071
+
+High Temporal Consistency through Semantic Similarity Propagation in Semi-Supervised Video Semantic Segmentation for Autonomous Flight
+  → https://arxiv.org/abs/2503.15676
+
+Cross-Modal and Uncertainty-Aware Agglomeration for Open-Vocabulary 3D Scene Understanding
+  → https://arxiv.org/abs/2503.16707
+
+SVLTA: Benchmarking Vision-Language Temporal Alignment via Synthetic Video Situation
+  → https://arxiv.org/abs/2405.09713
+
+Reason-before-Retrieve: One-Stage Reflective Chain-of-Thoughts for Training-Free Zero-Shot Composed Image Retrieval
+  → https://arxiv.org/abs/2412.11077
+
+DivPrune: Diversity-based Visual Token Pruning for Large Multimodal Models
+  → https://arxiv.org/abs/2503.02175
+
+Breaking the Low-Rank Dilemma of Linear Attention
+  → https://arxiv.org/abs/2411.07635
+
+EVPGS: Enhanced View Prior Guidance for Splatting-based Extrapolated View Synthesis
+  → https://arxiv.org/abs/2503.21816
+
+Perturb-and-Revise: Flexible 3D Editing with Generative Trajectories
+  → https://arxiv.org/abs/2412.05279
+
+Correlative and Discriminative Label Grouping for Multi-Label Visual Prompt Tuning
+  → https://arxiv.org/abs/2504.09990
+
+HyperLoRA: Parameter-Efficient Adaptive Generation for Portrait Synthesis
+  → https://arxiv.org/abs/2503.16944
+
+Toward Generalized Image Quality Assessment: Relaxing the Perfect Reference Quality Assumption
+  → https://arxiv.org/abs/2503.11221
+
+Blurred LiDAR for Sharper 3D: Robust Handheld 3D Scanning with Diffuse LiDAR and RGB
+  → https://arxiv.org/abs/2411.19474
+
+TAROT: Towards Essentially Domain-Invariant Robustness with Theoretical Justification
+  → https://arxiv.org/abs/2505.06580
+
+LLaVA-ST: A Multimodal Large Language Model for Fine-Grained Spatial-Temporal Understanding
+  → https://arxiv.org/abs/2501.08282
+
+DTGBrepGen: A Novel B-rep Generative Model through Decoupling Topology and Geometry
+  → https://arxiv.org/abs/2503.13110
+
+DecoupledGaussian: Object-Scene Decoupling for Physics-Based Interaction
+  → https://arxiv.org/abs/2503.05484
+
+ShotAdapter: Text-to-Multi-Shot Video Generation with Diffusion Models
+  → https://arxiv.org/abs/2505.07652
+
+Context-Aware Multimodal Pretraining
+  → https://arxiv.org/abs/2411.15099
+
+FSFM: A Generalizable Face Security Foundation Model via Self-Supervised Facial Representation Learning
+  → https://arxiv.org/abs/2412.12032
+
+Zero-1-to-A: Zero-Shot One Image to Animatable Head Avatars Using Video Diffusion
+  → https://arxiv.org/abs/2503.15851
+
+FlashSloth : Lightning Multimodal Large Language Models via Embedded Visual Compression
+  → https://arxiv.org/abs/2412.04317
+
+DiET-GS: Diffusion Prior and Event Stream-Assisted Motion Deblurring 3D Gaussian Splatting
+  → https://arxiv.org/abs/2503.24210
+
+Recurrence-Enhanced Vision-and-Language Transformers for Robust Multimodal Document Retrieval
+  → https://arxiv.org/abs/2503.01980
+
+TaoAvatar: Real-Time Lifelike Full-Body Talking Avatars for Augmented Reality via 3D Gaussian Splatting
+  → https://arxiv.org/abs/2503.17032
+
+Uni4D: Unifying Visual Foundation Models for 4D Modeling from a Single Video
+  → https://arxiv.org/abs/2503.21761
+
+AutoURDF: Unsupervised Robot Modeling from Point Cloud Frames Using Cluster Registration
+  → https://arxiv.org/abs/2412.05507
+
+Omni-ID: Holistic Identity Representation Designed for Generative Tasks
+  → https://arxiv.org/abs/2412.09694
+
+UniVAD: A Training-free Unified Model for Few-shot Visual Anomaly Detection
+  → https://arxiv.org/abs/2412.03342
+
+h-Edit: Effective and Flexible Diffusion-Based Editing via Doob's h-Transform
+  → https://arxiv.org/abs/2502.09655
+
+VideoSPatS: Video SPatiotemporal Splines for Disentangled Occlusion, Appearance and Motion Modeling and Editing
+  → https://arxiv.org/abs/2504.07146
+
+Towards Generalizable Scene Change Detection
+  → https://arxiv.org/abs/2409.06214
+
+Open Ad-hoc Categorization with Contextualized Feature Learning
+  → https://arxiv.org/abs/2512.16202
+
+Accurate Differential Operators for Hybrid Neural Fields
+  → https://arxiv.org/abs/2312.05984
+
+GenVDM: Generating Vector Displacement Maps From a Single Image
+  → https://arxiv.org/abs/2503.00605
+
+DropoutGS: Dropping Out Gaussians for Better Sparse-view Rendering
+  → https://arxiv.org/abs/2504.09491
+
+Quantization without Tears
+  → https://arxiv.org/abs/2411.13918
+
+Test-Time Visual In-Context Tuning
+  → https://arxiv.org/abs/2503.21777
+
+Feature4X: Bridging Any Monocular Video to 4D Agentic AI with Versatile Gaussian Feature Fields
+  → https://arxiv.org/abs/2503.20776
+
+RigGS: Rigging of 3D Gaussians for Modeling Articulated Objects in Videos
+  → https://arxiv.org/abs/2503.16822
+
+TensoFlow: Tensorial Flow-based Sampler for Inverse Rendering
+  → https://arxiv.org/abs/2503.18328
+
+Detail-Preserving Latent Diffusion for Stable Shadow Removal
+  → https://arxiv.org/abs/2412.17630
+
+STAR-Edge: Structure-aware Local Spherical Curve Representation for Thin-walled Edge Extraction from Unstructured Point Clouds
+  → https://arxiv.org/abs/2503.00801
+
+Radio Frequency Ray Tracing with Neural Object Representation for Enhanced RF Modeling
+  → https://arxiv.org/abs/2506.15183
+
+Do Computer Vision Foundation Models Learn the Low-level Characteristics of the Human Visual System?
+  → https://arxiv.org/abs/2502.20256
+
+DeDe: Detecting Backdoor Samples for SSL Encoders via Decoders
+  → https://arxiv.org/abs/2411.16154
+
+GG-SSMs: Graph-Generating State Space Models
+  → https://arxiv.org/abs/2412.12423
+
+DeCafNet: Delegate and Conquer for Efficient Temporal Grounding in Long Videos
+  → https://arxiv.org/abs/2505.16376
+
+AerialMegaDepth: Learning Aerial-Ground Reconstruction and View Synthesis
+  → https://arxiv.org/abs/2504.13157
+
+RainyGS: Efficient Rain Synthesis with Physically-Based Gaussian Splatting
+  → https://arxiv.org/abs/2503.21442
+
+Noise Diffusion for Enhancing Semantic Faithfulness in Text-to-Image Synthesis
+  → https://arxiv.org/abs/2411.16503
+
+HRAvatar: High-Quality and Relightable Gaussian Head Avatar
+  → https://arxiv.org/abs/2503.08224
+
+Stable Flow: Vital Layers for Training-Free Image Editing
+  → https://arxiv.org/abs/2411.14430
+
+CASP: Compression of Large Multimodal Models Based on Attention Sparsity
+  → https://arxiv.org/abs/2503.05936
+
+LIRM: Large Inverse Rendering Model for Progressive Reconstruction of Shape, Materials and View-dependent Radiance Fields
+  → https://arxiv.org/abs/2504.20026
+
+VoteFlow: Enforcing Local Rigidity in Self-Supervised Scene Flow
+  → https://arxiv.org/abs/2503.22328
+
+When Domain Generalization meets Generalized Category Discovery: An Adaptive Task-Arithmetic Driven Approach
+  → https://arxiv.org/abs/2503.14897
+
+A Flag Decomposition for Hierarchical Datasets
+  → https://arxiv.org/abs/2502.07782
+
+The PanAf-FGBG Dataset: Understanding the Impact of Backgrounds in Wildlife Behaviour Recognition
+  → https://arxiv.org/abs/2502.21201
+
+HumanRig: Learning Automatic Rigging for Humanoid Character in a Large Scale Dataset
+  → https://arxiv.org/abs/2412.02317
+
+COAP: Memory-Efficient Training with Correlation-Aware Gradient Projection
+  → https://arxiv.org/abs/2412.00071
+
+Memories of Forgotten Concepts
+  → https://arxiv.org/abs/2412.00782
+
+RoomTour3D: Geometry-Aware Video-Instruction Tuning for Embodied Navigation
+  → https://arxiv.org/abs/2412.08591
+
+OmniGen: Unified Image Generation
+  → https://arxiv.org/abs/2409.11340
+
+ICE: Intrinsic Concept Extraction from a Single Image via Diffusion Models
+  → https://arxiv.org/abs/2503.19902
+
+ASIGN: An Anatomy-aware Spatial Imputation Graphic Network for 3D Spatial Transcriptomics
+  → https://arxiv.org/abs/2412.03026
+
+Can Generative Video Models Help Pose Estimation?
+  → https://arxiv.org/abs/2412.16155
+
+Charm: The Missing Piece in ViT Fine-Tuning for Image Aesthetic Assessment
+  → https://arxiv.org/abs/2504.02522
+
+MMRL: Multi-Modal Representation Learning for Vision-Language Models
+  → https://arxiv.org/abs/2503.08497
+
+Segment This Thing: Foveated Tokenization for Efficient Point-Prompted Segmentation
+  → https://arxiv.org/abs/2506.11131
+
+PVC: Progressive Visual Token Compression for Unified Image and Video Processing in Large Vision-Language Models
+  → https://arxiv.org/abs/2412.09613
+
+Using Diffusion Priors for Video Amodal Segmentation
+  → https://arxiv.org/abs/2412.04623
+
+Augmented Deep Contexts for Spatially Embedded Video Coding
+  → https://arxiv.org/abs/2505.05309
+
+Fractal Calibration for Long-tailed Object Detection
+  → https://arxiv.org/abs/2410.11774
+
+ImViD: Immersive Volumetric Videos for Enhanced VR Engagement
+  → https://arxiv.org/abs/2503.14359
+
+SURGEON: Memory-Adaptive Fully Test-Time Adaptation via Dynamic Activation Sparsity
+  → https://arxiv.org/abs/2503.20354
+
+InPO: Inversion Preference Optimization with Reparametrized DDIM for Efficient Diffusion Model Alignment
+  → https://arxiv.org/abs/2503.18454
+
+Hybrid-Level Instruction Injection for Video Token Compression in Multi-modal Large Language Models
+  → https://arxiv.org/abs/2503.16036
+
+ChatGarment: Garment Estimation, Generation and Editing via Large Language Models
+  → https://arxiv.org/abs/2412.17811
+
+Immune: Improving Safety Against Jailbreaks in Multi-modal LLMs via Inference-Time Alignment
+  → https://arxiv.org/abs/2411.18688
+
+Self-supervised ControlNet with Spatio-Temporal Mamba for Real-world Video Super-resolution
+  → https://arxiv.org/abs/2506.01037
+
+PSBD: Prediction Shift Uncertainty Unlocks Backdoor Detection
+  → https://arxiv.org/abs/2406.05826
+
+MambaOut: Do We Really Need Mamba for Vision?
+  → https://arxiv.org/abs/2405.07992
+
+TreeMeshGPT: Artistic Mesh Generation with Autoregressive Tree Sequencing
+  → https://arxiv.org/abs/2503.11629
+
+Continuous Locomotive Crowd Behavior Generation
+  → https://arxiv.org/abs/2504.04756
+
+Visual Agentic AI for Spatial Reasoning with a Dynamic API
+  → https://arxiv.org/abs/2502.06787
+
+KVQ: Boosting Video Quality Assessment via Saliency-guided Local Perception
+  → https://arxiv.org/abs/2503.10259
+
+LongVALE: Vision-Audio-Language-Event Benchmark Towards Time-Aware Omni-Modal Perception of Long Videos
+  → https://arxiv.org/abs/2411.19772
+
+Progressive Focused Transformer for Single Image Super-Resolution
+  → https://arxiv.org/abs/2503.20337
+
+Multi-View Pose-Agnostic Change Localization with Zero Labels
+  → https://arxiv.org/abs/2412.03911
+
+SaMam: Style-aware State Space Model for Arbitrary Image Style Transfer
+  → https://arxiv.org/abs/2503.15934
+
+PreciseCam: Precise Camera Control for Text-to-Image Generation
+  → https://arxiv.org/abs/2501.12910
+
+Tora: Trajectory-oriented Diffusion Transformer for Video Generation
+  → https://arxiv.org/abs/2407.21705
+
+Volumetrically Consistent 3D Gaussian Rasterization
+  → https://arxiv.org/abs/2410.01804
+
+Text-guided Sparse Voxel Pruning for Efficient 3D Visual Grounding
+  → https://arxiv.org/abs/2502.10392
+
+Common3D: Self-Supervised Learning of 3D Morphable Models for Common Objects in Neural Feature Space
+  → https://arxiv.org/abs/2504.21749
+
+One-shot 3D Object Canonicalization based on Geometric and Semantic Consistency
+  → https://arxiv.org/abs/2412.01506
+
+VLsI: Verbalized Layers-to-Interactions from Large to Small Vision Language Models
+  → https://arxiv.org/abs/2412.01822
+
+Unsupervised Foundation Model-Agnostic Slide-Level Representation Learning
+  → https://arxiv.org/abs/2411.13623
+
+ShowHowTo: Generating Scene-Conditioned Step-by-Step Visual Instructions
+  → https://arxiv.org/abs/2412.01987
+
+Advancing Semantic Future Prediction through Multimodal Visual Sequence Transformers
+  → https://arxiv.org/abs/2501.08303
+
+GET: Unlocking the Multi-modal Potential of CLIP for Generalized Category Discovery
+  → https://arxiv.org/abs/2403.09974
+
+MMAudio: Taming Multimodal Joint Training for High-Quality Video-to-Audio Synthesis
+  → https://arxiv.org/abs/2412.15322
+
+Consistency Posterior Sampling for Diverse Image Synthesis
+  → https://arxiv.org/abs/2410.02078
+
+IMFine: 3D Inpainting via Geometry-guided Multi-view Refinement
+  → https://arxiv.org/abs/2503.04501
+
+OFER: Occluded Face Expression Reconstruction
+  → https://arxiv.org/abs/2410.21629
+
+SeaLion: Semantic Part-Aware Latent Point Diffusion Models for 3D Generation
+  → https://arxiv.org/abs/2505.17721
+
+Toward Real-world BEV Perception: Depth Uncertainty Estimation via Gaussian Splatting
+  → https://arxiv.org/abs/2504.01957
+
+Reanimating Images using Neural Representations of Dynamic Stimuli
+  → https://arxiv.org/abs/2406.02659
+
+Omnidirectional Multi-Object Tracking
+  → https://arxiv.org/abs/2503.04565
+
+Potential Field Based Deep Metric Learning
+  → https://arxiv.org/abs/2405.18560
+
+Directional Label Diffusion Model for Learning from Noisy Labels
+  → https://arxiv.org/abs/2012.05458
+
+CTRL-D: Controllable Dynamic 3D Scene Editing with Personalized 2D Diffusion
+  → https://arxiv.org/abs/2412.01792
+
+Do Visual Imaginations Improve Vision-and-Language Navigation Agents?
+  → https://arxiv.org/abs/2503.16394
+
+TailedCore: Few-Shot Sampling for Unsupervised Long-Tail Noisy Anomaly Detection
+  → https://arxiv.org/abs/2504.02775
+
+Text Embedding is Not All You Need: Attention Control for Text-to-Image Semantic Alignment with Text Self-Attention Maps
+  → https://arxiv.org/abs/2411.15236
+
+Golden Cudgel Network for Real-Time Semantic Segmentation
+  → https://arxiv.org/abs/2503.03325
+
+Co-op: Correspondence-based Novel Object Pose Estimation
+  → https://arxiv.org/abs/2503.17731
+
+MV-MATH: Evaluating Multimodal Math Reasoning in Multi-Visual Contexts
+  → https://arxiv.org/abs/2407.12023
+
+Dual Prompting Image Restoration with Diffusion Transformers
+  → https://arxiv.org/abs/2504.17825
+
+DEFOM-Stereo: Depth Foundation Model Based Stereo Matching
+  → https://arxiv.org/abs/2501.09466
+
+Type-R: Automatically Retouching Typos for Text-to-Image Generation
+  → https://arxiv.org/abs/2411.18159
+
+High-Fidelity Relightable Monocular Portrait Animation with Lighting-Controllable Video Diffusion Model
+  → https://arxiv.org/abs/2502.19894
+
+Ouroboros3D: Image-to-3D Generation via 3D-aware Recursive Diffusion
+  → https://arxiv.org/abs/2406.03184
+
+InteractionMap: Improving Online Vectorized HDMap Construction with Interaction
+  → https://arxiv.org/abs/2503.21659
+
+Overcoming Shortcut Problem in VLM for Robust Out-of-Distribution Detection
+  → https://arxiv.org/abs/2401.14159
+
+Effective Cloud Removal for Remote Sensing Images by an Improved Mean-Reverting Denoising Model with Elucidated Design Space
+  → https://arxiv.org/abs/2503.23717
+
+DynamicScaler: Seamless and Scalable Video Generation for Panoramic Scenes
+  → https://arxiv.org/abs/2401.06578
+
+High Dynamic Range Video Compression: A Large-Scale Benchmark Dataset and A Learned Bit-depth Scalable Compression Algorithm
+  → https://arxiv.org/abs/2503.00410
+
+V-Stylist: Video Stylization via Collaboration and Reflection of MLLM Agents
+  → https://arxiv.org/abs/2503.12077
+
+Identity-Preserving Text-to-Video Generation by Frequency Decomposition
+  → https://arxiv.org/abs/2411.17440
+
+PromptHMR: Promptable Human Mesh Recovery
+  → https://arxiv.org/abs/2504.06397
+
+Associative Transformer
+  → https://arxiv.org/abs/2309.12862
+
+Sparse Point Cloud Patches Rendering via Splitting 2D Gaussians
+  → https://arxiv.org/abs/2505.09413
+
+Multi-focal Conditioned Latent Diffusion for Person Image Synthesis
+  → https://arxiv.org/abs/2503.15686
+
+ICT: Image-Object Cross-Level Trusted Intervention for Mitigating Object Hallucination in Large Vision-Language Models
+  → https://arxiv.org/abs/2411.15268
+
+Steepest Descent Density Control for Compact 3D Gaussian Splatting
+  → https://arxiv.org/abs/2505.05587
+
+Mitigating Hallucinations in Large Vision-Language Models via DPO: On-Policy Data Hold the Key
+  → https://arxiv.org/abs/2501.09695
+
+Bridging Modalities: Improving Universal Multimodal Retrieval by Multimodal Large Language Models
+  → https://arxiv.org/abs/2412.16855
+
+Generative Gaussian Splatting for Unbounded 3D City Generation
+  → https://arxiv.org/abs/2406.06526
+
+One-for-More: Continual Diffusion Model for Anomaly Detection
+  → https://arxiv.org/abs/2502.19848
+
+
+PAPERS WITHOUT ARXIV LINKS:
+----------------------------------------------------------------------
+Unleashing In-context Learning of Autoregressive Models for Few-shot Image Manipulation
+  → Project page: https://bolinlai.github.io/projects/InstaManip/
+
+Splatter-360: Generalizable 360 Gaussian Splatting for Wide-baseline Panoramic Images
+  → Project page: https://3d-aigc.github.io/Splatter-360/
+
+A Unified, Resilient, and Explainable Adversarial Patch Detector
+  → Project page: https://tbvl22.github.io/website/home.html
+
+Advancing Generalizable Tumor Segmentation with Anomaly-Aware Open-Vocabulary Attention Maps and Frozen Foundation Diffusion Models
+  → Project page: https://github.com/Yankai96/DiffuGTS
+
+DPFlow: Adaptive Optical Flow Estimation with a Dual-Pyramid Framework
+  → Project page: https://hmorimitsu.com/publication/2025-cvpr-dpflow/
+
+Condensing Action Segmentation Datasets via Generative Network Inversion
+  → Project page: https://www.comp.nus.edu.sg/~dinggd/projects/cas/cas.html
+
+Free-viewpoint Human Animation with Pose-correlated Reference Selection
+  → Project page: https://harlanhong.github.io/publications/fvhuman/index.html
+
+SyncSDE: A Probabilistic Framework for Diffusion Synchronization
+  → Project page: https://hjl1013.github.io/SyncSDE/
+
+Task-Specific Gradient Adaptation for Few-Shot One-Class Classification
+  → Project page: https://github.com/noragami2333/TSGA
+
+Focusing on Tracks for Online Multi-Object Tracking
+  → Project page: https://github.com/kamkyu94/TrackTrack
+
+Temporal Score Analysis for Understanding and Correcting Diffusion Artifacts
+  → Project page: https://yucao16.github.io/ASCED/
+
+Do Your Best and Get Enough Rest for Continual Learning
+  → Project page: https://github.com/hankyul2/ViewBatchModel
+
+Vision-Guided Action: Enhancing 3D Human Motion Prediction with Gaze-informed Affordance in 3D Scenes
+  → Project page: https://gap3ds.github.io/
+
+ObjectMover: Generative Object Movement with Video Prior
+  → Project page: https://xinyu-andy.github.io/ObjMover/
+
+LoTUS: Large-Scale Machine Unlearning with a Taste of Uncertainty
+  → Project page: https://cspartalis.github.io/publication/2025-04-03-spartalis2025lotus
+
+Mind the Trojan Horse: Image Prompt Adapter Enabling Scalable and Deceptive Jailbreaking
+  → Project page: https://github.com/fhdnskfbeuv/attackIPA
+
+Silence is Golden: Leveraging Adversarial Examples to Nullify Audio Control in LDM-based Talking-Head Generation
+  → Project page: https://github.com/yuangan/Silencer
+
+RNG: Relightable Neural Gaussians
+  → Project page: https://whois-jiahui.fun/project_pages/RNG/
+
+PIDSR: Complementary Polarized Image Demosaicing and Super-Resolution
+  → Project page: https://github.com/PRIS-CV/PIDSR
+
+TAMT: Temporal-Aware Model Tuning for Cross-Domain Few-Shot Action Recognition
+  → Project page: https://github.com/TJU-YDragonW/TAMT
+
+GauCho: Gaussian Distributions with Cholesky Decomposition for Oriented Object Detection
+  → Project page: https://github.com/jhlmarques/GauCho
+
+Mind the Gap: Detecting Black-box Adversarial Attacks in the Making through Query Update Analysis
+  → Project page: https://github.com/jpark04-qub/GWAD
+
+PersonaHOI: Effortlessly Improving Face Personalization in Human-Object Interaction Generation
+  → Project page: https://github.com/JoyHuYY1412/PersonaHOI
+
+V^2Dial: Unification of Video and Visual Dialog via Multimodal Experts
+  → Project page: https://www.collaborative-ai.org/publications/abdessaied25_cvpr/
+
+Let Samples Speak: Mitigating Spurious Correlation by Exploiting the Clusterness of Samples
+  → Project page: https://davelee-uestc.github.io/nsf_cvpr25
+
+RGBAvatar: Reduced Gaussian Blendshapes for Online Modeling of Head Avatars
+  → Project page: https://gapszju.github.io/RGBAvatar/
+
+Real-time Free-view Human Rendering from Sparse-view RGB Videos using Double Unprojected Textures
+  → Project page: https://vcai.mpi-inf.mpg.de/projects/DUT/
+
+5%>100%: Breaking Performance Shackles of Full Fine-Tuning on Visual Recognition Tasks
+  → Project page: https://github.com/Leiyi-Hu/mona
+
+HD-EPIC: A Highly-Detailed Egocentric Video Dataset
+  → Project page: https://hd-epic.github.io/
+
+LatentHOI: On the Generalizable Hand Object Motion Generation with Latent Hand Diffusion.
+  → Project page: https://github.com/jojo23333/LatetHOI
+
+Practical Solutions to the Relative Pose of Three Calibrated Cameras
+  → Project page: https://github.com/kocurvik/threeview
+
+LITA-GS: Illumination-Agnostic Novel View Synthesis via Reference-Free 3D Gaussian Splatting and Physical Priors
+  → Project page: https://github.com/LowLevelAI/LITA-GS
+
+PhyT2V: LLM-Guided Iterative Self-Refinement for Physics-Grounded Text-to-Video Generation
+  → Project page: https://github.com/pittisl/PhyT2V
+
+HOTFormerLoc: Hierarchical Octree Transformer for Versatile Lidar Place Recognition Across Ground and Aerial Views
+  → Project page: https://csiro-robotics.github.io/HOTFormerLoc
+
+Electromyography-Informed Facial Expression Reconstruction for Physiological-Based Synthesis and Analysis
+  → Project page: https://eifer-mam.github.io/
+
+SwiftEdit: Lightning Fast Text-Guided Image Editing via One-Step Diffusion
+  → Project page: https://swift-edit.github.io/
+
+Flowing from Words to Pixels: A Noise-Free Framework for Cross-Modality Evolution
+  → Project page: https://cross-flow.github.io/
+
+PanoGS: Gaussian-based Panoptic Segmentation for 3D Open Vocabulary Scene Understanding
+  → Project page: https://zju3dv.github.io/panogs/
+
+g3D-LF: Generalizable 3D-Language Feature Fields for Embodied Tasks
+  → Project page: https://github.com/MrZihan/g3D-LF
+
+Learning Affine Correspondences by Integrating Geometric Constraints
+  → Project page: https://github.com/stilcrad/DenseAffine
+
+Detecting Open World Objects via Partial Attribute Assignment
+  → Project page: https://github.com/muliyangm/PASS
+
+Towards a Universal Synthetic Video Detector: From Face or Background Manipulations to Fully AI-Generated Content
+  → Project page: http://rohit-kundu.github.io/UNITE
+
+TokenFlow: Unified Image Tokenizer for Multimodal Understanding and Generation
+  → Project page: https://byteflow-ai.github.io/TokenFlow/
+
+Stochastic Human Motion Prediction with Memory of Action Transition and Action Characteristic
+  → Project page: https://hyqlat.github.io/STABACB.github.io/
+
+Feature Selection for Latent Factor Models
+  → Project page: https://github.com/barbua/FS-LFA
+
+Faster Parameter-Efficient Tuning with Token Redundancy Reduction
+  → Project page: github.com/kyk120/fpet
+
+DeepLA-Net: Very Deep Local Aggregation Networks for Point Cloud Analysis
+  → Project page: https://github.com/zeng-ziyin/DeepLA-Net
+
+ZeroGrasp: Zero-Shot Shape Reconstruction Enabled Robotic Grasping
+  → Project page: https://sh8.io/#/zerograsp
+
+PTDiffusion: Free Lunch for Generating Optical Illusion Hidden Pictures with Phase-Transferred Diffusion Model
+  → Project page: https://xianggao1102.github.io/PTDiffusion_webpage/
+
+LoRA Recycle: Unlocking Tuning-Free Few-Shot Adaptability in Visual Foundation Models by Recycling Pre-Tuned LoRAs
+  → Project page: https://github.com/Egg-Hu/LoRA-Recycle
+
+Explainable Saliency: Articulating Reasoning with Contextual Prioritization
+  → Project page: https://github.com/NuoChen1203/Explainable_Saliency
+
+Zero-shot RGB-D Point Cloud Registration with Pre-trained Large Vision Model
+  → Project page: https://github.com/Jiang-HB/ZeroMatch
+
+SocialGesture: Delving into Multi-person Gesture Understanding
+  → Project page: https://www.irohxucao.com/SocialGesture/
+
+Towards Unbiased and Robust Spatio-Temporal Scene Graph Generation and Anticipation
+  → Project page: https://rohithpeddi.github.io/#/impartail
+
+DexHandDiff: Interaction-aware Diffusion Planning for Adaptive Dexterous Manipulation
+  → Project page: https://dexdiffuser.github.io/
+
+Enhancing 3D Gaze Estimation in the Wild using Weak Supervision with Gaze Following Labels
+  → Project page: https://github.com/idiap/gaze3d
+
+ImagineFSL: Self-Supervised Pretraining Matters on Imagined Base Set for VLM-based Few-shot Learning
+  → Project page: http://peihuali.org/ImagineFSL/
+
+The Language of Motion: Unifying Verbal and Non-verbal Language of 3D Human Motion
+  → Project page: https://languageofmotion.github.io/
+
+Towards Stable and Storage-efficient Dataset Distillation: Matching Convexified Trajectory
+  → Project page: https://github.com/Zhong0x29a/MCT
+
+One Model for ALL: Low-Level Task Interaction Is a Key to Task-Agnostic Image Fusion
+  → Project page: https://github.com/AWCXV/GIFNet
+
+Noise Calibration and Spatial-Frequency Interactive Network for STEM Image Enhancement
+  → Project page: https://github.com/HeasonLee/SFIN
+
+HOT3D: Hand and Object Tracking in 3D from Egocentric Multi-View Videos
+  → Project page: https://facebookresearch.github.io/hot3d/
+
+SpecTRe-GS: Modeling Highly Specular Surfaces with Reflected Nearby Objects by Tracing Rays in 3D Gaussian Splatting
+  → Project page: https://spectre-gs.github.io
+
+Enhancing Privacy-Utility Trade-offs to Mitigate Memorization in Diffusion Models
+  → Project page: http://chenchen-usyd.github.io/PRSS-Project-Page/
+
+LiveCC: Learning Video LLM with Streaming Speech Transcription at Scale
+  → Project page: https://showlab.github.io/livecc/
+
+MV-SSM: Multi-View State Space Modeling for 3D Human Pose Estimation
+  → Project page: https://aviralchharia.github.io/MV-SSM
+
+Data Distributional Properties As Inductive Bias for Systematic Generalization
+  → Project page: https://github.com/fdelrio89/data-systematic
+
+CaMuViD: Calibration-Free Multi-View Detection
+  → Project page: https://amiretefaghi.github.io/Camuvid.html
+
+A Unified Latent Schrödinger Bridge Diffusion Model for Unsupervised Anomaly Detection and Localization
+  → Project page: https://shilhoraakshaypatel.github.io/LASB/
+
+Detection-Friendly Nonuniformity Correction: A Union Framework for Infrared UAV Target Detection
+  → Project page: https://github.com/IVPLaboratory/UniCD
+
+Mimic In-Context Learning for Multimodal Tasks
+  → Project page: https://github.com/Kamichanw/MimIC
+
+PromptHash: Affinity-Prompted Collaborative Cross-Modal Learning for Adaptive Hashing Retrieval
+  → Project page: https://github.com/ShiShuMo/PromptHash
+
+OmniManip: Towards General Robotic Manipulation via Object-Centric Interaction Primitives as Spatial Constraints
+  → Project page: https://omnimanip.github.io/
+
+Rethinking Epistemic and Aleatoric Uncertainty for Active Open-Set Annotation: An Energy-Based Approach
+  → Project page: https://github.com/chenchenzong/EAOA
+
+Scale Efficient Training for Large Datasets
+  → Project page: https://github.com/mrazhou/SeTa
+
+Preserving Clusters in Prompt Learning for Unsupervised Domain Adaptation
+  → Project page: https://github.com/VuongLong/Clustering-Reinforcement-Prompt-Learning
+
+MonoTAKD: Teaching Assistant Knowledge Distillation for Monocular 3D Object Detection
+  → Project page: https://github.com/hoiliu-0801/MonoTAKD
+
+Hearing Anywhere in Any Environment
+  → Project page: https://dragonliu1995.github.io/hearinganywhereinanyenvironment/
+
+NoPain: No-box Point Cloud Attack via Optimal Transport Singular Boundary
+  → Project page: https://github.com/cognaclee/nopain
+
+StageDesigner: Artistic Stage Generation for Scenography via Theater Scripts
+  → Project page: https://deadsmither5.github.io/2025/01/03/StageDesigner/
+
+LMO: Linear Mamba Operator for MRI Reconstruction
+  → Project page: https://github.com/ZhengJianwei2/LMO
+
+Rethinking Decoder Design: Improving Biomarker Segmentation Using Depth-to-Space Restoration and Residual Linear Attention
+  → Project page: https://github.com/saadwazir/MCADS-Decoder
+
+ViUniT: Visual Unit Tests for More Robust Visual Programming
+  → Project page: https://artemisp.github.io/viunit/
+
+Tartan IMU: A Light Foundation Model for Inertial Positioning in Robotics
+  → Project page: https://superodometry.com/tartanimu
+
+Interactive Medical Image Analysis with Concept-based Similarity Reasoning
+  → Project page: https://github.com/tadeephuy/InteractCSR
+
+SPARC: Score Prompting and Adaptive Fusion for Zero-Shot Multi-Label Recognition in Vision-Language Models
+  → Project page: https://github.com/kjmillerCURIS/SPARC
+
+High-Fidelity Lightweight Mesh Reconstruction from Point Clouds
+  → Project page: https://github.com/CharizardChenZhang/LightweightMR
+
+HMAR: Efficient Hierarchical Masked Auto-Regressive Image Generation
+  → Project page: https://research.nvidia.com/labs/dir/hmar/
+
+Reproducible Vision-Language Models Meet Concepts Out of Pre-Training
+  → Project page: https://m-huangx.github.io/laion_beyond/
+
+FluxSpace: Disentangled Semantic Editing in Rectified Flow Models
+  → Project page: fluxspace.github.io
+
+From Laboratory to Real World: A New Benchmark Towards Privacy-Preserved Visible-Infrared Person Re-Identification
+  → Project page: https://github.com/Joey623/L2RW
+
+PIAD: Pose and Illumination agnostic Anomaly Detection
+  → Project page: https://kaichen-yang.github.io/piad/
+
+Descriptor-In-Pixel : Point-Feature Tracking For Pixel Processor Arrays
+  → Project page: https://lauriebose.github.io/DIP/
+
+Consistent Normal Orientation for 3D Point Clouds via Least Squares on Delaunay Graph
+  → Project page: https://github.com/bizerfr/normal-orientation-lsdg
+
+HUSH: Holistic Panoramic 3D Scene Understanding using Spherical Harmonics
+  → Project page: https://vision3d-lab.github.io/hush/
+
+Change3D: Revisiting Change Detection and Captioning from A Video Modeling Perspective
+  → Project page: https://zhuduowang.github.io/Change3D
+
+Hybrid Concept Bottleneck Models
+  → Project page: https://github.com/ly1998117/HybridCBM
+
+Knowledge-Aligned Counterfactual-Enhancement Diffusion Perception for Unsupervised Cross-Domain Visual Emotion Recognition
+  → Project page: https://yinwen2019.github.io/ucdver/
+
+Image Quality Assessment: Investigating Causal Perceptual Effects with Abductive Counterfactual Inference
+  → Project page: https://github.com/Land5cape/DeepCausalQuality
+
+AnimateAnything: Consistent and Controllable Animation for Video Generation
+  → Project page: https://yu-shaonian.github.io/Animate_Anything/
+
+GenAssets: Generating in-the-wild 3D Assets in Latent Space
+  → Project page: https://waabi.ai/genassets
+
+EchoTraffic: Enhancing Traffic Anomaly Understanding with Audio-Visual Insights
+  → Project page: https://github.com/HarryHsing/EchoTraffic
+
+AG-VPReID: A Challenging Large-Scale Benchmark for Aerial-Ground Video-based Person Re-Identification
+  → Project page: https://github.com/agvpreid25/AG-VPReID
+
+Learning Heterogeneous Tissues with Mixture of Experts for Gigapixel Whole Slide Images
+  → Project page: https://github.com/wjx-error/PAMoE
+
+CLIP-driven Coarse-to-fine Semantic Guidance for Fine-grained Open-set Semi-supervised Learning
+  → Project page: https://github.com/LxxxxK/CFSG-CLIP.git
+
+BIGS: Bimanual Category-agnostic Interaction Reconstruction from Monocular Videos via 3D Gaussian Splatting
+  → Project page: https://github.com/On-JungWoan/BIGS
+
+Symmetry Strikes Back: From Single-Image Symmetry Detection to 3D Generation
+  → Project page: https://ryanxli.github.io/reflect3d/index.html
+
+Q-DiT: Accurate Post-Training Quantization for Diffusion Transformers
+  → Project page: https://q-dit.github.io/
+
+CTRL-O: Language-Controllable Object-Centric Visual Representation Learning
+  → Project page: https://ctrl-o-paper.github.io/
+
+GO-N3RDet: Geometry Optimized NeRF-enhanced 3D Object Detector
+  → Project page: https://github.com/ZechuanLi/GO-N3RDet
+
+Optical-Flow Guided Prompt Optimization for Coherent Video Generation
+  → Project page: https://motionprompt.github.io/
+
+Bias for Action: Video Implicit Neural Representations with Bias Modulation
+  → Project page: https://alpoler.github.io/actioner
+
+BG-Triangle: Bézier Gaussian Triangle for 3D Vectorization and Rendering
+  → Project page: https://wuminye.github.io/projects/BGTriangle/
+
+Multi-subject Open-set Personalization in Video Generation
+  → Project page: https://snap-research.github.io/open-set-video-personalization/
+
+DropGaussian: Structural Regularization for Sparse-view Gaussian Splatting
+  → Project page: https://github.com/DCVL-3D/DropGaussian_release
+
+Robust Message Embedding via Attention Flow-Based Steganography
+  → Project page: https://github.com/huayuan4396/RMSteg
+
+DualPM: Dual Posed-Canonical Point Maps for 3D Shape and Pose Reconstruction
+  → Project page: https://dualpm.github.io/
+
+CALICO: Part-Focused Semantic Co-Segmentation with Large Vision-Language Models
+  → Project page: https://plan-lab.github.io/calico
+
+ClimbingCap: Multi-Modal Dataset and Method for Rock Climbing in World Coordinate
+  → Project page: http://www.lidarhumanmotion.net/climbingcap/
+
+MVDoppler-Pose: Multi-Modal Multi-View mmWave Sensing for Long-Distance Self-Occluded Human Walking Pose Estimation
+  → Project page: https://mvdoppler-pose.github.io
+
+Shape Abstraction via Marching Differentiable Support Functions
+  → Project page: https://inrol.github.io/inrol-mdsf/
+
+Rethinking Correspondence-based Category-Level Object Pose Estimation
+  → Project page: https://renhuan1999.github.io/SpotPose
+
+Universal Scene Graph Generation
+  → Project page: https://sqwu.top/USG/
+
+Bayesian Prompt Flow Learning for Zero-Shot Anomaly Detection
+  → Project page: https://github.com/xiaozhen228/Bayes-PFL
+
+Neural LightRig: Unlocking Accurate Object Normal and Material Estimation with Multi-Light Diffusion
+  → Project page: https://projects.zxhezexin.com/neural-lightrig/
+
+Human-centered Interactive Learning via MLLMs for Text-to-Image Person Re-identification
+  → Project page: https://github.com/QinYang79/ICL
+
+Flexible Group Count Enables Hassle-Free Structured Pruning
+  → Project page: https://github.com/MorrisZJ/LeanFlex-GKP
+
+AesthetiQ: Enhancing Graphic Layout Design via Aesthetic-Aware Preference Alignment of Multi-modal Large Language Models
+  → Project page: https://mdsrlab.github.io/2025/03/01/AesthetiQ-CVPR.html
+
+SocialMOIF: Multi-Order Intention Fusion for Pedestrian Trajectory Prediction
+  → Project page: https://github.com/XiaodZhao/SocialMOIF
+
+HistoFS: Non-IID Histopathologic Whole Slide Image Classification via Federated Style Transfer with RoI-Preserving
+  → Project page: https://lalakitchen.github.io/HistoFS/
+
+NADER: Neural Architecture Design via Multi-Agent Collaboration
+  → Project page: https://yang-ze-kang.github.io/NADER/
+
+PointLoRA: Low-Rank Adaptation with Token Selection for Point Cloud Learning
+  → Project page: https://github.com/songw-zju/PointLoRA
+
+Feature-Preserving Mesh Decimation for Normal Integration
+  → Project page: https://moritzheep.github.io/anisotropic-screen-meshing
+
+MARBLE: Material Recomposition and Blending in CLIP-Space
+  → Project page: https://marblecontrol.github.io
+
+CH3Depth: Efficient and Flexible Depth Foundation Model with Flow Matching
+  → Project page: https://github.com/lijia7/CH3Depth
+
+A Semantic Knowledge Complementarity based Decoupling Framework for Semi-supervised Class-imbalanced Medical Image Segmentation
+  → Project page: https://github.com/yinguanchun/SKCDF
+
+Prosody-Enhanced Acoustic Pre-training and Acoustic-Disentangled Prosody Adapting for Movie Dubbing
+  → Project page: https://zzdoog.github.io/ProDubber/
+
+Prior-free 3D Object Tracking
+  → Project page: https://github.com/songxiuqiang/BIT.git
+
+ETAP: Event-based Tracking of Any Point
+  → Project page: https://github.com/tub-rip/ETAP
+
+Free Lunch Enhancements for Multi-modal Crowd Counting
+  → Project page: https://github.com/HenryCilence/Free-Lunch-Multimodal-Counting
+
+NVComposer: Boosting Generative Novel View Synthesis with Multiple Sparse and Unposed Images
+  → Project page: https://lg-li.github.io/project/nvcomposer
+
+Improving Adversarial Transferability on Vision Transformers via Forward Propagation Refinement
+  → Project page: https://github.com/RYC-98/FPR
+
+Any6D: Model-free 6D Pose Estimation of Novel Object
+  → Project page: https://sites.google.com/view/taeyeop-lee/any6d
+
+Flash3D: Super-scaling Point Transformers through Joint Hardware-Geometry Locality
+  → Project page: https://github.com/liyanc/Flash3DTransformer
+
+Learning Occlusion-Robust Vision Transformers for Real-Time UAV Tracking
+  → Project page: https://github.com/wuyou3474/ORTrack
+
+DeepCompress-ViT: Rethinking Model Compression to Enhance Efficiency of Vision Transformers at the Edge
+  → Project page: https://github.com/ML-Security-Research-LAB/DeepCompress-ViT
+
+Dual-view X-ray Detection: Can AI Detect Prohibited Items from Dual-view X-ray Images like Humans?
+  → Project page: https://github.com/rstao-bjtu/LDXray
+
+Generalized Few-shot 3D Point Cloud Segmentation with Vision-Language Model
+  → Project page: https://github.com/ZhaochongAn/GFS-VL
+
+MUST: The First Dataset and Unified Framework for Multispectral UAV Single Object Tracking
+  → Project page: https://github.com/q2479036243/MUST-Multispectral-UAV-Single-Object-Tracking
+
+Black Hole-Driven Identity Absorbing in Diffusion Models
+  → Project page: https://mshaheryar91.github.io/bia.github.io/
+
+CheckManual: A New Challenge and Benchmark for Manual-based Appliance Manipulation
+  → Project page: https://sites.google.com/view/checkmanual
+
+RestorGS: Depth-aware Gaussian Splatting for Efficient 3D Scene Restoration
+  → Project page: https://kevinjoee.github.io/
+
+VTON 360: High-Fidelity Virtual Try-On from Any Viewing Direction
+  → Project page: https://scnuhealthy.github.io/VTON360/
+
+EdgeMovingNet: Edge-preserving Point Cloud Reconstruction via Joint Geometry Features
+  → Project page: https://github.com/Martinyxr/EdgeMovingNet
+
+InterAct: Advancing Large-Scale Versatile 3D Human-Object Interaction Generation
+  → Project page: https://github.com/wzyabcas/InterAct
+
+SketchFusion: Learning Universal Sketch Features through Fusing Foundation Models
+  → Project page: https://subhadeepkoley.github.io/SketchFusion/
+
+CroCoDL: Cross-device Collaborative Dataset for Localization
+  → Project page: https://localizoo.com/crocodl/
+
+PURA: Parameter Update-Recovery Test-Time Adaption for RGB-T Tracking
+  → Project page: https://melantech.github.io/PURA/
+
+Dora: Sampling and Benchmarking for 3D Shape Variational Auto-Encoders
+  → Project page: https://aruichen.github.io/Dora/
+
+LC-Mamba: Local and Continuous Mamba with Shifted Windows for Frame Interpolation
+  → Project page: https://github.com/Miinuuu/LC-Mamba
+
+EgoLife: Towards Egocentric Life Assistant
+  → Project page: https://egolife-ai.github.io/
+
+Scene-agnostic Pose Regression for Visual Localization
+  → Project page: https://junweizheng93.github.io/publications/SPR/SPR.html
+
+UniNet: A Contrastive Learning-guided Unified Framework with Feature Selection for Anomaly Detection
+  → Project page: https://pangdatangtt.github.io/
+
+MIMO: A Medical Vision Language Model with Visual Referring Multimodal Input and Pixel Grounding Multimodal Output
+  → Project page: https://github.com/pkusixspace/MIMO
+
+XLRS-Bench: Could Your Multimodal LLMs Understand Extremely Large Ultra-High-Resolution Remote Sensing Imagery?
+  → Project page: https://xlrs-bench.github.io/
+
+Exact: Exploring Space-Time Perceptive Clues for Weakly Supervised Satellite Image Time Series Semantic Segmentation
+  → Project page: https://github.com/MiSsU-HH/Exact
+
+JamMa: Ultra-lightweight Local Feature Matching with Joint Mamba
+  → Project page: leoluxxx.github.io/JamMa-page/
+
+Unseen Visual Anomaly Generation
+  → Project page: https://github.com/EPFL-IMOS/AnomalyAny
+
+Face Forgery Video Detection via Temporal Forgery Cue Unraveling
+  → Project page: https://www.youtube.com/watch?v=Pcv07yuHqPA
+
+HuMoCon: Concept Discovery for Human Motion Understanding
+  → Project page: https://qhfang.github.io/papers/humocon.html
+
+MITracker: Multi-View Integration for Visual Object Tracking
+  → Project page: https://mii-laboratory.github.io/MITracker/
+
+ArcPro: Architectural Programs for Structured 3D Abstraction of Sparse Points
+  → Project page: https://vcc.tech/research/2025/ArcPro
+
+EchoMatch: Partial-to-Partial Shape Matching via Correspondence Reflection
+  → Project page: https://echo-match.github.io/
+
+OODD: Test-time Out-of-Distribution Detection with Dynamic Dictionary
+  → Project page: https://github.com/zxk1212/OODD
+
+Exploring Intrinsic Normal Prototypes within a Single Image for Universal Anomaly Detection
+  → Project page: https://github.com/luow23/INP-Former
+
+SinGS: Animatable Single-Image Human Gaussian Splats with Kinematic Priors
+  → Project page: https://eavianwoo.github.io/singsPage
+
+SALAD: Skeleton-aware Latent Diffusion for Text-driven Motion Generation and Editing
+  → Project page: https://seokhyeonhong.github.io/projects/salad/
+
+On-Device Self-Supervised Learning of Low-Latency Monocular Depth from Only Events
+  → Project page: https://mavlab.tudelft.nl/depth_from_events/
+
+Learning with Noisy Triplet Correspondence for Composed Image Retrieval
+  → Project page: https://github.com/CharlesNeilWilliams/TME
+
+Certified Human Trajectory Prediction
+  → Project page: https://s-attack.github.io/
+
+iSegMan: Interactive Segment-and-Manipulate 3D Gaussians
+  → Project page: https://zhao-yian.github.io/iSegMan/
+
+SoundVista: Novel-View Ambient Sound Synthesis via Visual-Acoustic Binding
+  → Project page: https://yoyomimi.github.io/SoundVista.github.io/
+
+Few-shot Personalized Scanpath Prediction
+  → Project page: https://github.com/cvlab-stonybrook/few-shot-scanpath
+
+Stereo4D: Learning How Things Move in 3D from Internet Stereo Videos
+  → Project page: https://stereo4d.github.io/
+
+AniMo: Species-Aware Model for Text-Driven Animal Motion Generation
+  → Project page: https://github.com/WandererXX/AniMo
+
+Exposure-slot: Exposure-centric Representations Learning with Slot-in-Slot Attention for Region-aware Exposure Correction
+  → Project page: https://github.com/kdhRick2222/Exposure-slot
+
+DualTalk: Dual-Speaker Interaction for 3D Talking Head Conversations
+  → Project page: https://ziqiaopeng.github.io/dualtalk/
+
+Decision SpikeFormer: Spike-Driven Transformer for Decision Making
+  → Project page: https://wei-nijuan.github.io/DecisionSpikeFormer/
+
+UIBDiffusion: Universal Imperceptible Backdoor Attack for Diffusion Models
+  → Project page: https://github.com/TheLaoLab/UIBDiffusion
+
+EffiDec3D: An Optimized Decoder for High-Performance and Efficient 3D Medical Image Segmentation
+  → Project page: https://github.com/SLDGroup/EffiDec3D
+
+GaussianSpa: An “Optimizing-Sparsifying” Simplification Framework for Compact and High-Quality 3D Gaussian Splatting
+  → Project page: https://noodle-lab.github.io/gaussianspa
+
+QuCOOP: A Versatile Framework for Solving Composite and Binary-Parametrised Problems on Quantum Annealers
+  → Project page: https://4dqv.mpi-inf.mpg.de/QuCOOP/
+
+WonderWorld: Interactive 3D Scene Generation from a Single Image
+  → Project page: https://kovenyu.com/wonderworld/
+
+R2C: Mapping Room to Chessboard to Unlock LLM As Low-Level Action Planner
+  → Project page: https://vipl-vsu.github.io/Room2Chessboard/
+
+RealEdit: Reddit Edits As a Large-scale Empirical Dataset for Image Transformations
+  → Project page: https://peter-sushko.github.io/RealEdit/
+
+Full-DoF Egomotion Estimation for Event Cameras Using Geometric Solvers
+  → Project page: https://github.com/jizhaox/relpose-event
+
+Marten: Visual Question Answering with Mask Generation for Multi-modal Document Understanding
+  → Project page: https://github.com/PriNing/Marten
+
+Period-LLM: Extending the Periodic Capability of Multimodal Large Language Model
+  → Project page: https://github.com/keke-nice/Period-LLM
+
+vesselFM: A Foundation Model for Universal 3D Blood Vessel Segmentation
+  → Project page: https://github.com/bwittmann/vesselFM
+
+DViN: Dynamic Visual Routing Network for Weakly Supervised Referring Expression Comprehension
+  → Project page: https://github.com/XxFChen/DViN
+
+The Illusion of Unlearning: The Unstable Nature of Machine Unlearning in Text-to-Image Diffusion Models
+  → Project page: https://github.com/NGK2110/TIU
+
+MP-SfM: Monocular Surface Priors for Robust Structure-from-Motion
+  → Project page: https://github.com/cvg/mpsfm
+
+Generalized Diffusion Detector: Mining Robust Features from Diffusion Models for Domain-Generalized Detection
+  → Project page: https://github.com/heboyong/Generalized-Diffusion-Detector
+
+POSTA: A Go-to Framework for Customized Artistic Poster Generation
+  → Project page: https://haoyuchen.com/POSTA
+
+Split Adaptation for Pre-trained Vision Transformers
+  → Project page: https://github.com/conditionWang/Split_Adaptation
+
+Learning 4D Panoptic Scene Graph Generation from Rich 2D Visual Scene
+  → Project page: https://sqwu.top/PSG-4D-LLM/
+
+Solving Instance Detection from an Open-World Perspective
+  → Project page: https://shenqq377.github.io/IDOW
+
+Relation3D : Enhancing Relation Modeling for Point Cloud Instance Segmentation
+  → Project page: https://github.com/Howard-coder191/Relation3D
+
+ForestLPR: LiDAR Place Recognition in Forests Attentioning Multiple BEV Density Images
+  → Project page: https://github.com/shenyanqing1105/ForestLPR-CVPR2025
+
+One-Step Event-Driven High-Speed Autofocus
+  → Project page: https://github.com/YuHanBaozju/ELP
+
+InterMimic: Towards Universal Whole-Body Control for Physics-Based Human-Object Interactions
+  → Project page: https://sirui-xu.github.io/InterMimic/
+
+Learning Dynamic Collaborative Network for Semi-supervised 3D Vessel Segmentation
+  → Project page: https://github.com/xujiaommcome/DiCo
+
+Digital Twin Catalog: A Large-Scale Photorealistic 3D Object Digital Twin Dataset
+  → Project page: https://www.projectaria.com/datasets/dtc/
+
+Blood Flow Speed Estimation with Optical Coherence Tomography Angiography Images
+  → Project page: https://github.com/Spritea/OCTA-Flow
+
+MAGE : Single Image to Material-Aware 3D via the Multi-View G-Buffer Estimation Model
+  → Project page: https://www.whyy.site/paper/mage
+

@@ -1,0 +1,2456 @@
+{
+  "2304.11523": [
+    {
+      "id": "2312.04557",
+      "score": 0.8265,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.19082",
+      "score": 0.7969,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.17351",
+      "score": 0.7851,
+      "type": "semantic"
+    },
+    {
+      "id": "2306.13643",
+      "score": 0.7693,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.08878",
+      "score": 0.7653,
+      "type": "semantic"
+    }
+  ],
+  "2306.04216": [
+    {
+      "id": "2401.06209",
+      "score": 0.801,
+      "type": "semantic"
+    },
+    {
+      "id": "2310.20550",
+      "score": 0.7981,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.06783",
+      "score": 0.7826,
+      "type": "semantic"
+    },
+    {
+      "id": "2307.16449",
+      "score": 0.7819,
+      "type": "semantic"
+    },
+    {
+      "id": "2310.11440",
+      "score": 0.7686,
+      "type": "semantic"
+    }
+  ],
+  "2306.08045": [
+    {
+      "id": "2306.13643",
+      "score": 0.7832,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.05889",
+      "score": 0.783,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.19144",
+      "score": 0.7777,
+      "type": "semantic"
+    },
+    {
+      "id": "2309.10649",
+      "score": 0.7745,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.17351",
+      "score": 0.765,
+      "type": "semantic"
+    }
+  ],
+  "2306.11290": [
+    {
+      "id": "2402.19161v1",
+      "score": 0.8226,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.08885",
+      "score": 0.8128,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.08577",
+      "score": 0.8046,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.04670v1",
+      "score": 0.7933,
+      "type": "semantic"
+    },
+    {
+      "id": "2310.08471",
+      "score": 0.7924,
+      "type": "semantic"
+    }
+  ],
+  "2306.13643": [
+    {
+      "id": "2306.15612",
+      "score": 0.8021,
+      "type": "semantic"
+    },
+    {
+      "id": "2306.08045",
+      "score": 0.7832,
+      "type": "semantic"
+    },
+    {
+      "id": "2304.11523",
+      "score": 0.7693,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.17950",
+      "score": 0.7608,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.17261",
+      "score": 0.7606,
+      "type": "semantic"
+    }
+  ],
+  "2306.15612": [
+    {
+      "id": "2312.02145",
+      "score": 0.8196,
+      "type": "semantic"
+    },
+    {
+      "id": "2306.13643",
+      "score": 0.8021,
+      "type": "semantic"
+    },
+    {
+      "id": "2309.10649",
+      "score": 0.8005,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.19144",
+      "score": 0.8004,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.05889",
+      "score": 0.7856,
+      "type": "semantic"
+    }
+  ],
+  "2307.00764": [
+    {
+      "id": "2310.16667",
+      "score": 0.8468,
+      "type": "semantic"
+    },
+    {
+      "id": "2308.06412",
+      "score": 0.7736,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.00094",
+      "score": 0.7736,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.18482",
+      "score": 0.7732,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.04716",
+      "score": 0.7704,
+      "type": "semantic"
+    }
+  ],
+  "2307.09283": [
+    {
+      "id": "2312.07856",
+      "score": 0.7871,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.04716",
+      "score": 0.7612,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.19082",
+      "score": 0.7602,
+      "type": "semantic"
+    },
+    {
+      "id": "2308.14316v2",
+      "score": 0.7521,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.10802",
+      "score": 0.7512,
+      "type": "semantic"
+    }
+  ],
+  "2307.13497": [
+    {
+      "id": "2401.04716",
+      "score": 0.7783,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.03732",
+      "score": 0.7658,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.00094",
+      "score": 0.7552,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.19326",
+      "score": 0.7527,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.04390",
+      "score": 0.7525,
+      "type": "semantic"
+    }
+  ],
+  "2307.16449": [
+    {
+      "id": "2311.18445v1",
+      "score": 0.875,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.03700",
+      "score": 0.8576,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.06209",
+      "score": 0.8544,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.06783",
+      "score": 0.853,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.01571",
+      "score": 0.8347,
+      "type": "semantic"
+    }
+  ],
+  "2308.04556": [
+    {
+      "id": "2402.19144",
+      "score": 0.8174,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.17351",
+      "score": 0.7845,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.05889",
+      "score": 0.7708,
+      "type": "semantic"
+    },
+    {
+      "id": "2310.16667",
+      "score": 0.7666,
+      "type": "semantic"
+    },
+    {
+      "id": "2308.06412",
+      "score": 0.7656,
+      "type": "semantic"
+    }
+  ],
+  "2308.06412": [
+    {
+      "id": "2310.16667",
+      "score": 0.8727,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.00094",
+      "score": 0.7961,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.04716",
+      "score": 0.7751,
+      "type": "semantic"
+    },
+    {
+      "id": "2307.00764",
+      "score": 0.7736,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.08878",
+      "score": 0.7685,
+      "type": "semantic"
+    }
+  ],
+  "2308.10627": [
+    {
+      "id": "2402.19144",
+      "score": 0.779,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.17389",
+      "score": 0.7759,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.05889",
+      "score": 0.7681,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.05995",
+      "score": 0.7597,
+      "type": "semantic"
+    },
+    {
+      "id": "2309.09818",
+      "score": 0.7593,
+      "type": "semantic"
+    }
+  ],
+  "2308.14316v2": [
+    {
+      "id": "2312.07856",
+      "score": 0.879,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.04716",
+      "score": 0.7743,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.18862",
+      "score": 0.7694,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.18372",
+      "score": 0.7683,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.03732",
+      "score": 0.764,
+      "type": "semantic"
+    }
+  ],
+  "2308.16876v2": [
+    {
+      "id": "2310.11440",
+      "score": 0.7683,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.06312",
+      "score": 0.7636,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.18829",
+      "score": 0.7601,
+      "type": "semantic"
+    }
+  ],
+  "2309.04437": [
+    {
+      "id": "2312.02480",
+      "score": 0.7691,
+      "type": "semantic"
+    }
+  ],
+  "2309.09818": [
+    {
+      "id": "2306.11290",
+      "score": 0.7785,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.19144",
+      "score": 0.7746,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.04716",
+      "score": 0.7654,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.04670v1",
+      "score": 0.7619,
+      "type": "semantic"
+    },
+    {
+      "id": "2308.10627",
+      "score": 0.7593,
+      "type": "semantic"
+    }
+  ],
+  "2309.10649": [
+    {
+      "id": "2306.15612",
+      "score": 0.8005,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.08878",
+      "score": 0.7951,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.18482",
+      "score": 0.7908,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.04716",
+      "score": 0.787,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.03700",
+      "score": 0.7853,
+      "type": "semantic"
+    }
+  ],
+  "2309.13524": [
+    {
+      "id": "2401.01173",
+      "score": 0.8797,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.10356",
+      "score": 0.8452,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.02069",
+      "score": 0.8105,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.18969",
+      "score": 0.7966,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.08570",
+      "score": 0.7917,
+      "type": "semantic"
+    }
+  ],
+  "2401.00094": [
+    {
+      "id": "2310.16667",
+      "score": 0.8083,
+      "type": "semantic"
+    },
+    {
+      "id": "2310.20550",
+      "score": 0.808,
+      "type": "semantic"
+    },
+    {
+      "id": "2308.06412",
+      "score": 0.7961,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.19326",
+      "score": 0.795,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.06783",
+      "score": 0.794,
+      "type": "semantic"
+    }
+  ],
+  "2401.00374": [
+    {
+      "id": "2401.08577",
+      "score": 0.7884,
+      "type": "semantic"
+    }
+  ],
+  "2401.01042": [
+    {
+      "id": "2401.04716",
+      "score": 0.7851,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.08878",
+      "score": 0.764,
+      "type": "semantic"
+    },
+    {
+      "id": "2310.08471",
+      "score": 0.7615,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.11739",
+      "score": 0.7537,
+      "type": "semantic"
+    },
+    {
+      "id": "2309.10649",
+      "score": 0.7537,
+      "type": "semantic"
+    }
+  ],
+  "2401.01173": [
+    {
+      "id": "2309.13524",
+      "score": 0.8797,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.10356",
+      "score": 0.8355,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.18969",
+      "score": 0.809,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.02069",
+      "score": 0.8036,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.08570",
+      "score": 0.7999,
+      "type": "semantic"
+    }
+  ],
+  "2401.02436": [
+    {
+      "id": "2312.01305",
+      "score": 0.8019,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.02480",
+      "score": 0.7869,
+      "type": "semantic"
+    },
+    {
+      "id": "2309.16585",
+      "score": 0.7825,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.17261",
+      "score": 0.7755,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.08885",
+      "score": 0.7726,
+      "type": "semantic"
+    }
+  ],
+  "2401.04390": [
+    {
+      "id": "2401.04716",
+      "score": 0.788,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.00094",
+      "score": 0.7864,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.03732",
+      "score": 0.7704,
+      "type": "semantic"
+    },
+    {
+      "id": "2310.20550",
+      "score": 0.7697,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.18853",
+      "score": 0.7643,
+      "type": "semantic"
+    }
+  ],
+  "2401.04716": [
+    {
+      "id": "2310.20550",
+      "score": 0.8401,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.08878",
+      "score": 0.8376,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.06783",
+      "score": 0.8323,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.06209",
+      "score": 0.8193,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.03732",
+      "score": 0.8051,
+      "type": "semantic"
+    }
+  ],
+  "2401.05334": [
+    {
+      "id": "2402.18969",
+      "score": 0.8698,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.01173",
+      "score": 0.7915,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.02432",
+      "score": 0.7564,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.08885",
+      "score": 0.756,
+      "type": "semantic"
+    },
+    {
+      "id": "2310.08471",
+      "score": 0.7552,
+      "type": "semantic"
+    }
+  ],
+  "2401.06209": [
+    {
+      "id": "2311.06783",
+      "score": 0.8951,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.08878",
+      "score": 0.8556,
+      "type": "semantic"
+    },
+    {
+      "id": "2307.16449",
+      "score": 0.8544,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.03700",
+      "score": 0.8422,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.01571",
+      "score": 0.8377,
+      "type": "semantic"
+    }
+  ],
+  "2401.06312": [
+    {
+      "id": "2402.18929",
+      "score": 0.8502,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.19387",
+      "score": 0.821,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.19082",
+      "score": 0.7859,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.17261",
+      "score": 0.7644,
+      "type": "semantic"
+    },
+    {
+      "id": "2308.16876v2",
+      "score": 0.7636,
+      "type": "semantic"
+    }
+  ],
+  "2401.08570": [
+    {
+      "id": "2312.02145",
+      "score": 0.8002,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.01173",
+      "score": 0.7999,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.08869",
+      "score": 0.7959,
+      "type": "semantic"
+    },
+    {
+      "id": "2309.13524",
+      "score": 0.7917,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.05889",
+      "score": 0.7796,
+      "type": "semantic"
+    }
+  ],
+  "2401.08577": [
+    {
+      "id": "2307.16449",
+      "score": 0.8147,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.06209",
+      "score": 0.8082,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.06783",
+      "score": 0.806,
+      "type": "semantic"
+    },
+    {
+      "id": "2306.11290",
+      "score": 0.8046,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.00374",
+      "score": 0.7884,
+      "type": "semantic"
+    }
+  ],
+  "2401.10219": [
+    {
+      "id": "2312.01663",
+      "score": 0.7849,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.02432",
+      "score": 0.7577,
+      "type": "semantic"
+    }
+  ],
+  "2401.10226": [
+    {
+      "id": "2312.05039",
+      "score": 0.8073,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.11739",
+      "score": 0.7803,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.19082",
+      "score": 0.7773,
+      "type": "semantic"
+    },
+    {
+      "id": "2310.11440",
+      "score": 0.7677,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.06783",
+      "score": 0.7594,
+      "type": "semantic"
+    }
+  ],
+  "2401.11739": [
+    {
+      "id": "2312.02432",
+      "score": 0.8186,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.18829",
+      "score": 0.8105,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.04557",
+      "score": 0.8071,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.19387",
+      "score": 0.8013,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.17919",
+      "score": 0.7978,
+      "type": "semantic"
+    }
+  ],
+  "2311.17261": [
+    {
+      "id": "2402.19387",
+      "score": 0.7863,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.18929",
+      "score": 0.7857,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.01305",
+      "score": 0.7848,
+      "type": "semantic"
+    },
+    {
+      "id": "2306.15612",
+      "score": 0.7841,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.18829",
+      "score": 0.7785,
+      "type": "semantic"
+    }
+  ],
+  "2311.17389": [
+    {
+      "id": "2312.05995",
+      "score": 0.7993,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.17663",
+      "score": 0.7987,
+      "type": "semantic"
+    },
+    {
+      "id": "2308.10627",
+      "score": 0.7759,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.19144",
+      "score": 0.7746,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.05889",
+      "score": 0.7711,
+      "type": "semantic"
+    }
+  ],
+  "2311.17663": [
+    {
+      "id": "2311.17389",
+      "score": 0.7987,
+      "type": "semantic"
+    }
+  ],
+  "2311.17833": [
+    {
+      "id": "2402.10401",
+      "score": 0.7716,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.07042",
+      "score": 0.7714,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.00094",
+      "score": 0.7667,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.02974",
+      "score": 0.7516,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.18929",
+      "score": 0.7515,
+      "type": "semantic"
+    }
+  ],
+  "2311.17919": [
+    {
+      "id": "2312.02432",
+      "score": 0.8141,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.11739",
+      "score": 0.7978,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.18829",
+      "score": 0.7921,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.02145",
+      "score": 0.7839,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.01305",
+      "score": 0.7782,
+      "type": "semantic"
+    }
+  ],
+  "2311.17950": [
+    {
+      "id": "2312.07856",
+      "score": 0.7804,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.18372",
+      "score": 0.7755,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.04716",
+      "score": 0.7622,
+      "type": "semantic"
+    },
+    {
+      "id": "2308.14316v2",
+      "score": 0.7609,
+      "type": "semantic"
+    },
+    {
+      "id": "2306.13643",
+      "score": 0.7608,
+      "type": "semantic"
+    }
+  ],
+  "2311.18231": [
+    {
+      "id": "2402.10099",
+      "score": 0.8483,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.08878",
+      "score": 0.8118,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.19326",
+      "score": 0.7783,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.06783",
+      "score": 0.7684,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.01571",
+      "score": 0.7605,
+      "type": "semantic"
+    }
+  ],
+  "2311.18445v1": [
+    {
+      "id": "2307.16449",
+      "score": 0.875,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.02051",
+      "score": 0.8696,
+      "type": "semantic"
+    },
+    {
+      "id": "2310.11440",
+      "score": 0.8171,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.03700",
+      "score": 0.8029,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.01571",
+      "score": 0.7974,
+      "type": "semantic"
+    }
+  ],
+  "2311.18482": [
+    {
+      "id": "2312.08885",
+      "score": 0.8089,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.06209",
+      "score": 0.8002,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.08878",
+      "score": 0.7956,
+      "type": "semantic"
+    },
+    {
+      "id": "2309.10649",
+      "score": 0.7908,
+      "type": "semantic"
+    },
+    {
+      "id": "2309.16585",
+      "score": 0.7856,
+      "type": "semantic"
+    }
+  ],
+  "2311.18729": [
+    {
+      "id": "2312.01305",
+      "score": 0.8211,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.02069",
+      "score": 0.7958,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.01173",
+      "score": 0.7827,
+      "type": "semantic"
+    },
+    {
+      "id": "2309.16585",
+      "score": 0.7781,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.08570",
+      "score": 0.7562,
+      "type": "semantic"
+    }
+  ],
+  "2311.18829": [
+    {
+      "id": "2310.11440",
+      "score": 0.8765,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.04884",
+      "score": 0.854,
+      "type": "semantic"
+    },
+    {
+      "id": "2309.16585",
+      "score": 0.8472,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.04557",
+      "score": 0.842,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.02432",
+      "score": 0.8394,
+      "type": "semantic"
+    }
+  ],
+  "2312.01305": [
+    {
+      "id": "2309.16585",
+      "score": 0.8441,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.18729",
+      "score": 0.8211,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.02436",
+      "score": 0.8019,
+      "type": "semantic"
+    },
+    {
+      "id": "2310.08471",
+      "score": 0.7982,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.17261",
+      "score": 0.7848,
+      "type": "semantic"
+    }
+  ],
+  "2312.01571": [
+    {
+      "id": "2401.06209",
+      "score": 0.8377,
+      "type": "semantic"
+    },
+    {
+      "id": "2307.16449",
+      "score": 0.8347,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.06783",
+      "score": 0.833,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.08878",
+      "score": 0.8166,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.03700",
+      "score": 0.805,
+      "type": "semantic"
+    }
+  ],
+  "2312.01663": [
+    {
+      "id": "2312.08885",
+      "score": 0.8252,
+      "type": "semantic"
+    },
+    {
+      "id": "2309.16585",
+      "score": 0.8077,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.05039",
+      "score": 0.8022,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.10219",
+      "score": 0.7849,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.01305",
+      "score": 0.7842,
+      "type": "semantic"
+    }
+  ],
+  "2312.02051": [
+    {
+      "id": "2311.18445v1",
+      "score": 0.8696,
+      "type": "semantic"
+    },
+    {
+      "id": "2307.16449",
+      "score": 0.8309,
+      "type": "semantic"
+    },
+    {
+      "id": "2310.11440",
+      "score": 0.7781,
+      "type": "semantic"
+    },
+    {
+      "id": "2306.04216",
+      "score": 0.7614,
+      "type": "semantic"
+    }
+  ],
+  "2312.02069": [
+    {
+      "id": "2309.13524",
+      "score": 0.8105,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.01173",
+      "score": 0.8036,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.18729",
+      "score": 0.7958,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.18969",
+      "score": 0.7823,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.10356",
+      "score": 0.7794,
+      "type": "semantic"
+    }
+  ],
+  "2312.02145": [
+    {
+      "id": "2312.05889",
+      "score": 0.8386,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.19144",
+      "score": 0.8209,
+      "type": "semantic"
+    },
+    {
+      "id": "2306.15612",
+      "score": 0.8196,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.08570",
+      "score": 0.8002,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.17919",
+      "score": 0.7839,
+      "type": "semantic"
+    }
+  ],
+  "2312.02432": [
+    {
+      "id": "2311.18829",
+      "score": 0.8394,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.04557",
+      "score": 0.8231,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.04433",
+      "score": 0.8218,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.11739",
+      "score": 0.8186,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.04884",
+      "score": 0.8166,
+      "type": "semantic"
+    }
+  ],
+  "2312.02480": [
+    {
+      "id": "2401.02436",
+      "score": 0.7869,
+      "type": "semantic"
+    },
+    {
+      "id": "2309.04437",
+      "score": 0.7691,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.01305",
+      "score": 0.7617,
+      "type": "semantic"
+    },
+    {
+      "id": "2309.16585",
+      "score": 0.7524,
+      "type": "semantic"
+    }
+  ],
+  "2312.02512v2": [
+    {
+      "id": "2312.03700",
+      "score": 0.7883,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.19082",
+      "score": 0.7557,
+      "type": "semantic"
+    },
+    {
+      "id": "2310.11440",
+      "score": 0.7516,
+      "type": "semantic"
+    }
+  ],
+  "2312.02974": [
+    {
+      "id": "2401.06209",
+      "score": 0.7913,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.06783",
+      "score": 0.7908,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.04716",
+      "score": 0.7902,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.02432",
+      "score": 0.7879,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.00094",
+      "score": 0.7858,
+      "type": "semantic"
+    }
+  ],
+  "2312.03700": [
+    {
+      "id": "2307.16449",
+      "score": 0.8576,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.06209",
+      "score": 0.8422,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.06783",
+      "score": 0.8246,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.01571",
+      "score": 0.805,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.18445v1",
+      "score": 0.8029,
+      "type": "semantic"
+    }
+  ],
+  "2312.03732": [
+    {
+      "id": "2401.04716",
+      "score": 0.8051,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.06783",
+      "score": 0.794,
+      "type": "semantic"
+    },
+    {
+      "id": "2310.20550",
+      "score": 0.7862,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.03700",
+      "score": 0.7856,
+      "type": "semantic"
+    },
+    {
+      "id": "2307.16449",
+      "score": 0.7762,
+      "type": "semantic"
+    }
+  ],
+  "2312.04043": [
+    {
+      "id": "2312.08885",
+      "score": 0.7922,
+      "type": "semantic"
+    },
+    {
+      "id": "2309.16585",
+      "score": 0.7737,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.05039",
+      "score": 0.7693,
+      "type": "semantic"
+    },
+    {
+      "id": "2310.08471",
+      "score": 0.7584,
+      "type": "semantic"
+    }
+  ],
+  "2312.04433": [
+    {
+      "id": "2311.18829",
+      "score": 0.8234,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.02432",
+      "score": 0.8218,
+      "type": "semantic"
+    },
+    {
+      "id": "2309.16585",
+      "score": 0.803,
+      "type": "semantic"
+    },
+    {
+      "id": "2310.11440",
+      "score": 0.7999,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.17919",
+      "score": 0.758,
+      "type": "semantic"
+    }
+  ],
+  "2312.04557": [
+    {
+      "id": "2311.18829",
+      "score": 0.842,
+      "type": "semantic"
+    },
+    {
+      "id": "2304.11523",
+      "score": 0.8265,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.04884",
+      "score": 0.8258,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.02432",
+      "score": 0.8231,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.19082",
+      "score": 0.8124,
+      "type": "semantic"
+    }
+  ],
+  "2312.04670v1": [
+    {
+      "id": "2402.07739v1",
+      "score": 0.8232,
+      "type": "semantic"
+    },
+    {
+      "id": "2306.11290",
+      "score": 0.7933,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.14795",
+      "score": 0.7638,
+      "type": "semantic"
+    },
+    {
+      "id": "2309.09818",
+      "score": 0.7619,
+      "type": "semantic"
+    }
+  ],
+  "2312.04746": [
+    {
+      "id": "2311.08359",
+      "score": 0.8042,
+      "type": "semantic"
+    }
+  ],
+  "2312.04884": [
+    {
+      "id": "2311.18829",
+      "score": 0.854,
+      "type": "semantic"
+    },
+    {
+      "id": "2310.11440",
+      "score": 0.8269,
+      "type": "semantic"
+    },
+    {
+      "id": "2309.16585",
+      "score": 0.826,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.04557",
+      "score": 0.8258,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.02432",
+      "score": 0.8166,
+      "type": "semantic"
+    }
+  ],
+  "2312.05039": [
+    {
+      "id": "2401.10226",
+      "score": 0.8073,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.01663",
+      "score": 0.8022,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.08885",
+      "score": 0.8006,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.19082",
+      "score": 0.7782,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.11739",
+      "score": 0.7726,
+      "type": "semantic"
+    }
+  ],
+  "2312.05889": [
+    {
+      "id": "2312.02145",
+      "score": 0.8386,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.05995",
+      "score": 0.8056,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.17351",
+      "score": 0.794,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.19144",
+      "score": 0.7857,
+      "type": "semantic"
+    },
+    {
+      "id": "2306.15612",
+      "score": 0.7856,
+      "type": "semantic"
+    }
+  ],
+  "2312.05995": [
+    {
+      "id": "2312.05889",
+      "score": 0.8056,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.17389",
+      "score": 0.7993,
+      "type": "semantic"
+    },
+    {
+      "id": "2308.10627",
+      "score": 0.7597,
+      "type": "semantic"
+    },
+    {
+      "id": "2306.15612",
+      "score": 0.7502,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.17351",
+      "score": 0.7502,
+      "type": "semantic"
+    }
+  ],
+  "2312.07488": [
+    {
+      "id": "2403.00436",
+      "score": 0.7634,
+      "type": "semantic"
+    }
+  ],
+  "2312.07856": [
+    {
+      "id": "2308.14316v2",
+      "score": 0.879,
+      "type": "semantic"
+    },
+    {
+      "id": "2307.09283",
+      "score": 0.7871,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.17950",
+      "score": 0.7804,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.04716",
+      "score": 0.7801,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.18372",
+      "score": 0.7632,
+      "type": "semantic"
+    }
+  ],
+  "2312.08869": [
+    {
+      "id": "2401.08570",
+      "score": 0.7959,
+      "type": "semantic"
+    }
+  ],
+  "2312.08878": [
+    {
+      "id": "2401.06209",
+      "score": 0.8556,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.06783",
+      "score": 0.8387,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.04716",
+      "score": 0.8376,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.10099",
+      "score": 0.8317,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.01571",
+      "score": 0.8166,
+      "type": "semantic"
+    }
+  ],
+  "2312.08883": [
+    {
+      "id": "2402.10401",
+      "score": 0.8119,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.02432",
+      "score": 0.7595,
+      "type": "semantic"
+    }
+  ],
+  "2312.08885": [
+    {
+      "id": "2309.16585",
+      "score": 0.854,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.01663",
+      "score": 0.8252,
+      "type": "semantic"
+    },
+    {
+      "id": "2306.11290",
+      "score": 0.8128,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.18482",
+      "score": 0.8089,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.05039",
+      "score": 0.8006,
+      "type": "semantic"
+    }
+  ],
+  "2402.07739v1": [
+    {
+      "id": "2312.04670v1",
+      "score": 0.8232,
+      "type": "semantic"
+    },
+    {
+      "id": "2306.11290",
+      "score": 0.7908,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.08577",
+      "score": 0.7823,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.19161v1",
+      "score": 0.7606,
+      "type": "semantic"
+    },
+    {
+      "id": "2309.09818",
+      "score": 0.7527,
+      "type": "semantic"
+    }
+  ],
+  "2402.10099": [
+    {
+      "id": "2311.18231",
+      "score": 0.8483,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.08878",
+      "score": 0.8317,
+      "type": "semantic"
+    },
+    {
+      "id": "2310.19721",
+      "score": 0.7844,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.06209",
+      "score": 0.7706,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.06783",
+      "score": 0.769,
+      "type": "semantic"
+    }
+  ],
+  "2402.10401": [
+    {
+      "id": "2312.08883",
+      "score": 0.8119,
+      "type": "semantic"
+    },
+    {
+      "id": "2310.08471",
+      "score": 0.7782,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.17833",
+      "score": 0.7716,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.17919",
+      "score": 0.7664,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.06783",
+      "score": 0.7631,
+      "type": "semantic"
+    }
+  ],
+  "2402.14795": [
+    {
+      "id": "2306.11290",
+      "score": 0.7787,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.04670v1",
+      "score": 0.7638,
+      "type": "semantic"
+    },
+    {
+      "id": "2310.08471",
+      "score": 0.7542,
+      "type": "semantic"
+    }
+  ],
+  "2402.17351": [
+    {
+      "id": "2312.05889",
+      "score": 0.794,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.19144",
+      "score": 0.7912,
+      "type": "semantic"
+    },
+    {
+      "id": "2304.11523",
+      "score": 0.7851,
+      "type": "semantic"
+    },
+    {
+      "id": "2308.04556",
+      "score": 0.7845,
+      "type": "semantic"
+    },
+    {
+      "id": "2309.10649",
+      "score": 0.7775,
+      "type": "semantic"
+    }
+  ],
+  "2402.17414v1": [
+    {
+      "id": "2402.19082",
+      "score": 0.7573,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.18862",
+      "score": 0.7551,
+      "type": "semantic"
+    }
+  ],
+  "2402.17563v1": [
+    {
+      "id": "2312.04884",
+      "score": 0.8137,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.18829",
+      "score": 0.8108,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.02432",
+      "score": 0.8076,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.11739",
+      "score": 0.788,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.04557",
+      "score": 0.7827,
+      "type": "semantic"
+    }
+  ],
+  "2402.18372": [
+    {
+      "id": "2311.17950",
+      "score": 0.7755,
+      "type": "semantic"
+    },
+    {
+      "id": "2308.14316v2",
+      "score": 0.7683,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.07856",
+      "score": 0.7632,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.17563v1",
+      "score": 0.7627,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.18853",
+      "score": 0.7587,
+      "type": "semantic"
+    }
+  ],
+  "2402.18853": [
+    {
+      "id": "2309.10649",
+      "score": 0.7795,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.04390",
+      "score": 0.7643,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.19326",
+      "score": 0.7627,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.18372",
+      "score": 0.7587,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.04716",
+      "score": 0.7503,
+      "type": "semantic"
+    }
+  ],
+  "2402.18862": [
+    {
+      "id": "2308.14316v2",
+      "score": 0.7694,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.18929",
+      "score": 0.7663,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.07856",
+      "score": 0.757,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.17414v1",
+      "score": 0.7551,
+      "type": "semantic"
+    }
+  ],
+  "2402.18929": [
+    {
+      "id": "2402.19387",
+      "score": 0.865,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.06312",
+      "score": 0.8502,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.17261",
+      "score": 0.7857,
+      "type": "semantic"
+    },
+    {
+      "id": "2306.15612",
+      "score": 0.7704,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.18862",
+      "score": 0.7663,
+      "type": "semantic"
+    }
+  ],
+  "2402.18969": [
+    {
+      "id": "2401.05334",
+      "score": 0.8698,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.01173",
+      "score": 0.809,
+      "type": "semantic"
+    },
+    {
+      "id": "2309.13524",
+      "score": 0.7966,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.02069",
+      "score": 0.7823,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.08885",
+      "score": 0.7569,
+      "type": "semantic"
+    }
+  ],
+  "2402.19082": [
+    {
+      "id": "2312.04557",
+      "score": 0.8124,
+      "type": "semantic"
+    },
+    {
+      "id": "2304.11523",
+      "score": 0.7969,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.06312",
+      "score": 0.7859,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.18829",
+      "score": 0.7859,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.05039",
+      "score": 0.7782,
+      "type": "semantic"
+    }
+  ],
+  "2402.19144": [
+    {
+      "id": "2312.02145",
+      "score": 0.8209,
+      "type": "semantic"
+    },
+    {
+      "id": "2308.04556",
+      "score": 0.8174,
+      "type": "semantic"
+    },
+    {
+      "id": "2306.15612",
+      "score": 0.8004,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.17351",
+      "score": 0.7912,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.05889",
+      "score": 0.7857,
+      "type": "semantic"
+    }
+  ],
+  "2402.19161v1": [
+    {
+      "id": "2306.11290",
+      "score": 0.8226,
+      "type": "semantic"
+    },
+    {
+      "id": "2307.16449",
+      "score": 0.7694,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.08878",
+      "score": 0.7619,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.07739v1",
+      "score": 0.7606,
+      "type": "semantic"
+    }
+  ],
+  "2402.19326": [
+    {
+      "id": "2311.08359",
+      "score": 0.7996,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.00094",
+      "score": 0.795,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.08878",
+      "score": 0.7891,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.06783",
+      "score": 0.7883,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.18231",
+      "score": 0.7783,
+      "type": "semantic"
+    }
+  ],
+  "2402.19387": [
+    {
+      "id": "2402.18929",
+      "score": 0.865,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.06312",
+      "score": 0.821,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.11739",
+      "score": 0.8013,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.17261",
+      "score": 0.7863,
+      "type": "semantic"
+    },
+    {
+      "id": "2306.15612",
+      "score": 0.7715,
+      "type": "semantic"
+    }
+  ],
+  "2403.00436": [
+    {
+      "id": "2312.07488",
+      "score": 0.7634,
+      "type": "semantic"
+    }
+  ],
+  "2309.16585": [
+    {
+      "id": "2312.08885",
+      "score": 0.854,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.18829",
+      "score": 0.8472,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.01305",
+      "score": 0.8441,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.04884",
+      "score": 0.826,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.02432",
+      "score": 0.8106,
+      "type": "semantic"
+    }
+  ],
+  "2310.05364": [
+    {
+      "id": "2312.03700",
+      "score": 0.7661,
+      "type": "semantic"
+    },
+    {
+      "id": "2309.10649",
+      "score": 0.7529,
+      "type": "semantic"
+    }
+  ],
+  "2310.08471": [
+    {
+      "id": "2312.01305",
+      "score": 0.7982,
+      "type": "semantic"
+    },
+    {
+      "id": "2306.11290",
+      "score": 0.7924,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.01173",
+      "score": 0.7858,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.10401",
+      "score": 0.7782,
+      "type": "semantic"
+    },
+    {
+      "id": "2309.16585",
+      "score": 0.777,
+      "type": "semantic"
+    }
+  ],
+  "2310.11440": [
+    {
+      "id": "2311.18829",
+      "score": 0.8765,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.04884",
+      "score": 0.8269,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.18445v1",
+      "score": 0.8171,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.04557",
+      "score": 0.8097,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.06783",
+      "score": 0.8037,
+      "type": "semantic"
+    }
+  ],
+  "2310.16667": [
+    {
+      "id": "2308.06412",
+      "score": 0.8727,
+      "type": "semantic"
+    },
+    {
+      "id": "2307.00764",
+      "score": 0.8468,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.08878",
+      "score": 0.8105,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.00094",
+      "score": 0.8083,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.04716",
+      "score": 0.8012,
+      "type": "semantic"
+    }
+  ],
+  "2310.19721": [
+    {
+      "id": "2312.08878",
+      "score": 0.7872,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.10099",
+      "score": 0.7844,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.08359",
+      "score": 0.7607,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.02432",
+      "score": 0.7544,
+      "type": "semantic"
+    },
+    {
+      "id": "2306.08045",
+      "score": 0.7522,
+      "type": "semantic"
+    }
+  ],
+  "2310.20550": [
+    {
+      "id": "2401.04716",
+      "score": 0.8401,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.06783",
+      "score": 0.8209,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.00094",
+      "score": 0.808,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.06209",
+      "score": 0.8022,
+      "type": "semantic"
+    },
+    {
+      "id": "2306.04216",
+      "score": 0.7981,
+      "type": "semantic"
+    }
+  ],
+  "2311.06783": [
+    {
+      "id": "2401.06209",
+      "score": 0.8951,
+      "type": "semantic"
+    },
+    {
+      "id": "2307.16449",
+      "score": 0.853,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.08878",
+      "score": 0.8387,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.01571",
+      "score": 0.833,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.04716",
+      "score": 0.8323,
+      "type": "semantic"
+    }
+  ],
+  "2311.07042": [
+    {
+      "id": "2311.17833",
+      "score": 0.7714,
+      "type": "semantic"
+    }
+  ],
+  "2311.08359": [
+    {
+      "id": "2312.04746",
+      "score": 0.8042,
+      "type": "semantic"
+    },
+    {
+      "id": "2402.19326",
+      "score": 0.7996,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.00094",
+      "score": 0.7734,
+      "type": "semantic"
+    },
+    {
+      "id": "2310.19721",
+      "score": 0.7607,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.04716",
+      "score": 0.7515,
+      "type": "semantic"
+    }
+  ],
+  "2311.10356": [
+    {
+      "id": "2309.13524",
+      "score": 0.8452,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.01173",
+      "score": 0.8355,
+      "type": "semantic"
+    },
+    {
+      "id": "2312.02069",
+      "score": 0.7794,
+      "type": "semantic"
+    },
+    {
+      "id": "2401.08570",
+      "score": 0.7676,
+      "type": "semantic"
+    },
+    {
+      "id": "2311.18729",
+      "score": 0.7514,
+      "type": "semantic"
+    }
+  ],
+  "2311.10802": [
+    {
+      "id": "2307.09283",
+      "score": 0.7512,
+      "type": "semantic"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# ── Monitoring additions — append to your existing requirements.txt ────────
+# These are the only new dependencies introduced by the monitoring stack.
+# All other packages are already part of the project.
+
+prometheus-client>=0.20.0
+redis>=5.0.0          # already required by cache.py — version pin only

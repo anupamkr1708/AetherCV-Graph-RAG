@@ -1,0 +1,28 @@
+{
+  "total_chunks": 12288,
+  "unique_papers": 238,
+  "important_chunks": 2475,
+  "embedding_dim": 768,
+  "model": "BAAI/bge-base-en-v1.5",
+  "token_estimate_mean": 120.95719401041667,
+  "token_estimate_p95": 149.0,
+  "section_distribution": {
+    "other": 6237,
+    "Introduction": 2019,
+    "results": 1219,
+    "Related Work": 703,
+    "Method": 476,
+    "Ablation Study": 402,
+    "Conclusion": 395,
+    "overview": 299,
+    "Implementation Details": 219,
+    "discussion": 117,
+    "limitations": 78,
+    "Abstract": 61,
+    "supplementary": 59,
+    "future work": 4
+  },
+  "chunks_per_paper_mean": 51.63025210084034,
+  "bge_query_prefix": "Represent this sentence for searching relevant passages: ",
+  "note": "When querying this index, prepend BGE_QUERY_PREFIX to user queries. Documents were embedded WITHOUT this prefix. Embeddings are L2-normalized; use IndexFlatIP for cosine similarity."
+}

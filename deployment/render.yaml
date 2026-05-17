@@ -1,0 +1,31 @@
+services:
+  - type: web
+    name: arxiv-vision-rag-agent
+    runtime: docker
+    dockerfilePath: ./deployment/Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: REDIS_HOST
+        sync: false
+      - key: REDIS_PORT
+        value: 6379
+      - key: REDIS_PASSWORD
+        sync: false
+      - key: JWT_SECRET_KEY
+        sync: false
+      - key: JWT_ALGORITHM
+        value: HS256
+      - key: TRANSFORMERS_OFFLINE
+        value: "1"
+      - key: HF_HUB_OFFLINE
+        value: "1"
+      - key: PROMETHEUS_ENABLED
+        value: "true"

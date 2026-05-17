@@ -1,0 +1,201 @@
+{
+  "version": "1.0.0",
+  "generation_date": "2026-05-14T03:10:58Z",
+  "description": "Production-grade calibration query pools for ArXiv Vision RAG domain gate.",
+  "domain": "Computer Vision, Multimodal AI, ArXiv Research Papers",
+  "embed_model": "BAAI/bge-base-en-v1.5",
+  "calibration_method": "percentile_anchoring",
+  "threshold_derivation": {
+    "hard_block": "p90(OOD fused scores)  — ceiling of OOD distribution",
+    "borderline": "p10(IN_DOMAIN fused scores) — floor of in-domain distribution",
+    "safety_gap": "0.02 minimum gap enforced if distributions overlap"
+  },
+  "pool_sizes": {
+    "in_domain": 189,
+    "borderline": 80,
+    "ood": 300,
+    "total": 569
+  },
+  "coverage_summary": {
+    "in_domain": {
+      "topics": [
+        "CLIP",
+        "ViT",
+        "DINO",
+        "DETR",
+        "SAM",
+        "BLIP",
+        "MAE",
+        "ALIGN",
+        "GLIP",
+        "DALL-E",
+        "GAN",
+        "Diffusion",
+        "Segmentation",
+        "Detection",
+        "SSL",
+        "Contrastive",
+        "VLM",
+        "LLaVA",
+        "Flamingo",
+        "DINOv2",
+        "BLIP2",
+        "SAM2"
+      ],
+      "styles": [
+        "acronym",
+        "what_is",
+        "explain",
+        "architecture",
+        "comparison",
+        "long_technical",
+        "multi_hop",
+        "noisy",
+        "synonym",
+        "application",
+        "paper_style"
+      ],
+      "notes": [
+        "Acronym queries (CLIP?, ViT?, SAM?) are critical stress tests — they score lowest.",
+        "High volume of short-form queries anchors p10(IN_DOMAIN) at a stable low value.",
+        "Used for threshold derivation: borderline = p10(in_domain fused scores)."
+      ],
+      "total": 189,
+      "by_difficulty": {
+        "hard": 88,
+        "easy": 43,
+        "medium": 58
+      },
+      "by_style": {
+        "acronym": 23,
+        "what_is": 40,
+        "explain": 17,
+        "architecture": 17,
+        "comparison": 13,
+        "long_technical": 14,
+        "multi_hop": 8,
+        "noisy": 15,
+        "synonym": 16,
+        "application": 13,
+        "paper_style": 13
+      },
+      "unique_topics": 55
+    },
+    "borderline": {
+      "topics": [
+        "BERT",
+        "GPT",
+        "LLM",
+        "RL",
+        "RLHF",
+        "Multimodal",
+        "Tokenization",
+        "Embeddings",
+        "TransferLearning",
+        "Transformer",
+        "Optimization",
+        "VectorDB",
+        "DeepLearning",
+        "NLP",
+        "CNN",
+        "GPU"
+      ],
+      "styles": [
+        "what_is",
+        "explain",
+        "architecture",
+        "comparison"
+      ],
+      "notes": [
+        "DIAGNOSTIC ONLY — not used for threshold derivation.",
+        "Semantically adjacent to vision but not in the arXiv vision corpus.",
+        "Used to verify threshold zone is correctly positioned between IN/OOD."
+      ],
+      "total": 80,
+      "by_difficulty": {
+        "medium": 44,
+        "hard": 11,
+        "easy": 25
+      },
+      "by_style": {
+        "what_is": 67,
+        "explain": 7,
+        "architecture": 5,
+        "comparison": 1
+      },
+      "unique_topics": 19
+    },
+    "ood": {
+      "topics": [
+        "Sports",
+        "Finance",
+        "Politics",
+        "Travel",
+        "Cooking",
+        "Weather",
+        "Health",
+        "Entertainment",
+        "Shopping",
+        "Education",
+        "Cars",
+        "Geography",
+        "History",
+        "Music",
+        "Religion",
+        "SocialMedia",
+        "AmbiguousEntities",
+        "Government",
+        "Lifestyle"
+      ],
+      "styles": [
+        "factual",
+        "opinion",
+        "howto",
+        "comparison",
+        "what_is",
+        "explain"
+      ],
+      "notes": [
+        "Diverse OOD coverage prevents p90(OOD) from being dominated by a narrow sub-domain.",
+        "Ambiguous entities (Apple, Python, Java, Amazon, Tesla) are included as hard cases.",
+        "Large pool (300) gives σ(p90) ≈ ±0.008 — production-grade stability.",
+        "Used for threshold derivation: hard_block = p90(ood fused scores)."
+      ],
+      "total": 300,
+      "by_difficulty": {
+        "easy": 285,
+        "hard": 15
+      },
+      "by_style": {
+        "factual": 150,
+        "opinion": 71,
+        "howto": 53,
+        "shopping": 1,
+        "comparison": 16,
+        "what_is": 7,
+        "explain": 2
+      },
+      "unique_topics": 129
+    }
+  },
+  "quality_targets": {
+    "offline_accuracy_gt": 0.95,
+    "false_ood_rate_lt": 0.02,
+    "ood_leakage_lt": 0.05
+  },
+  "files": {
+    "in_domain_queries": "data/calibration/in_domain_queries.json",
+    "borderline_queries": "data/calibration/borderline_queries.json",
+    "ood_queries": "data/calibration/ood_queries.json",
+    "metadata": "data/calibration/metadata.json"
+  },
+  "changelog": [
+    {
+      "version": "1.0.0",
+      "date": "2026-05-14T03:10:58Z",
+      "changes": [
+        "Initial production dataset. 650 queries. Query-based percentile calibration."
+      ]
+    }
+  ]
+}

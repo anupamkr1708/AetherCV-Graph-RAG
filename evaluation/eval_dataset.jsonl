@@ -1,0 +1,65 @@
+{"question":"What is CLIP and how does it align image and text embeddings?","ground_truth":"CLIP uses contrastive learning to align image and text embeddings in a shared latent space."}
+{"question":"What is NeRF and how does it represent a 3D scene?","ground_truth":"NeRF represents a scene as a continuous neural radiance field modeling density and color."}
+{"question":"What are diffusion models in computer vision?","ground_truth":"Diffusion models generate data by iteratively denoising random noise."}
+{"question":"What is 3D Gaussian Splatting?","ground_truth":"3D Gaussian Splatting represents scenes using anisotropic Gaussians for real-time rendering."}
+{"question":"What is optical flow estimation?","ground_truth":"Optical flow estimates pixel-level motion between consecutive frames."}
+{"question":"What is prompt tuning in vision-language models?","ground_truth":"Prompt tuning adapts models by learning input tokens instead of updating full weights."}
+{"question":"What is a vision transformer?","ground_truth":"A vision transformer applies transformer architecture to image patches for modeling global dependencies."}
+{"question":"What is semantic segmentation?","ground_truth":"Semantic segmentation assigns class labels to each pixel in an image."}
+{"question":"What is contrastive learning?","ground_truth":"Contrastive learning trains models to bring similar samples closer and dissimilar ones apart."}
+{"question":"What is feature matching in computer vision?","ground_truth":"Feature matching identifies corresponding keypoints between images."}
+{"question":"How do transformers improve optical flow estimation compared to CNNs?","ground_truth":"Transformers model global dependencies and reduce inductive bias compared to CNNs."}
+{"question":"How does NeRF synthesize novel views?","ground_truth":"NeRF renders images by integrating color and density along rays through a neural field."}
+{"question":"How do diffusion models generate images?","ground_truth":"They iteratively denoise Gaussian noise using a learned reverse diffusion process."}
+{"question":"How is CLIP trained?","ground_truth":"CLIP is trained using contrastive learning on image-text pairs."}
+{"question":"How does prompt tuning adapt CLIP?","ground_truth":"It adds learnable tokens to input prompts without changing model weights."}
+{"question":"Explain CLIP.","ground_truth":"CLIP uses contrastive learning to align image and text embeddings in a shared latent space."}
+{"question":"Describe the CLIP model.","ground_truth":"CLIP uses contrastive learning to align image and text embeddings in a shared latent space."}
+{"question":"Can you explain how CLIP works?","ground_truth":"CLIP uses contrastive learning to align image and text embeddings in a shared latent space."}
+{"question":"Describe Vision Transformers.","ground_truth":"A vision transformer applies transformer architecture to image patches for modeling global dependencies."}
+{"question":"Explain the Vision Transformer model.","ground_truth":"A vision transformer applies transformer architecture to image patches for modeling global dependencies."}
+{"question":"How does ViT work?","ground_truth":"A vision transformer applies transformer architecture to image patches for modeling global dependencies."}
+{"question":"Explain NeRF.","ground_truth":"NeRF represents a scene as a continuous neural radiance field modeling density and color."}
+{"question":"Describe neural radiance fields.","ground_truth":"NeRF represents a scene as a continuous neural radiance field modeling density and color."}
+{"question":"How does CLIP support zero-shot classification?","ground_truth":"CLIP matches images to text descriptions without task-specific training."}
+{"question":"Explain zero-shot learning in CLIP.","ground_truth":"CLIP matches images to text descriptions without task-specific training."}
+{"question":"How does 3D Gaussian Splatting enable fast rendering?","ground_truth":"It uses rasterization of Gaussian primitives instead of volumetric rendering."}
+{"question":"How do transformers capture long-range dependencies in images?","ground_truth":"They use self-attention across image patches."}
+{"question":"How does semi-supervised 3D detection work?","ground_truth":"It uses pseudo-labeling and consistency regularization."}
+{"question":"How does feature matching work in deep learning?","ground_truth":"It uses learned descriptors and matching algorithms to find correspondences."}
+{"question":"How do diffusion models preserve image structure?","ground_truth":"They incorporate conditioning and noise scheduling to maintain structure."}
+{"question":"How is attention used in vision transformers?","ground_truth":"Attention computes relationships between image patches."}
+{"question":"How does CLIP enable zero-shot learning?","ground_truth":"It matches images to text descriptions without task-specific training."}
+{"question":"How do neural rendering methods model scenes?","ground_truth":"They learn continuous functions mapping coordinates to color and density."}
+{"question":"How do reranking models improve retrieval?","ground_truth":"They refine ranking using cross-encoder scoring of query-document pairs."}
+{"question":"How does BM25 differ from dense retrieval?","ground_truth":"BM25 uses keyword matching while dense retrieval uses embeddings."}
+{"question":"What is the difference between CNNs and transformers in vision?","ground_truth":"CNNs rely on locality while transformers capture global dependencies."}
+{"question":"Diffusion models vs GANs for image generation?","ground_truth":"Diffusion models are more stable but slower than GANs."}
+{"question":"NeRF vs 3D Gaussian Splatting?","ground_truth":"NeRF uses volumetric rendering while Gaussian Splatting uses explicit primitives."}
+{"question":"Dense vs sparse retrieval?","ground_truth":"Dense uses embeddings, sparse uses keyword matching."}
+{"question":"Cross-encoder vs bi-encoder?","ground_truth":"Cross-encoder jointly encodes pairs, bi-encoder encodes separately."}
+{"question":"Vision transformer vs ResNet?","ground_truth":"ViT uses attention, ResNet uses convolution."}
+{"question":"CLIP vs traditional classifiers?","ground_truth":"CLIP supports zero-shot learning via text supervision."}
+{"question":"Feature matching vs optical flow?","ground_truth":"Feature matching finds sparse correspondences, optical flow estimates dense motion."}
+{"question":"Supervised vs semi-supervised detection?","ground_truth":"Semi-supervised uses unlabeled data via pseudo-labeling."}
+{"question":"BM25 vs FAISS?","ground_truth":"BM25 is lexical, FAISS is vector similarity search."}
+{"question":"What are applications of CLIP in vision tasks?","ground_truth":"CLIP is used for zero-shot classification, retrieval, and segmentation."}
+{"question":"Where are diffusion models used?","ground_truth":"They are used in image generation, editing, and synthesis."}
+{"question":"What are applications of NeRF?","ground_truth":"NeRF is used for novel view synthesis and 3D reconstruction."}
+{"question":"Where is optical flow used?","ground_truth":"Optical flow is used in video analysis and motion tracking."}
+{"question":"Applications of vision transformers?","ground_truth":"They are used in classification, detection, and segmentation."}
+{"question":"Use cases of feature matching?","ground_truth":"It is used in SLAM, stitching, and 3D reconstruction."}
+{"question":"Where is semi-supervised learning useful?","ground_truth":"It is useful when labeled data is scarce."}
+{"question":"Applications of Gaussian Splatting?","ground_truth":"It is used in real-time rendering and scene reconstruction."}
+{"question":"Where is BM25 used?","ground_truth":"BM25 is used in search engines for keyword retrieval."}
+{"question":"Applications of contrastive learning?","ground_truth":"It is used in representation learning and multimodal tasks."}
+{"question":"What is BERT used for?","ground_truth":"BERT is used for NLP tasks."}
+{"question":"Explain quantum computing in vision.","ground_truth":"No relevant information."}
+{"question":"What is reinforcement learning?","ground_truth":"Reinforcement learning is a training paradigm."}
+{"question":"Explain blockchain in image processing.","ground_truth":"No relevant information."}
+{"question":"What is GPT used for?","ground_truth":"GPT is used for language generation."}
+{"question":"Explain LSTM networks.","ground_truth":"LSTMs are used for sequence modeling."}
+{"question":"What is Hadoop?","ground_truth":"Hadoop is a big data framework."}
+{"question":"Explain SQL databases.","ground_truth":"SQL is used for relational databases."}
+{"question":"What is Kubernetes?","ground_truth":"Kubernetes is used for container orchestration."}
+{"question":"Explain TCP/IP protocol.","ground_truth":"TCP/IP is a networking protocol suite."}

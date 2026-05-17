@@ -1,0 +1,91 @@
+{
+  "n_docs": 800,
+  "n_clusters": 10,
+  "embed_model": "BAAI/bge-base-en-v1.5",
+  "centroid_dim": 768,
+  "weights": {
+    "centroid": 0.55,
+    "cluster": 0.15,
+    "retrieval": 0.3
+  },
+  "centroid_distribution": {
+    "mean": 0.7006,
+    "std": 0.041,
+    "p05": 0.6263,
+    "p10": 0.6472,
+    "p25": 0.6769,
+    "p50": 0.7073,
+    "p75": 0.7285,
+    "p90": 0.7481,
+    "p95": 0.7568,
+    "hard_block": 0.6186,
+    "borderline": 0.6596,
+    "hard_block_k": 2.0,
+    "borderline_k": 1.0
+  },
+  "cluster_distribution": {
+    "mean": 0.7285,
+    "std": 0.0407,
+    "p05": 0.6565,
+    "p10": 0.6734,
+    "p25": 0.7053,
+    "p50": 0.7341,
+    "p75": 0.7557,
+    "p90": 0.7749,
+    "p95": 0.7848,
+    "hard_block": 0.647,
+    "borderline": 0.6877,
+    "hard_block_k": 2.0,
+    "borderline_k": 1.0
+  },
+  "fused_distribution": {
+    "mean": 0.7066,
+    "std": 0.0401,
+    "p05": 0.6333,
+    "p10": 0.6542,
+    "p25": 0.6825,
+    "p50": 0.7136,
+    "p75": 0.7339,
+    "p90": 0.7522,
+    "p95": 0.7602,
+    "hard_block": 0.6263,
+    "borderline": 0.6664,
+    "hard_block_k": 2.0,
+    "borderline_k": 1.0
+  },
+  "query_calibration": {
+    "method": "percentile_anchoring",
+    "ood_pool_size": 300,
+    "indomain_pool_size": 189,
+    "borderline_pool_size": 80,
+    "ood_ceil_pct": 90,
+    "indomain_floor_pct": 5,
+    "indomain_fused": {
+      "min": 0.4754,
+      "p10": 0.5497,
+      "p25": 0.6091,
+      "mean": 0.6668,
+      "p75": 0.7309,
+      "p90": 0.7502,
+      "max": 0.778
+    },
+    "ood_fused": {
+      "min": 0.351,
+      "p10": 0.4033,
+      "mean": 0.4594,
+      "p90": 0.5144,
+      "max": 0.6412
+    },
+    "borderline_fused": {
+      "min": 0.4952,
+      "mean": 0.6414,
+      "max": 0.7545
+    },
+    "hard_block": 0.5144,
+    "borderline": 0.5166
+  },
+  "thresholds": {
+    "hard_block": 0.5144,
+    "borderline": 0.5166
+  }
+}

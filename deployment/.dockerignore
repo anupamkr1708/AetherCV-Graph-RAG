@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.venv/
+mlruns/
+datasets/pdfs/
+archive/
+.git/
+tests/
+*.log
+terminal_logs.md
+*.db

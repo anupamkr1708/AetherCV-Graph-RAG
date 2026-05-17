@@ -1,0 +1,13 @@
+CVPR 2024 Final arXiv Link Extraction Report
+================================================================================
+
+Total papers: 1018
+With arXiv: 913
+Coverage: 89.7%
+
+Breakdown by method:
+  arXiv API:     30
+  Project pages: 688
+  GitHub README: 1
+  DuckDuckGo:    194
+  Not found:     105

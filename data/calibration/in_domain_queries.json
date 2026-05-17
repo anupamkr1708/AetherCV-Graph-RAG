@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "ind_0001",
+    "text": "CLIP?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "acronym",
+    "topic": "CLIP"
+  },
+  {
+    "id": "ind_0002",
+    "text": "ViT?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "acronym",
+    "topic": "ViT"
+  },
+  {
+    "id": "ind_0003",
+    "text": "SAM?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "acronym",
+    "topic": "SAM"
+  },
+  {
+    "id": "ind_0004",
+    "text": "DINO?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "acronym",
+    "topic": "DINO"
+  },
+  {
+    "id": "ind_0005",
+    "text": "DETR?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "acronym",
+    "topic": "DETR"
+  },
+  {
+    "id": "ind_0006",
+    "text": "BLIP?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "acronym",
+    "topic": "BLIP"
+  },
+  {
+    "id": "ind_0007",
+    "text": "MAE?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "acronym",
+    "topic": "MAE"
+  },
+  {
+    "id": "ind_0008",
+    "text": "ALIGN?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "acronym",
+    "topic": "ALIGN"
+  },
+  {
+    "id": "ind_0009",
+    "text": "GLIP?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "acronym",
+    "topic": "GLIP"
+  },
+  {
+    "id": "ind_0010",
+    "text": "GAN?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "acronym",
+    "topic": "GAN"
+  },
+  {
+    "id": "ind_0011",
+    "text": "VAE?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "acronym",
+    "topic": "VAE"
+  },
+  {
+    "id": "ind_0012",
+    "text": "DALL-E?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "acronym",
+    "topic": "DALL-E"
+  },
+  {
+    "id": "ind_0013",
+    "text": "Flamingo?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "acronym",
+    "topic": "Flamingo"
+  },
+  {
+    "id": "ind_0014",
+    "text": "CoCa?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "acronym",
+    "topic": "CoCa"
+  },
+  {
+    "id": "ind_0015",
+    "text": "LLaVA?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "acronym",
+    "topic": "LLaVA"
+  },
+  {
+    "id": "ind_0016",
+    "text": "Stable Diffusion?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "acronym",
+    "topic": "StableDiffusion"
+  },
+  {
+    "id": "ind_0017",
+    "text": "YOLO?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "acronym",
+    "topic": "YOLO"
+  },
+  {
+    "id": "ind_0018",
+    "text": "ResNet?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "acronym",
+    "topic": "ResNet"
+  },
+  {
+    "id": "ind_0019",
+    "text": "DINOv2?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "acronym",
+    "topic": "DINOv2"
+  },
+  {
+    "id": "ind_0020",
+    "text": "BLIP-2?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "acronym",
+    "topic": "BLIP2"
+  },
+  {
+    "id": "ind_0021",
+    "text": "SAM2?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "acronym",
+    "topic": "SAM2"
+  },
+  {
+    "id": "ind_0022",
+    "text": "OWL-ViT?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "acronym",
+    "topic": "OWLViT"
+  },
+  {
+    "id": "ind_0023",
+    "text": "FLAVA?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "acronym",
+    "topic": "FLAVA"
+  },
+  {
+    "id": "ind_0024",
+    "text": "What is CLIP?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "CLIP"
+  },
+  {
+    "id": "ind_0025",
+    "text": "What is ViT?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "ViT"
+  },
+  {
+    "id": "ind_0026",
+    "text": "What is SAM?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "SAM"
+  },
+  {
+    "id": "ind_0027",
+    "text": "What is DINO?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "DINO"
+  },
+  {
+    "id": "ind_0028",
+    "text": "What is DETR?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "DETR"
+  },
+  {
+    "id": "ind_0029",
+    "text": "What is BLIP?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "BLIP"
+  },
+  {
+    "id": "ind_0030",
+    "text": "What is MAE?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "MAE"
+  },
+  {
+    "id": "ind_0031",
+    "text": "What is ALIGN?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "ALIGN"
+  },
+  {
+    "id": "ind_0032",
+    "text": "What is GLIP?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "GLIP"
+  },
+  {
+    "id": "ind_0033",
+    "text": "What is DALL-E?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "DALL-E"
+  },
+  {
+    "id": "ind_0034",
+    "text": "What is GAN?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "GAN"
+  },
+  {
+    "id": "ind_0035",
+    "text": "What is diffusion model?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "Diffusion"
+  },
+  {
+    "id": "ind_0036",
+    "text": "What is image segmentation?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "Segmentation"
+  },
+  {
+    "id": "ind_0037",
+    "text": "What is object detection?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "Detection"
+  },
+  {
+    "id": "ind_0038",
+    "text": "What is contrastive learning?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "Contrastive"
+  },
+  {
+    "id": "ind_0039",
+    "text": "What is self-supervised learning in vision?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "SSL"
+  },
+  {
+    "id": "ind_0040",
+    "text": "What is masked autoencoder?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "MAE"
+  },
+  {
+    "id": "ind_0041",
+    "text": "What is zero-shot image classification?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "ZeroShot"
+  },
+  {
+    "id": "ind_0042",
+    "text": "What is visual representation learning?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "Representation"
+  },
+  {
+    "id": "ind_0043",
+    "text": "What is vision-language model?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "VLM"
+  },
+  {
+    "id": "ind_0044",
+    "text": "What is image-text matching?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "ImageText"
+  },
+  {
+    "id": "ind_0045",
+    "text": "What is visual grounding?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "Grounding"
+  },
+  {
+    "id": "ind_0046",
+    "text": "What is cross-modal retrieval?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "CrossModal"
+  },
+  {
+    "id": "ind_0047",
+    "text": "What is Vision Transformer?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "ViT"
+  },
+  {
+    "id": "ind_0048",
+    "text": "What is patch embedding in ViT?",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "ViT"
+  },
+  {
+    "id": "ind_0049",
+    "text": "What is Stable Diffusion?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "StableDiffusion"
+  },
+  {
+    "id": "ind_0050",
+    "text": "What is DINOv2?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "DINOv2"
+  },
+  {
+    "id": "ind_0051",
+    "text": "What is BLIP-2?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "BLIP2"
+  },
+  {
+    "id": "ind_0052",
+    "text": "What is LLaVA?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "LLaVA"
+  },
+  {
+    "id": "ind_0053",
+    "text": "What is Flamingo model?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "Flamingo"
+  },
+  {
+    "id": "ind_0054",
+    "text": "What is OWL-ViT?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "OWLViT"
+  },
+  {
+    "id": "ind_0055",
+    "text": "What is semantic segmentation?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "Segmentation"
+  },
+  {
+    "id": "ind_0056",
+    "text": "What is instance segmentation?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "Segmentation"
+  },
+  {
+    "id": "ind_0057",
+    "text": "What is panoptic segmentation?",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "Segmentation"
+  },
+  {
+    "id": "ind_0058",
+    "text": "What is open-vocabulary detection?",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "Detection"
+  },
+  {
+    "id": "ind_0059",
+    "text": "What is image captioning?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "Captioning"
+  },
+  {
+    "id": "ind_0060",
+    "text": "What is visual question answering?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "VQA"
+  },
+  {
+    "id": "ind_0061",
+    "text": "What is zero-shot transfer in vision?",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "what_is",
+    "topic": "ZeroShot"
+  },
+  {
+    "id": "ind_0062",
+    "text": "What is image generation?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "Generation"
+  },
+  {
+    "id": "ind_0063",
+    "text": "What is text-to-image generation?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "T2I"
+  },
+  {
+    "id": "ind_0064",
+    "text": "Explain Vision Transformer.",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "explain",
+    "topic": "ViT"
+  },
+  {
+    "id": "ind_0065",
+    "text": "Explain DINO.",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "explain",
+    "topic": "DINO"
+  },
+  {
+    "id": "ind_0066",
+    "text": "Explain DETR.",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "explain",
+    "topic": "DETR"
+  },
+  {
+    "id": "ind_0067",
+    "text": "Explain contrastive learning.",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "explain",
+    "topic": "Contrastive"
+  },
+  {
+    "id": "ind_0068",
+    "text": "Explain masked image modelling.",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "explain",
+    "topic": "MAE"
+  },
+  {
+    "id": "ind_0069",
+    "text": "Explain image-text contrastive pretraining.",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "explain",
+    "topic": "Contrastive"
+  },
+  {
+    "id": "ind_0070",
+    "text": "Explain the Segment Anything Model.",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "explain",
+    "topic": "SAM"
+  },
+  {
+    "id": "ind_0071",
+    "text": "Explain CLIP architecture.",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "explain",
+    "topic": "CLIP"
+  },
+  {
+    "id": "ind_0072",
+    "text": "Explain diffusion process in image generation.",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "explain",
+    "topic": "Diffusion"
+  },
+  {
+    "id": "ind_0073",
+    "text": "Explain visual grounding.",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "explain",
+    "topic": "Grounding"
+  },
+  {
+    "id": "ind_0074",
+    "text": "Explain attention mechanism in ViT.",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "explain",
+    "topic": "ViT"
+  },
+  {
+    "id": "ind_0075",
+    "text": "Explain self-supervised visual pretraining.",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "explain",
+    "topic": "SSL"
+  },
+  {
+    "id": "ind_0076",
+    "text": "Explain object detection with transformers.",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "explain",
+    "topic": "DETR"
+  },
+  {
+    "id": "ind_0077",
+    "text": "Explain the image encoder in CLIP.",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "explain",
+    "topic": "CLIP"
+  },
+  {
+    "id": "ind_0078",
+    "text": "Explain BLIP for image-text tasks.",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "explain",
+    "topic": "BLIP"
+  },
+  {
+    "id": "ind_0079",
+    "text": "Explain score-based generative models.",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "explain",
+    "topic": "Diffusion"
+  },
+  {
+    "id": "ind_0080",
+    "text": "Explain anchor-free object detection.",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "explain",
+    "topic": "Detection"
+  },
+  {
+    "id": "ind_0081",
+    "text": "How does CLIP learn visual representations from text?",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "architecture",
+    "topic": "CLIP"
+  },
+  {
+    "id": "ind_0082",
+    "text": "How does ViT divide images into patches?",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "architecture",
+    "topic": "ViT"
+  },
+  {
+    "id": "ind_0083",
+    "text": "How does DINO perform self-supervised feature learning?",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "architecture",
+    "topic": "DINO"
+  },
+  {
+    "id": "ind_0084",
+    "text": "How does DETR use transformers for object detection?",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "architecture",
+    "topic": "DETR"
+  },
+  {
+    "id": "ind_0085",
+    "text": "How does SAM handle interactive segmentation prompts?",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "architecture",
+    "topic": "SAM"
+  },
+  {
+    "id": "ind_0086",
+    "text": "How does MAE reconstruct masked image patches?",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "architecture",
+    "topic": "MAE"
+  },
+  {
+    "id": "ind_0087",
+    "text": "How does BLIP bootstrap noisy image-text pairs?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "architecture",
+    "topic": "BLIP"
+  },
+  {
+    "id": "ind_0088",
+    "text": "How does ALIGN scale vision-language pretraining?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "architecture",
+    "topic": "ALIGN"
+  },
+  {
+    "id": "ind_0089",
+    "text": "How does GLIP unify detection and grounding?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "architecture",
+    "topic": "GLIP"
+  },
+  {
+    "id": "ind_0090",
+    "text": "How does diffusion model denoise from pure noise?",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "architecture",
+    "topic": "Diffusion"
+  },
+  {
+    "id": "ind_0091",
+    "text": "How does the vision encoder in Flamingo work?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "architecture",
+    "topic": "Flamingo"
+  },
+  {
+    "id": "ind_0092",
+    "text": "How does OWL-ViT perform zero-shot object detection?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "architecture",
+    "topic": "OWLViT"
+  },
+  {
+    "id": "ind_0093",
+    "text": "How does BLIP-2 use a frozen image encoder?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "architecture",
+    "topic": "BLIP2"
+  },
+  {
+    "id": "ind_0094",
+    "text": "How does Stable Diffusion use latent space?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "architecture",
+    "topic": "StableDiffusion"
+  },
+  {
+    "id": "ind_0095",
+    "text": "How does DINOv2 improve over DINO?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "architecture",
+    "topic": "DINOv2"
+  },
+  {
+    "id": "ind_0096",
+    "text": "How does the Q-Former in BLIP-2 bridge vision and language?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "architecture",
+    "topic": "BLIP2"
+  },
+  {
+    "id": "ind_0097",
+    "text": "How does LLaVA align visual and language features?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "architecture",
+    "topic": "LLaVA"
+  },
+  {
+    "id": "ind_0098",
+    "text": "CLIP vs BLIP",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "comparison",
+    "topic": "CLIP,BLIP"
+  },
+  {
+    "id": "ind_0099",
+    "text": "DINO vs DINOv2",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "comparison",
+    "topic": "DINO,DINOv2"
+  },
+  {
+    "id": "ind_0100",
+    "text": "ViT vs ResNet",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "comparison",
+    "topic": "ViT,ResNet"
+  },
+  {
+    "id": "ind_0101",
+    "text": "SAM vs SAM2",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "comparison",
+    "topic": "SAM,SAM2"
+  },
+  {
+    "id": "ind_0102",
+    "text": "DETR vs YOLO for object detection",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "comparison",
+    "topic": "DETR,YOLO"
+  },
+  {
+    "id": "ind_0103",
+    "text": "GAN vs diffusion model image generation",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "comparison",
+    "topic": "GAN,Diffusion"
+  },
+  {
+    "id": "ind_0104",
+    "text": "MAE vs DINO for self-supervised learning",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "comparison",
+    "topic": "MAE,DINO"
+  },
+  {
+    "id": "ind_0105",
+    "text": "CLIP vs ALIGN for zero-shot recognition",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "comparison",
+    "topic": "CLIP,ALIGN"
+  },
+  {
+    "id": "ind_0106",
+    "text": "BLIP vs BLIP-2 differences",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "comparison",
+    "topic": "BLIP,BLIP2"
+  },
+  {
+    "id": "ind_0107",
+    "text": "LLaVA vs Flamingo for visual understanding",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "comparison",
+    "topic": "LLaVA,Flamingo"
+  },
+  {
+    "id": "ind_0108",
+    "text": "Stable Diffusion vs DALL-E 2",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "comparison",
+    "topic": "SD,DALLE"
+  },
+  {
+    "id": "ind_0109",
+    "text": "semantic vs instance vs panoptic segmentation",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "comparison",
+    "topic": "Segmentation"
+  },
+  {
+    "id": "ind_0110",
+    "text": "contrastive vs generative self-supervised pretraining",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "comparison",
+    "topic": "SSL"
+  },
+  {
+    "id": "ind_0111",
+    "text": "Explain the architecture of Vision Transformer in detail including patch embedding, positional encoding, and attention heads.",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "long_technical",
+    "topic": "ViT"
+  },
+  {
+    "id": "ind_0112",
+    "text": "How does CLIP train a dual-encoder with contrastive loss on 400 million image-text pairs?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "long_technical",
+    "topic": "CLIP"
+  },
+  {
+    "id": "ind_0113",
+    "text": "Describe the training procedure of DINO using self-distillation with no labels.",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "long_technical",
+    "topic": "DINO"
+  },
+  {
+    "id": "ind_0114",
+    "text": "Explain how DETR replaces anchor boxes and NMS with a transformer set prediction objective.",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "long_technical",
+    "topic": "DETR"
+  },
+  {
+    "id": "ind_0115",
+    "text": "How does Stable Diffusion use a variational autoencoder and a U-Net in latent space for image synthesis?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "long_technical",
+    "topic": "StableDiffusion"
+  },
+  {
+    "id": "ind_0116",
+    "text": "What are the components of the Segment Anything Model including image encoder, prompt encoder, and mask decoder?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "long_technical",
+    "topic": "SAM"
+  },
+  {
+    "id": "ind_0117",
+    "text": "Explain MAE pretraining: random masking ratio, reconstruction target, and asymmetric encoder-decoder design.",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "long_technical",
+    "topic": "MAE"
+  },
+  {
+    "id": "ind_0118",
+    "text": "How does BLIP-2 use a Querying Transformer to extract fixed-length visual features from a frozen image encoder?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "long_technical",
+    "topic": "BLIP2"
+  },
+  {
+    "id": "ind_0119",
+    "text": "What is the InfoNCE loss and how is it used in contrastive visual pretraining like MoCo and SimCLR?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "long_technical",
+    "topic": "Contrastive"
+  },
+  {
+    "id": "ind_0120",
+    "text": "How does ALIGN use a noisy corpus of one billion image-text pairs with a simple dual encoder?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "long_technical",
+    "topic": "ALIGN"
+  },
+  {
+    "id": "ind_0121",
+    "text": "Explain the role of cross-attention in multimodal fusion between vision and language representations.",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "long_technical",
+    "topic": "VLM"
+  },
+  {
+    "id": "ind_0122",
+    "text": "What is the relationship between DDPM, score matching, and classifier-free guidance in diffusion models?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "long_technical",
+    "topic": "Diffusion"
+  },
+  {
+    "id": "ind_0123",
+    "text": "How does Grounded Language-Image Pre-Training unify phrase grounding and object detection in one framework?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "long_technical",
+    "topic": "GLIP"
+  },
+  {
+    "id": "ind_0124",
+    "text": "Describe the class token mechanism in Vision Transformer and how it produces image-level representations.",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "long_technical",
+    "topic": "ViT"
+  },
+  {
+    "id": "ind_0125",
+    "text": "Which model first used contrastive learning with image-text pairs and how does it enable zero-shot classification?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "multi_hop",
+    "topic": "CLIP"
+  },
+  {
+    "id": "ind_0126",
+    "text": "How does DINO use ViT backbone and what downstream tasks does it excel at without fine-tuning?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "multi_hop",
+    "topic": "DINO,ViT"
+  },
+  {
+    "id": "ind_0127",
+    "text": "What is the connection between MAE and BERT in terms of masked pretraining objectives?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "multi_hop",
+    "topic": "MAE"
+  },
+  {
+    "id": "ind_0128",
+    "text": "How does SAM's promptable segmentation interface differ from classic interactive segmentation methods?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "multi_hop",
+    "topic": "SAM"
+  },
+  {
+    "id": "ind_0129",
+    "text": "What improvements does DINOv2 make over DINO and how does it compare to CLIP on dense prediction tasks?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "multi_hop",
+    "topic": "DINOv2,DINO,CLIP"
+  },
+  {
+    "id": "ind_0130",
+    "text": "How does BLIP-2 build on BLIP and what advantage does freezing the image encoder provide?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "multi_hop",
+    "topic": "BLIP2,BLIP"
+  },
+  {
+    "id": "ind_0131",
+    "text": "In what way does LLaVA extend CLIP by incorporating a large language model and what tasks does that unlock?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "multi_hop",
+    "topic": "LLaVA,CLIP"
+  },
+  {
+    "id": "ind_0132",
+    "text": "How does Stable Diffusion differ from DALL-E 2 in terms of latent compression and training approach?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "multi_hop",
+    "topic": "SD,DALLE"
+  },
+  {
+    "id": "ind_0133",
+    "text": "clip model?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "noisy",
+    "topic": "CLIP"
+  },
+  {
+    "id": "ind_0134",
+    "text": "vit arch?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "noisy",
+    "topic": "ViT"
+  },
+  {
+    "id": "ind_0135",
+    "text": "what is clip",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "noisy",
+    "topic": "CLIP"
+  },
+  {
+    "id": "ind_0136",
+    "text": "dino model vision",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "noisy",
+    "topic": "DINO"
+  },
+  {
+    "id": "ind_0137",
+    "text": "sam segmentation anything",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "noisy",
+    "topic": "SAM"
+  },
+  {
+    "id": "ind_0138",
+    "text": "detr detection transformer",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "noisy",
+    "topic": "DETR"
+  },
+  {
+    "id": "ind_0139",
+    "text": "stable diffusion how it works",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "noisy",
+    "topic": "StableDiffusion"
+  },
+  {
+    "id": "ind_0140",
+    "text": "blip image caption model",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "noisy",
+    "topic": "BLIP"
+  },
+  {
+    "id": "ind_0141",
+    "text": "mae masked autoencoder",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "noisy",
+    "topic": "MAE"
+  },
+  {
+    "id": "ind_0142",
+    "text": "WHAT IS VIT",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "noisy",
+    "topic": "ViT"
+  },
+  {
+    "id": "ind_0143",
+    "text": "CLIP vs blip which better",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "noisy",
+    "topic": "CLIP,BLIP"
+  },
+  {
+    "id": "ind_0144",
+    "text": "vision transformer explain simply",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "noisy",
+    "topic": "ViT"
+  },
+  {
+    "id": "ind_0145",
+    "text": "how clip works no jargon",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "noisy",
+    "topic": "CLIP"
+  },
+  {
+    "id": "ind_0146",
+    "text": "segment anything meta ai",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "noisy",
+    "topic": "SAM"
+  },
+  {
+    "id": "ind_0147",
+    "text": "image generation diffusion stable",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "noisy",
+    "topic": "Diffusion"
+  },
+  {
+    "id": "ind_0148",
+    "text": "How do vision-language models learn from image and text pairs?",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "synonym",
+    "topic": "VLM"
+  },
+  {
+    "id": "ind_0149",
+    "text": "What is a detection transformer?",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "synonym",
+    "topic": "DETR"
+  },
+  {
+    "id": "ind_0150",
+    "text": "How do latent diffusion models synthesize images?",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "synonym",
+    "topic": "Diffusion"
+  },
+  {
+    "id": "ind_0151",
+    "text": "How does self-distillation work in visual representation learning?",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "synonym",
+    "topic": "DINO"
+  },
+  {
+    "id": "ind_0152",
+    "text": "What does masked image modelling learn?",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "synonym",
+    "topic": "MAE"
+  },
+  {
+    "id": "ind_0153",
+    "text": "How does contrastive image-text pretraining work?",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "synonym",
+    "topic": "CLIP"
+  },
+  {
+    "id": "ind_0154",
+    "text": "What is a promptable segmentation system?",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "synonym",
+    "topic": "SAM"
+  },
+  {
+    "id": "ind_0155",
+    "text": "How do image patches become tokens in a transformer?",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "synonym",
+    "topic": "ViT"
+  },
+  {
+    "id": "ind_0156",
+    "text": "What is image-conditioned text generation?",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "synonym",
+    "topic": "Captioning"
+  },
+  {
+    "id": "ind_0157",
+    "text": "How does score-based image synthesis work?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "synonym",
+    "topic": "Diffusion"
+  },
+  {
+    "id": "ind_0158",
+    "text": "What is a dual encoder model for vision?",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "synonym",
+    "topic": "CLIP,ALIGN"
+  },
+  {
+    "id": "ind_0159",
+    "text": "How does auxiliary self-supervision work in detection?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "synonym",
+    "topic": "GLIP"
+  },
+  {
+    "id": "ind_0160",
+    "text": "What is an image foundation model?",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "synonym",
+    "topic": "SAM,CLIP"
+  },
+  {
+    "id": "ind_0161",
+    "text": "How does attention help in image recognition?",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "synonym",
+    "topic": "ViT"
+  },
+  {
+    "id": "ind_0162",
+    "text": "What is a generative adversarial image model?",
+    "category": "in_domain",
+    "difficulty": "easy",
+    "style": "synonym",
+    "topic": "GAN"
+  },
+  {
+    "id": "ind_0163",
+    "text": "How are images and text aligned in multimodal pretraining?",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "synonym",
+    "topic": "VLM"
+  },
+  {
+    "id": "ind_0164",
+    "text": "How to use CLIP for image search?",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "application",
+    "topic": "CLIP"
+  },
+  {
+    "id": "ind_0165",
+    "text": "How to apply SAM for medical image segmentation?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "application",
+    "topic": "SAM"
+  },
+  {
+    "id": "ind_0166",
+    "text": "Using ViT for fine-grained visual recognition",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "application",
+    "topic": "ViT"
+  },
+  {
+    "id": "ind_0167",
+    "text": "CLIP for zero-shot image classification tutorial",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "application",
+    "topic": "CLIP"
+  },
+  {
+    "id": "ind_0168",
+    "text": "How to fine-tune DINO for downstream vision tasks?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "application",
+    "topic": "DINO"
+  },
+  {
+    "id": "ind_0169",
+    "text": "Using Stable Diffusion for image inpainting",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "application",
+    "topic": "StableDiffusion"
+  },
+  {
+    "id": "ind_0170",
+    "text": "DETR for real-time object detection deployment",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "application",
+    "topic": "DETR"
+  },
+  {
+    "id": "ind_0171",
+    "text": "BLIP-2 for visual question answering",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "application",
+    "topic": "BLIP2"
+  },
+  {
+    "id": "ind_0172",
+    "text": "Using LLaVA for document understanding",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "application",
+    "topic": "LLaVA"
+  },
+  {
+    "id": "ind_0173",
+    "text": "YOLO vs DETR for edge deployment in robotics",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "application",
+    "topic": "YOLO,DETR"
+  },
+  {
+    "id": "ind_0174",
+    "text": "How to evaluate CLIP on ImageNet zero-shot?",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "application",
+    "topic": "CLIP"
+  },
+  {
+    "id": "ind_0175",
+    "text": "SAM for video object segmentation",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "application",
+    "topic": "SAM"
+  },
+  {
+    "id": "ind_0176",
+    "text": "Using MAE representations for object detection",
+    "category": "in_domain",
+    "difficulty": "hard",
+    "style": "application",
+    "topic": "MAE"
+  },
+  {
+    "id": "ind_0177",
+    "text": "Contrastive Language-Image Pretraining for visual recognition",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "paper_style",
+    "topic": "CLIP"
+  },
+  {
+    "id": "ind_0178",
+    "text": "Self-supervised vision transformers with DINO",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "paper_style",
+    "topic": "DINO"
+  },
+  {
+    "id": "ind_0179",
+    "text": "End-to-end object detection with transformers DETR",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "paper_style",
+    "topic": "DETR"
+  },
+  {
+    "id": "ind_0180",
+    "text": "Masked autoencoders are scalable vision learners",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "paper_style",
+    "topic": "MAE"
+  },
+  {
+    "id": "ind_0181",
+    "text": "Segment Anything zero-shot generalization to new tasks",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "paper_style",
+    "topic": "SAM"
+  },
+  {
+    "id": "ind_0182",
+    "text": "High resolution image synthesis with latent diffusion models",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "paper_style",
+    "topic": "StableDiffusion"
+  },
+  {
+    "id": "ind_0183",
+    "text": "An image is worth 16x16 words vision transformer",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "paper_style",
+    "topic": "ViT"
+  },
+  {
+    "id": "ind_0184",
+    "text": "Bootstrapping Language-Image Pre-training for BLIP",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "paper_style",
+    "topic": "BLIP"
+  },
+  {
+    "id": "ind_0185",
+    "text": "Flamingo visual language model for few-shot learning",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "paper_style",
+    "topic": "Flamingo"
+  },
+  {
+    "id": "ind_0186",
+    "text": "Grounded language image pretraining GLIP",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "paper_style",
+    "topic": "GLIP"
+  },
+  {
+    "id": "ind_0187",
+    "text": "Scaling up visual and vision-language representation learning ALIGN",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "paper_style",
+    "topic": "ALIGN"
+  },
+  {
+    "id": "ind_0188",
+    "text": "BLIP-2 bootstrapping language-image pretraining with frozen image encoders",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "paper_style",
+    "topic": "BLIP2"
+  },
+  {
+    "id": "ind_0189",
+    "text": "DINOv2 learning robust visual features without supervision",
+    "category": "in_domain",
+    "difficulty": "medium",
+    "style": "paper_style",
+    "topic": "DINOv2"
+  }
+]

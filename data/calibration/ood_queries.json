@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "ood_0001",
+    "text": "Who won the IPL this year?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Sports_Cricket"
+  },
+  {
+    "id": "ood_0002",
+    "text": "Cricket score today?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Sports_Cricket"
+  },
+  {
+    "id": "ood_0003",
+    "text": "India vs Australia cricket match result",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Sports_Cricket"
+  },
+  {
+    "id": "ood_0004",
+    "text": "Best cricket batsman of all time",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Sports_Cricket"
+  },
+  {
+    "id": "ood_0005",
+    "text": "IPL 2024 schedule and teams",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Sports_Cricket"
+  },
+  {
+    "id": "ood_0006",
+    "text": "How many runs did Virat Kohli score today?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Sports_Cricket"
+  },
+  {
+    "id": "ood_0007",
+    "text": "Football match results today",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Sports_Football"
+  },
+  {
+    "id": "ood_0008",
+    "text": "FIFA World Cup 2026 schedule",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Sports_Football"
+  },
+  {
+    "id": "ood_0009",
+    "text": "Who is the best footballer in the world?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Sports_Football"
+  },
+  {
+    "id": "ood_0010",
+    "text": "Champions League final 2024 result",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Sports_Football"
+  },
+  {
+    "id": "ood_0011",
+    "text": "Premier League standings today",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Sports_Football"
+  },
+  {
+    "id": "ood_0012",
+    "text": "Messi or Ronaldo who is better",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Sports_Football"
+  },
+  {
+    "id": "ood_0013",
+    "text": "NBA finals 2024 winner",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Sports_Basketball"
+  },
+  {
+    "id": "ood_0014",
+    "text": "LeBron James career stats",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Sports_Basketball"
+  },
+  {
+    "id": "ood_0015",
+    "text": "NBA playoff schedule",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Sports_Basketball"
+  },
+  {
+    "id": "ood_0016",
+    "text": "Best NBA player right now",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Sports_Basketball"
+  },
+  {
+    "id": "ood_0017",
+    "text": "Formula 1 race results this weekend",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Sports_F1"
+  },
+  {
+    "id": "ood_0018",
+    "text": "Who won the F1 championship?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Sports_F1"
+  },
+  {
+    "id": "ood_0019",
+    "text": "Lewis Hamilton Mercedes Ferrari move",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Sports_F1"
+  },
+  {
+    "id": "ood_0020",
+    "text": "Wimbledon 2024 winner tennis",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Sports_Tennis"
+  },
+  {
+    "id": "ood_0021",
+    "text": "Roger Federer retirement",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Sports_Tennis"
+  },
+  {
+    "id": "ood_0022",
+    "text": "US Open tennis women champion",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Sports_Tennis"
+  },
+  {
+    "id": "ood_0023",
+    "text": "Olympics 2024 Paris medal tally",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Sports_Olympics"
+  },
+  {
+    "id": "ood_0024",
+    "text": "India Olympic gold medal 2024",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Sports_Olympics"
+  },
+  {
+    "id": "ood_0025",
+    "text": "PGA tour golf leaderboard today",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Sports_Golf"
+  },
+  {
+    "id": "ood_0026",
+    "text": "Tiger Woods career wins",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Sports_Golf"
+  },
+  {
+    "id": "ood_0027",
+    "text": "WWE wrestling results tonight",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Sports_Wrestling"
+  },
+  {
+    "id": "ood_0028",
+    "text": "Boxing heavyweight championship fight",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Sports_Boxing"
+  },
+  {
+    "id": "ood_0029",
+    "text": "Best football clubs in Europe",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Sports_Football"
+  },
+  {
+    "id": "ood_0030",
+    "text": "Cricket world cup winners history",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Sports_Cricket"
+  },
+  {
+    "id": "ood_0031",
+    "text": "How to improve my batting technique",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Sports_Cricket"
+  },
+  {
+    "id": "ood_0032",
+    "text": "Best running shoes for marathon",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "shopping",
+    "topic": "Sports_Running"
+  },
+  {
+    "id": "ood_0033",
+    "text": "How to train for a 5K run",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Sports_Running"
+  },
+  {
+    "id": "ood_0034",
+    "text": "Badminton Olympics 2024 India results",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Sports_Badminton"
+  },
+  {
+    "id": "ood_0035",
+    "text": "Neeraj Chopra javelin world record",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Sports_Athletics"
+  },
+  {
+    "id": "ood_0036",
+    "text": "Which team won the Super Bowl?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Sports_NFL"
+  },
+  {
+    "id": "ood_0037",
+    "text": "NFL draft picks 2024",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Sports_NFL"
+  },
+  {
+    "id": "ood_0038",
+    "text": "Hockey World Cup results",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Sports_Hockey"
+  },
+  {
+    "id": "ood_0039",
+    "text": "Swimming world records 100m freestyle",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Sports_Swimming"
+  },
+  {
+    "id": "ood_0040",
+    "text": "Best gym workout routine for beginners",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Sports_Fitness"
+  },
+  {
+    "id": "ood_0041",
+    "text": "Bitcoin price today?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Finance_Crypto"
+  },
+  {
+    "id": "ood_0042",
+    "text": "Ethereum price prediction 2025",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Finance_Crypto"
+  },
+  {
+    "id": "ood_0043",
+    "text": "Best cryptocurrency to invest in 2024",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Finance_Crypto"
+  },
+  {
+    "id": "ood_0044",
+    "text": "Is Bitcoin a good investment?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Finance_Crypto"
+  },
+  {
+    "id": "ood_0045",
+    "text": "How to buy Bitcoin in India?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Finance_Crypto"
+  },
+  {
+    "id": "ood_0046",
+    "text": "Best mutual funds to invest in 2024",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Finance_MutualFund"
+  },
+  {
+    "id": "ood_0047",
+    "text": "SIP vs lump sum investment which is better",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "comparison",
+    "topic": "Finance_MutualFund"
+  },
+  {
+    "id": "ood_0048",
+    "text": "Best large cap mutual funds India",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Finance_MutualFund"
+  },
+  {
+    "id": "ood_0049",
+    "text": "How to start SIP investment?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Finance_MutualFund"
+  },
+  {
+    "id": "ood_0050",
+    "text": "Stock market prediction for tomorrow",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Finance_Stocks"
+  },
+  {
+    "id": "ood_0051",
+    "text": "Sensex and Nifty today",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Finance_Stocks"
+  },
+  {
+    "id": "ood_0052",
+    "text": "Best stocks to buy right now in India",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Finance_Stocks"
+  },
+  {
+    "id": "ood_0053",
+    "text": "How to open a demat account in India",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Finance_Stocks"
+  },
+  {
+    "id": "ood_0054",
+    "text": "Reliance Industries share price today",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Finance_Stocks"
+  },
+  {
+    "id": "ood_0055",
+    "text": "What is the US Fed interest rate?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Finance_Economy"
+  },
+  {
+    "id": "ood_0056",
+    "text": "USD to INR exchange rate today",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Finance_Currency"
+  },
+  {
+    "id": "ood_0057",
+    "text": "Real estate prices in Mumbai 2024",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Finance_RealEstate"
+  },
+  {
+    "id": "ood_0058",
+    "text": "Is it good time to buy a house in India?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Finance_RealEstate"
+  },
+  {
+    "id": "ood_0059",
+    "text": "Gold price in India today",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Finance_Gold"
+  },
+  {
+    "id": "ood_0060",
+    "text": "Should I invest in gold or stocks?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Finance_Gold"
+  },
+  {
+    "id": "ood_0061",
+    "text": "How to file income tax return in India?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Finance_Tax"
+  },
+  {
+    "id": "ood_0062",
+    "text": "Income tax slabs 2024 India",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Finance_Tax"
+  },
+  {
+    "id": "ood_0063",
+    "text": "What is PPF account in India?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "Finance_Savings"
+  },
+  {
+    "id": "ood_0064",
+    "text": "NPS vs PPF which is better for retirement?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "comparison",
+    "topic": "Finance_Savings"
+  },
+  {
+    "id": "ood_0065",
+    "text": "How to apply for a home loan?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Finance_Loans"
+  },
+  {
+    "id": "ood_0066",
+    "text": "SBI home loan interest rate 2024",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Finance_Loans"
+  },
+  {
+    "id": "ood_0067",
+    "text": "Best credit cards in India with cashback",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Finance_Cards"
+  },
+  {
+    "id": "ood_0068",
+    "text": "How to improve credit score?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Finance_Cards"
+  },
+  {
+    "id": "ood_0069",
+    "text": "What is inflation and how does it affect savings?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "Finance_Economy"
+  },
+  {
+    "id": "ood_0070",
+    "text": "Dollar vs rupee why rupee falls",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Finance_Currency"
+  },
+  {
+    "id": "ood_0071",
+    "text": "Best insurance policy in India",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Finance_Insurance"
+  },
+  {
+    "id": "ood_0072",
+    "text": "Term insurance vs whole life insurance",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "comparison",
+    "topic": "Finance_Insurance"
+  },
+  {
+    "id": "ood_0073",
+    "text": "GST rates in India on different products",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Finance_Tax"
+  },
+  {
+    "id": "ood_0074",
+    "text": "How to save tax under section 80C?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Finance_Tax"
+  },
+  {
+    "id": "ood_0075",
+    "text": "Zerodha vs Groww which is better for trading",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "comparison",
+    "topic": "Finance_Stocks"
+  },
+  {
+    "id": "ood_0076",
+    "text": "Adani Group stock performance",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Finance_Stocks"
+  },
+  {
+    "id": "ood_0077",
+    "text": "What is a Ponzi scheme?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "Finance_Fraud"
+  },
+  {
+    "id": "ood_0078",
+    "text": "How to avoid online financial fraud?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Finance_Fraud"
+  },
+  {
+    "id": "ood_0079",
+    "text": "Best personal finance books to read",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Finance_Books"
+  },
+  {
+    "id": "ood_0080",
+    "text": "Compound interest formula explained simply",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "explain",
+    "topic": "Finance_Basics"
+  },
+  {
+    "id": "ood_0081",
+    "text": "Who is the Prime Minister of India?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Politics_India"
+  },
+  {
+    "id": "ood_0082",
+    "text": "India general election 2024 results",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Politics_India"
+  },
+  {
+    "id": "ood_0083",
+    "text": "Lok Sabha election results 2024",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Politics_India"
+  },
+  {
+    "id": "ood_0084",
+    "text": "BJP vs Congress which party will win?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Politics_India"
+  },
+  {
+    "id": "ood_0085",
+    "text": "What is the role of the President of India?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "Politics_India"
+  },
+  {
+    "id": "ood_0086",
+    "text": "US presidential election 2024 candidates",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Politics_US"
+  },
+  {
+    "id": "ood_0087",
+    "text": "Who is Joe Biden?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Politics_US"
+  },
+  {
+    "id": "ood_0088",
+    "text": "Donald Trump 2024 election campaign",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Politics_US"
+  },
+  {
+    "id": "ood_0089",
+    "text": "UK Prime Minister 2024",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Politics_UK"
+  },
+  {
+    "id": "ood_0090",
+    "text": "Russia Ukraine war latest news",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Politics_World"
+  },
+  {
+    "id": "ood_0091",
+    "text": "Israel Gaza conflict updates",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Politics_World"
+  },
+  {
+    "id": "ood_0092",
+    "text": "China Taiwan tensions explained",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "explain",
+    "topic": "Politics_World"
+  },
+  {
+    "id": "ood_0093",
+    "text": "Who is the Secretary General of the UN?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Politics_World"
+  },
+  {
+    "id": "ood_0094",
+    "text": "NATO expansion and Russia",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Politics_World"
+  },
+  {
+    "id": "ood_0095",
+    "text": "What is the G20 summit?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "Politics_World"
+  },
+  {
+    "id": "ood_0096",
+    "text": "India G20 presidency 2023 achievements",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Politics_India"
+  },
+  {
+    "id": "ood_0097",
+    "text": "What is Article 370 in India?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "Politics_India"
+  },
+  {
+    "id": "ood_0098",
+    "text": "CAA NRC controversy India",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Politics_India"
+  },
+  {
+    "id": "ood_0099",
+    "text": "State elections in India schedule",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Politics_India"
+  },
+  {
+    "id": "ood_0100",
+    "text": "Who is the Governor of Maharashtra?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Politics_India"
+  },
+  {
+    "id": "ood_0101",
+    "text": "Budget 2024 India highlights",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Politics_India"
+  },
+  {
+    "id": "ood_0102",
+    "text": "Railway budget 2024 announcements",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Politics_India"
+  },
+  {
+    "id": "ood_0103",
+    "text": "Population of China 2024",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Geography"
+  },
+  {
+    "id": "ood_0104",
+    "text": "Capital of France?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Geography"
+  },
+  {
+    "id": "ood_0105",
+    "text": "What is BRICS?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "what_is",
+    "topic": "Politics_World"
+  },
+  {
+    "id": "ood_0106",
+    "text": "Best tourist places in Europe",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Travel_Europe"
+  },
+  {
+    "id": "ood_0107",
+    "text": "How to get tourist visa for USA from India?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Travel_Visa"
+  },
+  {
+    "id": "ood_0108",
+    "text": "Best time to visit Goa",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Travel_India"
+  },
+  {
+    "id": "ood_0109",
+    "text": "Top places to visit in Rajasthan",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Travel_India"
+  },
+  {
+    "id": "ood_0110",
+    "text": "How to plan a trip to Japan?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Travel_Asia"
+  },
+  {
+    "id": "ood_0111",
+    "text": "Cheapest countries to travel from India",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Travel_Budget"
+  },
+  {
+    "id": "ood_0112",
+    "text": "Dubai visa requirements for Indians",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Travel_Visa"
+  },
+  {
+    "id": "ood_0113",
+    "text": "Best hotels in Maldives for honeymoon",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Travel_Hotels"
+  },
+  {
+    "id": "ood_0114",
+    "text": "How many days needed for Paris trip?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Travel_Europe"
+  },
+  {
+    "id": "ood_0115",
+    "text": "Budget trip to Thailand from India",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Travel_Asia"
+  },
+  {
+    "id": "ood_0116",
+    "text": "Schengen visa application process India",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Travel_Visa"
+  },
+  {
+    "id": "ood_0117",
+    "text": "Best beaches in India for vacation",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Travel_India"
+  },
+  {
+    "id": "ood_0118",
+    "text": "Himalayan trekking routes for beginners",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Travel_India"
+  },
+  {
+    "id": "ood_0119",
+    "text": "New York City tourist attractions",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Travel_US"
+  },
+  {
+    "id": "ood_0120",
+    "text": "Australia visa for Indian students",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Travel_Visa"
+  },
+  {
+    "id": "ood_0121",
+    "text": "Best hill stations in India",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Travel_India"
+  },
+  {
+    "id": "ood_0122",
+    "text": "Train journey from Delhi to Mumbai",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Travel_India"
+  },
+  {
+    "id": "ood_0123",
+    "text": "Flight tickets from Mumbai to London cheapest",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Travel_Flights"
+  },
+  {
+    "id": "ood_0124",
+    "text": "Places to visit in Kerala in 5 days",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Travel_India"
+  },
+  {
+    "id": "ood_0125",
+    "text": "International driving licence for India?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Travel_Driving"
+  },
+  {
+    "id": "ood_0126",
+    "text": "How to make pizza at home?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Cooking_Italian"
+  },
+  {
+    "id": "ood_0127",
+    "text": "Recipe for chocolate cake",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Cooking_Baking"
+  },
+  {
+    "id": "ood_0128",
+    "text": "How to make biryani at home?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Cooking_Indian"
+  },
+  {
+    "id": "ood_0129",
+    "text": "Easy breakfast recipes for office goers",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Cooking_Indian"
+  },
+  {
+    "id": "ood_0130",
+    "text": "How to make dosa batter at home?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Cooking_Indian"
+  },
+  {
+    "id": "ood_0131",
+    "text": "Best restaurants in Mumbai for couples",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Food_Restaurant"
+  },
+  {
+    "id": "ood_0132",
+    "text": "Vegan diet plan for weight loss",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Food_Diet"
+  },
+  {
+    "id": "ood_0133",
+    "text": "Intermittent fasting diet benefits",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Food_Diet"
+  },
+  {
+    "id": "ood_0134",
+    "text": "Keto diet food list India",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Food_Diet"
+  },
+  {
+    "id": "ood_0135",
+    "text": "How to make pasta from scratch?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Cooking_Italian"
+  },
+  {
+    "id": "ood_0136",
+    "text": "Best street food in Delhi",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Food_Restaurant"
+  },
+  {
+    "id": "ood_0137",
+    "text": "How to make paneer butter masala?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Cooking_Indian"
+  },
+  {
+    "id": "ood_0138",
+    "text": "Protein-rich vegetarian foods",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Food_Diet"
+  },
+  {
+    "id": "ood_0139",
+    "text": "How to bake sourdough bread?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Cooking_Baking"
+  },
+  {
+    "id": "ood_0140",
+    "text": "Best Indian sweets for festivals",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Cooking_Indian"
+  },
+  {
+    "id": "ood_0141",
+    "text": "Low calorie dinner ideas",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Food_Diet"
+  },
+  {
+    "id": "ood_0142",
+    "text": "How to make cold coffee at home?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Cooking_Drinks"
+  },
+  {
+    "id": "ood_0143",
+    "text": "Zomato vs Swiggy which is better?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "comparison",
+    "topic": "Food_Delivery"
+  },
+  {
+    "id": "ood_0144",
+    "text": "Best north Indian restaurants in Bangalore",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Food_Restaurant"
+  },
+  {
+    "id": "ood_0145",
+    "text": "How to preserve food without refrigerator?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Cooking_Tips"
+  },
+  {
+    "id": "ood_0146",
+    "text": "Healthy snacks for kids school",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Food_Diet"
+  },
+  {
+    "id": "ood_0147",
+    "text": "How many calories in 1 roti?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Food_Nutrition"
+  },
+  {
+    "id": "ood_0148",
+    "text": "Air fryer vs oven cooking",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "comparison",
+    "topic": "Cooking_Equipment"
+  },
+  {
+    "id": "ood_0149",
+    "text": "How to make filter coffee at home?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Cooking_Drinks"
+  },
+  {
+    "id": "ood_0150",
+    "text": "Best cooking YouTube channels India",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Cooking_Learning"
+  },
+  {
+    "id": "ood_0151",
+    "text": "Weather in Delhi today?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Weather"
+  },
+  {
+    "id": "ood_0152",
+    "text": "Will it rain in Mumbai tomorrow?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Weather"
+  },
+  {
+    "id": "ood_0153",
+    "text": "Temperature in Shimla this week",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Weather"
+  },
+  {
+    "id": "ood_0154",
+    "text": "Monsoon forecast India 2024",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Weather"
+  },
+  {
+    "id": "ood_0155",
+    "text": "Cyclone alert Bay of Bengal",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Weather"
+  },
+  {
+    "id": "ood_0156",
+    "text": "Snowfall in Manali right now",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Weather"
+  },
+  {
+    "id": "ood_0157",
+    "text": "Heatwave warning India summer",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Weather"
+  },
+  {
+    "id": "ood_0158",
+    "text": "Weather forecast for next 10 days in Pune",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Weather"
+  },
+  {
+    "id": "ood_0159",
+    "text": "Climate change effect on India monsoon",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Weather"
+  },
+  {
+    "id": "ood_0160",
+    "text": "Air quality index Delhi today",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Weather"
+  },
+  {
+    "id": "ood_0161",
+    "text": "Best season to visit Ladakh",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Weather"
+  },
+  {
+    "id": "ood_0162",
+    "text": "Is it cold in London in December?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Weather"
+  },
+  {
+    "id": "ood_0163",
+    "text": "Flood warning in Assam today",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Weather"
+  },
+  {
+    "id": "ood_0164",
+    "text": "UV index meaning and skin protection",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Weather"
+  },
+  {
+    "id": "ood_0165",
+    "text": "El Nino effect on Indian weather",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Weather"
+  },
+  {
+    "id": "ood_0166",
+    "text": "Symptoms of diabetes type 2",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Health_Disease"
+  },
+  {
+    "id": "ood_0167",
+    "text": "How to lower blood pressure naturally?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Health_BP"
+  },
+  {
+    "id": "ood_0168",
+    "text": "Best exercises for back pain relief",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Health_Pain"
+  },
+  {
+    "id": "ood_0169",
+    "text": "Vitamin D deficiency symptoms",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Health_Nutrition"
+  },
+  {
+    "id": "ood_0170",
+    "text": "How to improve sleep quality?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Health_Sleep"
+  },
+  {
+    "id": "ood_0171",
+    "text": "COVID-19 booster dose schedule India",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Health_COVID"
+  },
+  {
+    "id": "ood_0172",
+    "text": "Hair loss treatment for men",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Health_Hair"
+  },
+  {
+    "id": "ood_0173",
+    "text": "Best hospitals in Delhi for heart surgery",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Health_Hospital"
+  },
+  {
+    "id": "ood_0174",
+    "text": "Thyroid symptoms in women",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Health_Disease"
+  },
+  {
+    "id": "ood_0175",
+    "text": "How to reduce belly fat at home?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Health_Fitness"
+  },
+  {
+    "id": "ood_0176",
+    "text": "PCOS diet plan for Indian women",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Health_Disease"
+  },
+  {
+    "id": "ood_0177",
+    "text": "Ayurvedic remedies for cold and cough",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Health_Ayurveda"
+  },
+  {
+    "id": "ood_0178",
+    "text": "How much water should I drink per day?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Health_Nutrition"
+  },
+  {
+    "id": "ood_0179",
+    "text": "Side effects of ibuprofen",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Health_Medicine"
+  },
+  {
+    "id": "ood_0180",
+    "text": "Yoga poses for anxiety and stress relief",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Health_Yoga"
+  },
+  {
+    "id": "ood_0181",
+    "text": "Mental health therapy types",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Health_Mental"
+  },
+  {
+    "id": "ood_0182",
+    "text": "Dengue fever symptoms and treatment",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Health_Disease"
+  },
+  {
+    "id": "ood_0183",
+    "text": "How to do CPR step by step?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Health_Emergency"
+  },
+  {
+    "id": "ood_0184",
+    "text": "Best protein powder for beginners India",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Health_Nutrition"
+  },
+  {
+    "id": "ood_0185",
+    "text": "Normal blood sugar levels range",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Health_Disease"
+  },
+  {
+    "id": "ood_0186",
+    "text": "Eye exercises for screen time fatigue",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Health_Eyes"
+  },
+  {
+    "id": "ood_0187",
+    "text": "How to quit smoking cold turkey?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Health_Addiction"
+  },
+  {
+    "id": "ood_0188",
+    "text": "AIIMS Delhi OPD appointment booking",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Health_Hospital"
+  },
+  {
+    "id": "ood_0189",
+    "text": "Health insurance plans in India for family",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Health_Insurance"
+  },
+  {
+    "id": "ood_0190",
+    "text": "Homeopathy vs allopathy for chronic illness",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "comparison",
+    "topic": "Health_Medicine"
+  },
+  {
+    "id": "ood_0191",
+    "text": "Latest Bollywood movies 2024",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Entertainment_Movies"
+  },
+  {
+    "id": "ood_0192",
+    "text": "Best Netflix series to watch right now",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Entertainment_OTT"
+  },
+  {
+    "id": "ood_0193",
+    "text": "Avengers Endgame box office collection",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Entertainment_Hollywood"
+  },
+  {
+    "id": "ood_0194",
+    "text": "Shah Rukh Khan new movie release",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Entertainment_Bollywood"
+  },
+  {
+    "id": "ood_0195",
+    "text": "Oscar winners 2024 best picture",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Entertainment_Awards"
+  },
+  {
+    "id": "ood_0196",
+    "text": "Top rated movies on IMDb 2024",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Entertainment_Movies"
+  },
+  {
+    "id": "ood_0197",
+    "text": "RRR movie story explanation",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Entertainment_Bollywood"
+  },
+  {
+    "id": "ood_0198",
+    "text": "Game of Thrones ending explained",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Entertainment_TVShows"
+  },
+  {
+    "id": "ood_0199",
+    "text": "Taylor Swift Eras Tour dates",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Entertainment_Music"
+  },
+  {
+    "id": "ood_0200",
+    "text": "Best Tamil movies of all time",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Entertainment_Movies"
+  },
+  {
+    "id": "ood_0201",
+    "text": "KGF Chapter 2 story and cast",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Entertainment_Bollywood"
+  },
+  {
+    "id": "ood_0202",
+    "text": "How to download movies for free legally",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Entertainment_Movies"
+  },
+  {
+    "id": "ood_0203",
+    "text": "Hotstar Disney+ premium plans India",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Entertainment_OTT"
+  },
+  {
+    "id": "ood_0204",
+    "text": "Best comedy shows on YouTube India",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Entertainment_YouTube"
+  },
+  {
+    "id": "ood_0205",
+    "text": "Bigg Boss 17 winner",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Entertainment_TVShows"
+  },
+  {
+    "id": "ood_0206",
+    "text": "Best songs of Arijit Singh",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Entertainment_Music"
+  },
+  {
+    "id": "ood_0207",
+    "text": "Coldplay India concert 2024",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Entertainment_Music"
+  },
+  {
+    "id": "ood_0208",
+    "text": "Squid Game season 2 release",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Entertainment_TVShows"
+  },
+  {
+    "id": "ood_0209",
+    "text": "GTA 6 release date",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Entertainment_Gaming"
+  },
+  {
+    "id": "ood_0210",
+    "text": "Best horror movies on Amazon Prime India",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Entertainment_OTT"
+  },
+  {
+    "id": "ood_0211",
+    "text": "Best smartphones under 20000 rupees India",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Shopping_Phones"
+  },
+  {
+    "id": "ood_0212",
+    "text": "iPhone 16 price in India",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Shopping_Phones"
+  },
+  {
+    "id": "ood_0213",
+    "text": "Samsung vs OnePlus flagship comparison",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "comparison",
+    "topic": "Shopping_Phones"
+  },
+  {
+    "id": "ood_0214",
+    "text": "Best laptop for students under 50000 India",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Shopping_Laptops"
+  },
+  {
+    "id": "ood_0215",
+    "text": "MacBook Air vs MacBook Pro which to buy",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "comparison",
+    "topic": "Shopping_Laptops"
+  },
+  {
+    "id": "ood_0216",
+    "text": "Best washing machine front load India",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Shopping_Appliances"
+  },
+  {
+    "id": "ood_0217",
+    "text": "Amazon Great Indian Sale offers today",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Shopping_Ecommerce"
+  },
+  {
+    "id": "ood_0218",
+    "text": "Flipkart Big Billion Days sale",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Shopping_Ecommerce"
+  },
+  {
+    "id": "ood_0219",
+    "text": "Best earbuds under 2000 rupees India",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Shopping_Electronics"
+  },
+  {
+    "id": "ood_0220",
+    "text": "Meesho app review is it safe?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Shopping_Ecommerce"
+  },
+  {
+    "id": "ood_0221",
+    "text": "Best air purifier for Delhi pollution",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Shopping_Appliances"
+  },
+  {
+    "id": "ood_0222",
+    "text": "Jio vs Airtel 5G plan comparison",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "comparison",
+    "topic": "Shopping_Telecom"
+  },
+  {
+    "id": "ood_0223",
+    "text": "Best smartwatch under 5000 India 2024",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Shopping_Electronics"
+  },
+  {
+    "id": "ood_0224",
+    "text": "How to return product on Amazon India?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Shopping_Ecommerce"
+  },
+  {
+    "id": "ood_0225",
+    "text": "CRED app review and safety",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Shopping_Fintech"
+  },
+  {
+    "id": "ood_0226",
+    "text": "Best engineering colleges in India 2024",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Education_Colleges"
+  },
+  {
+    "id": "ood_0227",
+    "text": "JEE Advanced cutoff 2024",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Education_Entrance"
+  },
+  {
+    "id": "ood_0228",
+    "text": "NEET exam 2024 date and syllabus",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Education_Entrance"
+  },
+  {
+    "id": "ood_0229",
+    "text": "How to study for UPSC exam?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Education_UPSC"
+  },
+  {
+    "id": "ood_0230",
+    "text": "MBA vs MTech which is better after engineering",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "comparison",
+    "topic": "Education_Career"
+  },
+  {
+    "id": "ood_0231",
+    "text": "Best online courses for data science",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Education_Online"
+  },
+  {
+    "id": "ood_0232",
+    "text": "Coursera vs Udemy vs edX comparison",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "comparison",
+    "topic": "Education_Online"
+  },
+  {
+    "id": "ood_0233",
+    "text": "Scholarship for Indian students in USA",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Education_Abroad"
+  },
+  {
+    "id": "ood_0234",
+    "text": "GRE exam preparation tips",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Education_Abroad"
+  },
+  {
+    "id": "ood_0235",
+    "text": "IELTS score required for UK university",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Education_Abroad"
+  },
+  {
+    "id": "ood_0236",
+    "text": "Best books to read for general knowledge",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Education_Reading"
+  },
+  {
+    "id": "ood_0237",
+    "text": "Class 10 board exam preparation strategy",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Education_School"
+  },
+  {
+    "id": "ood_0238",
+    "text": "Distance learning MBA from IGNOU",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Education_Online"
+  },
+  {
+    "id": "ood_0239",
+    "text": "How to get admission in IIT?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Education_IIT"
+  },
+  {
+    "id": "ood_0240",
+    "text": "Digital marketing certificate course online",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Education_Online"
+  },
+  {
+    "id": "ood_0241",
+    "text": "Best cars under 10 lakh in India 2024",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Cars_Budget"
+  },
+  {
+    "id": "ood_0242",
+    "text": "Tata Nexon EV vs Hyundai Creta comparison",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "comparison",
+    "topic": "Cars_EV"
+  },
+  {
+    "id": "ood_0243",
+    "text": "Maruti Suzuki Swift new model review",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Cars_Review"
+  },
+  {
+    "id": "ood_0244",
+    "text": "Electric car charging stations India map",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Cars_EV"
+  },
+  {
+    "id": "ood_0245",
+    "text": "How to get car insurance renewal online?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Cars_Insurance"
+  },
+  {
+    "id": "ood_0246",
+    "text": "Petrol vs CNG vs electric car cost comparison",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "comparison",
+    "topic": "Cars_Comparison"
+  },
+  {
+    "id": "ood_0247",
+    "text": "Traffic rules and fines in India 2024",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Cars_Legal"
+  },
+  {
+    "id": "ood_0248",
+    "text": "How to apply for driving licence in India?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Cars_Legal"
+  },
+  {
+    "id": "ood_0249",
+    "text": "Best SUV under 15 lakh India",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Cars_Budget"
+  },
+  {
+    "id": "ood_0250",
+    "text": "Tesla Model 3 India launch date and price",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Cars_EV"
+  },
+  {
+    "id": "ood_0251",
+    "text": "History of World War 2 causes and effects",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "History_WW2"
+  },
+  {
+    "id": "ood_0252",
+    "text": "Who discovered America?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "History_Exploration"
+  },
+  {
+    "id": "ood_0253",
+    "text": "Mughal Empire rise and fall",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "History_India"
+  },
+  {
+    "id": "ood_0254",
+    "text": "Capitals of all countries in the world",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Geography"
+  },
+  {
+    "id": "ood_0255",
+    "text": "Longest river in the world",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Geography"
+  },
+  {
+    "id": "ood_0256",
+    "text": "Population of India vs China 2024",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Geography"
+  },
+  {
+    "id": "ood_0257",
+    "text": "Seven wonders of the world list",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Geography"
+  },
+  {
+    "id": "ood_0258",
+    "text": "History of Indian independence movement",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "History_India"
+  },
+  {
+    "id": "ood_0259",
+    "text": "Time zone difference India to USA",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Geography"
+  },
+  {
+    "id": "ood_0260",
+    "text": "Ancient Rome history summary",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "History_Ancient"
+  },
+  {
+    "id": "ood_0261",
+    "text": "Best Bollywood songs 2024",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Music_Bollywood"
+  },
+  {
+    "id": "ood_0262",
+    "text": "Taylor Swift discography albums list",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Music_Western"
+  },
+  {
+    "id": "ood_0263",
+    "text": "How to learn guitar for beginners?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Music_Learning"
+  },
+  {
+    "id": "ood_0264",
+    "text": "Spotify vs Apple Music which is better?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "comparison",
+    "topic": "Music_Apps"
+  },
+  {
+    "id": "ood_0265",
+    "text": "AR Rahman best songs collection",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Music_Indian"
+  },
+  {
+    "id": "ood_0266",
+    "text": "Grammy awards 2024 winners",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Music_Awards"
+  },
+  {
+    "id": "ood_0267",
+    "text": "Best Carnatic classical music for beginners",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Music_Classical"
+  },
+  {
+    "id": "ood_0268",
+    "text": "How to make music at home studio?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Music_Production"
+  },
+  {
+    "id": "ood_0269",
+    "text": "Latest English songs trending on YouTube",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Music_Western"
+  },
+  {
+    "id": "ood_0270",
+    "text": "Biggest music concerts in India 2024",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Music_Events"
+  },
+  {
+    "id": "ood_0271",
+    "text": "Diwali 2024 date and muhurat",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Religion_Hindu"
+  },
+  {
+    "id": "ood_0272",
+    "text": "Ram Mandir Ayodhya opening ceremony",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Religion_Hindu"
+  },
+  {
+    "id": "ood_0273",
+    "text": "Ramadan 2024 dates and fasting rules",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Religion_Islam"
+  },
+  {
+    "id": "ood_0274",
+    "text": "Christmas traditions around the world",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "Religion_Christian"
+  },
+  {
+    "id": "ood_0275",
+    "text": "Vastu tips for new home",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Religion_Hindu"
+  },
+  {
+    "id": "ood_0276",
+    "text": "Python programming tutorial for beginners",
+    "category": "ood",
+    "difficulty": "hard",
+    "style": "howto",
+    "topic": "Ambiguous_Python"
+  },
+  {
+    "id": "ood_0277",
+    "text": "Java vs Python which to learn first?",
+    "category": "ood",
+    "difficulty": "hard",
+    "style": "comparison",
+    "topic": "Ambiguous_Java"
+  },
+  {
+    "id": "ood_0278",
+    "text": "Apple iPhone 16 features and price",
+    "category": "ood",
+    "difficulty": "hard",
+    "style": "factual",
+    "topic": "Ambiguous_Apple"
+  },
+  {
+    "id": "ood_0279",
+    "text": "Amazon Prime Video new shows October 2024",
+    "category": "ood",
+    "difficulty": "hard",
+    "style": "factual",
+    "topic": "Ambiguous_Amazon"
+  },
+  {
+    "id": "ood_0280",
+    "text": "Tesla stock price today",
+    "category": "ood",
+    "difficulty": "hard",
+    "style": "factual",
+    "topic": "Ambiguous_Tesla"
+  },
+  {
+    "id": "ood_0281",
+    "text": "How to install Python on Windows?",
+    "category": "ood",
+    "difficulty": "hard",
+    "style": "howto",
+    "topic": "Ambiguous_Python"
+  },
+  {
+    "id": "ood_0282",
+    "text": "Apple MacBook M3 review",
+    "category": "ood",
+    "difficulty": "hard",
+    "style": "opinion",
+    "topic": "Ambiguous_Apple"
+  },
+  {
+    "id": "ood_0283",
+    "text": "Amazon delivery time and tracking",
+    "category": "ood",
+    "difficulty": "hard",
+    "style": "factual",
+    "topic": "Ambiguous_Amazon"
+  },
+  {
+    "id": "ood_0284",
+    "text": "Tesla Model Y range and features",
+    "category": "ood",
+    "difficulty": "hard",
+    "style": "factual",
+    "topic": "Ambiguous_Tesla"
+  },
+  {
+    "id": "ood_0285",
+    "text": "Java Spring Boot tutorial",
+    "category": "ood",
+    "difficulty": "hard",
+    "style": "howto",
+    "topic": "Ambiguous_Java"
+  },
+  {
+    "id": "ood_0286",
+    "text": "Python pandas library for data analysis",
+    "category": "ood",
+    "difficulty": "hard",
+    "style": "howto",
+    "topic": "Ambiguous_Python"
+  },
+  {
+    "id": "ood_0287",
+    "text": "Apple Watch Series 9 health features",
+    "category": "ood",
+    "difficulty": "hard",
+    "style": "factual",
+    "topic": "Ambiguous_Apple"
+  },
+  {
+    "id": "ood_0288",
+    "text": "Amazon AWS pricing calculator",
+    "category": "ood",
+    "difficulty": "hard",
+    "style": "factual",
+    "topic": "Ambiguous_Amazon"
+  },
+  {
+    "id": "ood_0289",
+    "text": "Elon Musk Twitter acquisition story",
+    "category": "ood",
+    "difficulty": "hard",
+    "style": "factual",
+    "topic": "Ambiguous_Tesla"
+  },
+  {
+    "id": "ood_0290",
+    "text": "How to make Java spring REST API?",
+    "category": "ood",
+    "difficulty": "hard",
+    "style": "howto",
+    "topic": "Ambiguous_Java"
+  },
+  {
+    "id": "ood_0291",
+    "text": "Instagram reels algorithm how it works",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "SocialMedia"
+  },
+  {
+    "id": "ood_0292",
+    "text": "How to grow YouTube channel from zero?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "SocialMedia"
+  },
+  {
+    "id": "ood_0293",
+    "text": "Twitter X blue checkmark verification",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "factual",
+    "topic": "SocialMedia"
+  },
+  {
+    "id": "ood_0294",
+    "text": "How to go viral on TikTok?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "SocialMedia"
+  },
+  {
+    "id": "ood_0295",
+    "text": "Facebook marketplace how to sell?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "SocialMedia"
+  },
+  {
+    "id": "ood_0296",
+    "text": "Vastu Shastra tips for home entrance",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Lifestyle"
+  },
+  {
+    "id": "ood_0297",
+    "text": "Best astrology apps for daily horoscope",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "opinion",
+    "topic": "Lifestyle"
+  },
+  {
+    "id": "ood_0298",
+    "text": "How to apply for Aadhar card correction?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Government"
+  },
+  {
+    "id": "ood_0299",
+    "text": "IRCTC train ticket booking guide",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Government"
+  },
+  {
+    "id": "ood_0300",
+    "text": "How to get a ration card in India?",
+    "category": "ood",
+    "difficulty": "easy",
+    "style": "howto",
+    "topic": "Government"
+  }
+]
