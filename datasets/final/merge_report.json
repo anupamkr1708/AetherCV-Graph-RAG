@@ -1,0 +1,29 @@
+{
+  "train_size": 2105,
+  "val_size": 225,
+  "test_size": 230,
+  "benchmark_size": 127,
+  "source_distribution": {
+    "offline": 1852,
+    "ais": 253
+  },
+  "task_distribution": {
+    "limitations": 298,
+    "summary": 239,
+    "architecture": 532,
+    "methodology": 500,
+    "citation_lineage": 36,
+    "benchmark": 283,
+    "failure_analysis": 51,
+    "multi_hop_reasoning": 47,
+    "cross_paper_comparison": 41,
+    "retrieval_synthesis": 42,
+    "tradeoff_analysis": 36
+  },
+  "difficulty_distribution": {
+    "easy": 1137,
+    "hard": 406,
+    "medium": 562
+  },
+  "ais_ratio": 0.1202
+}

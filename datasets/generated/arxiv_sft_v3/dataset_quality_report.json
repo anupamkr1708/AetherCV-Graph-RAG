@@ -1,0 +1,55 @@
+{
+  "total_samples": 2329,
+  "split_breakdown": {
+    "train": 1874,
+    "val": 225,
+    "test": 230,
+    "benchmark": 127
+  },
+  "extractive_overlap_ratio": 0.5439,
+  "per_task_extractive_overlap": {
+    "architecture": 0.5385,
+    "methodology": 0.5402,
+    "benchmark": 0.5029,
+    "summary": 0.5457,
+    "limitations": 0.5999
+  },
+  "avg_context_sections": 1.494,
+  "multi_context_pct": 0.3018,
+  "contrastive_pct": 0.0721,
+  "difficulty_distribution": {
+    "easy": 0.626,
+    "medium": 0.3018,
+    "hard": 0.0721
+  },
+  "average_response_compression": 0.4747,
+  "per_task_compression": {
+    "architecture": 0.4696,
+    "methodology": 0.468,
+    "benchmark": 0.4356,
+    "summary": 0.4715,
+    "limitations": 0.5377
+  },
+  "architecture_task_pct": 0.2928,
+  "paper_diversity_score": 0.0975,
+  "unique_papers": 227,
+  "template_entropy": 6.3388,
+  "style_entropy": 1.4754,
+  "targets": {
+    "extractive_overlap_target": "0.45–0.58",
+    "multi_context_target": "0.15–0.25",
+    "contrastive_target": "0.03–0.07",
+    "architecture_target": "0.16–0.22",
+    "easy_pct_target": "0.45–0.55",
+    "medium_pct_target": "0.25–0.40",
+    "hard_pct_target": "0.10–0.18"
+  },
+  "quality_checks": {
+    "overlap_ok": true,
+    "mc_ok": false,
+    "contrastive_ok": true,
+    "architecture_ok": false,
+    "hard_ok": false,
+    "medium_ok": true
+  }
+}

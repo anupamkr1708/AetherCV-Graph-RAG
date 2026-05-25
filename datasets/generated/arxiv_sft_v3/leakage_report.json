@@ -1,0 +1,48 @@
+{
+  "leakage_detected": false,
+  "violations": [],
+  "details": {
+    "train_vs_val": {
+      "paper_leakage": 0,
+      "chunk_leakage": 0,
+      "content_leakage": 0,
+      "title_hash_leakage": 0
+    },
+    "train_vs_test": {
+      "paper_leakage": 0,
+      "chunk_leakage": 0,
+      "content_leakage": 0,
+      "title_hash_leakage": 0
+    },
+    "train_vs_benchmark": {
+      "paper_leakage": 0,
+      "chunk_leakage": 0,
+      "content_leakage": 0,
+      "title_hash_leakage": 0
+    },
+    "val_vs_test": {
+      "paper_leakage": 0,
+      "chunk_leakage": 0,
+      "content_leakage": 0,
+      "title_hash_leakage": 0
+    },
+    "val_vs_benchmark": {
+      "paper_leakage": 0,
+      "chunk_leakage": 0,
+      "content_leakage": 0,
+      "title_hash_leakage": 0
+    },
+    "test_vs_benchmark": {
+      "paper_leakage": 0,
+      "chunk_leakage": 0,
+      "content_leakage": 0,
+      "title_hash_leakage": 0
+    }
+  },
+  "split_sizes": {
+    "train": 1874,
+    "val": 225,
+    "test": 230,
+    "benchmark": 127
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "train": {
+    "split": "train",
+    "stage_counts": {
+      "01_generated": 9609,
+      "02_post_synthesis": 9609,
+      "03_post_filter": 9437,
+      "04_post_dedup": 8596,
+      "05_post_balance": 1874,
+      "06_final": 1874
+    },
+    "category_stage_counts": {
+      "01_generated": {
+        "architecture": 3276,
+        "hard": 467,
+        "medium": 827,
+        "multi_context": 1126,
+        "contrastive": 168
+      },
+      "02_post_synthesis": {
+        "architecture": 3276,
+        "hard": 467,
+        "medium": 827,
+        "multi_context": 1126,
+        "contrastive": 168
+      },
+      "03_post_filter": {
+        "architecture": 3276,
+        "hard": 168,
+        "medium": 993,
+        "multi_context": 1126,
+        "contrastive": 168
+      },
+      "04_post_dedup": {
+        "architecture": 3059,
+        "hard": 168,
+        "medium": 993,
+        "multi_context": 1126,
+        "contrastive": 168
+      },
+      "05_post_balance": {
+        "architecture": 534,
+        "hard": 168,
+        "medium": 563,
+        "multi_context": 563,
+        "contrastive": 168
+      },
+      "06_final": {
+        "architecture": 534,
+        "hard": 168,
+        "medium": 563,
+        "multi_context": 563,
+        "contrastive": 168
+      }
+    },
+    "survival_ratios": {
+      "02_post_synthesis": 1.0,
+      "03_post_filter": 0.982,
+      "04_post_dedup": 0.895,
+      "05_post_balance": 0.195,
+      "06_final": 0.195
+    },
+    "category_survival": {
+      "architecture": 0.163,
+      "hard": 0.36,
+      "medium": 0.681,
+      "multi_context": 0.5,
+      "contrastive": 1.0
+    },
+    "deletion_causes": {
+      "synthesis_dropped": 0,
+      "qfilter_artifact_standard": 172,
+      "dedup_l1_exact": 615,
+      "dedup_l2_neardup": 226,
+      "balance_mc": 103
+    },
+    "dominant_deletion_cause": "dedup_l1_exact"
+  },
+  "val": {
+    "split": "val",
+    "stage_counts": {
+      "01_generated": 1235,
+      "02_post_synthesis": 1235,
+      "03_post_filter": 1207,
+      "04_post_dedup": 1044,
+      "05_post_balance": 225,
+      "06_final": 225
+    },
+    "category_stage_counts": {
+      "01_generated": {
+        "architecture": 424,
+        "hard": 25,
+        "medium": 89,
+        "multi_context": 114,
+        "contrastive": 0
+      },
+      "02_post_synthesis": {
+        "architecture": 424,
+        "hard": 25,
+        "medium": 89,
+        "multi_context": 114,
+        "contrastive": 0
+      },
+      "03_post_filter": {
+        "architecture": 424,
+        "hard": 0,
+        "medium": 103,
+        "multi_context": 114,
+        "contrastive": 0
+      },
+      "04_post_dedup": {
+        "architecture": 377,
+        "hard": 0,
+        "medium": 103,
+        "multi_context": 114,
+        "contrastive": 0
+      },
+      "05_post_balance": {
+        "architecture": 69,
+        "hard": 0,
+        "medium": 70,
+        "multi_context": 70,
+        "contrastive": 0
+      },
+      "06_final": {
+        "architecture": 69,
+        "hard": 0,
+        "medium": 70,
+        "multi_context": 70,
+        "contrastive": 0
+      }
+    },
+    "survival_ratios": {
+      "02_post_synthesis": 1.0,
+      "03_post_filter": 0.977,
+      "04_post_dedup": 0.845,
+      "05_post_balance": 0.182,
+      "06_final": 0.182
+    },
+    "category_survival": {
+      "architecture": 0.163,
+      "hard": 0.0,
+      "medium": 0.787,
+      "multi_context": 0.614,
+      "contrastive": 0.0
+    },
+    "deletion_causes": {
+      "synthesis_dropped": 0,
+      "qfilter_artifact_standard": 28,
+      "dedup_l1_exact": 89,
+      "dedup_l2_neardup": 74,
+      "balance_mc": 5
+    },
+    "dominant_deletion_cause": "dedup_l1_exact"
+  },
+  "test": {
+    "split": "test",
+    "stage_counts": {
+      "01_generated": 1221,
+      "02_post_synthesis": 1221,
+      "03_post_filter": 1206,
+      "04_post_dedup": 1106,
+      "05_post_balance": 230,
+      "06_final": 230
+    },
+    "category_stage_counts": {
+      "01_generated": {
+        "architecture": 407,
+        "hard": 38,
+        "medium": 102,
+        "multi_context": 140,
+        "contrastive": 0
+      },
+      "02_post_synthesis": {
+        "architecture": 407,
+        "hard": 38,
+        "medium": 102,
+        "multi_context": 140,
+        "contrastive": 0
+      },
+      "03_post_filter": {
+        "architecture": 407,
+        "hard": 0,
+        "medium": 129,
+        "multi_context": 140,
+        "contrastive": 0
+      },
+      "04_post_dedup": {
+        "architecture": 379,
+        "hard": 0,
+        "medium": 129,
+        "multi_context": 140,
+        "contrastive": 0
+      },
+      "05_post_balance": {
+        "architecture": 79,
+        "hard": 0,
+        "medium": 70,
+        "multi_context": 70,
+        "contrastive": 0
+      },
+      "06_final": {
+        "architecture": 79,
+        "hard": 0,
+        "medium": 70,
+        "multi_context": 70,
+        "contrastive": 0
+      }
+    },
+    "survival_ratios": {
+      "02_post_synthesis": 1.0,
+      "03_post_filter": 0.988,
+      "04_post_dedup": 0.906,
+      "05_post_balance": 0.188,
+      "06_final": 0.188
+    },
+    "category_survival": {
+      "architecture": 0.194,
+      "hard": 0.0,
+      "medium": 0.686,
+      "multi_context": 0.5,
+      "contrastive": 0.0
+    },
+    "deletion_causes": {
+      "synthesis_dropped": 0,
+      "qfilter_artifact_standard": 15,
+      "dedup_l1_exact": 69,
+      "dedup_l2_neardup": 31,
+      "balance_mc": 6
+    },
+    "dominant_deletion_cause": "dedup_l1_exact"
+  }
+}

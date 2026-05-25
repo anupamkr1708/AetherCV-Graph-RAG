@@ -1,0 +1,179 @@
+{
+  "total_samples": 2329,
+  "section_bias": {
+    "counts": {
+      "introduction": 727,
+      "method": 504,
+      "results": 199,
+      "conclusion": 199,
+      "content": 132,
+      "overview": 106,
+      "ablation": 102,
+      "implementation": 73,
+      "method_(paper_a)": 69,
+      "results_(paper_a)": 47,
+      "architecture": 43,
+      "limitations": 33,
+      "discussion": 29,
+      "introduction_(paper_a)": 22,
+      "overview_(paper_a)": 14,
+      "other_(paper_a)": 8,
+      "other": 7,
+      "related_work": 6,
+      "architecture_(paper_a)": 5,
+      "ablation_(paper_a)": 3,
+      "future_work": 1
+    },
+    "pct": {
+      "method_(paper_a)": 0.0296,
+      "introduction_(paper_a)": 0.0094,
+      "overview_(paper_a)": 0.006,
+      "architecture_(paper_a)": 0.0021,
+      "other_(paper_a)": 0.0034,
+      "results_(paper_a)": 0.0202,
+      "ablation_(paper_a)": 0.0013,
+      "introduction": 0.3122,
+      "method": 0.2164,
+      "architecture": 0.0185,
+      "overview": 0.0455,
+      "results": 0.0854,
+      "conclusion": 0.0854,
+      "implementation": 0.0313,
+      "related_work": 0.0026,
+      "content": 0.0567,
+      "discussion": 0.0125,
+      "future_work": 0.0004,
+      "limitations": 0.0142,
+      "ablation": 0.0438,
+      "other": 0.003
+    },
+    "top_1_pct": 0.3122,
+    "entropy_bits": 3.1562
+  },
+  "paper_bias": {
+    "unique_papers": 227,
+    "max_samples_per_paper": 23,
+    "papers_at_cap": 219,
+    "top_5_papers": [
+      [
+        "2311.06783",
+        23
+      ],
+      [
+        "2310.16667",
+        22
+      ],
+      [
+        "2311.18445v1",
+        22
+      ],
+      [
+        "2311.17389",
+        21
+      ],
+      [
+        "2312.04433",
+        21
+      ]
+    ]
+  },
+  "task_bias": {
+    "counts": {
+      "architecture": 682,
+      "methodology": 623,
+      "limitations": 363,
+      "benchmark": 362,
+      "summary": 299
+    },
+    "pct": {
+      "architecture": 0.2928,
+      "methodology": 0.2675,
+      "benchmark": 0.1554,
+      "summary": 0.1284,
+      "limitations": 0.1559
+    },
+    "top_1_pct": 0.2928,
+    "entropy_bits": 2.2433
+  },
+  "template_bias": {
+    "num_unique_templates": 96,
+    "top_1_pct": 0.0219,
+    "entropy_bits": 6.3388
+  },
+  "length_bias": {
+    "counts": {
+      "long": 906,
+      "medium": 713,
+      "short": 710
+    },
+    "pct": {
+      "medium": 0.3061,
+      "long": 0.389,
+      "short": 0.3049
+    },
+    "top_1_pct": 0.389,
+    "entropy_bits": 1.5751
+  },
+  "style_bias": {
+    "counts": {
+      "analytical": 1218,
+      "technical": 566,
+      "concise": 545
+    },
+    "pct": {
+      "analytical": 0.523,
+      "technical": 0.243,
+      "concise": 0.234
+    },
+    "top_1_pct": 0.523,
+    "entropy_bits": 1.4754
+  },
+  "difficulty_bias": {
+    "counts": {
+      "easy": 1458,
+      "medium": 703,
+      "hard": 168
+    },
+    "pct": {
+      "hard": 0.0721,
+      "medium": 0.3018,
+      "easy": 0.626
+    },
+    "top_1_pct": 0.626,
+    "entropy_bits": 1.2183
+  },
+  "multi_context_pct": 0.3018,
+  "contrastive_pct": 0.0721,
+  "structural_entropy": {
+    "section_entropy": 3.1562,
+    "task_entropy": 2.2433,
+    "style_entropy": 1.4754,
+    "instruction_entropy": 6.3388,
+    "paper_entropy": 7.742,
+    "architecture_entropy": -0.0,
+    "section_top1_pct": 0.3122,
+    "task_top1_pct": 0.2928
+  },
+  "entropy_warnings": [],
+  "generalization_validation": {
+    "generalization_passed": true,
+    "val_tasks_covered": [
+      "architecture",
+      "benchmark",
+      "limitations",
+      "methodology",
+      "summary"
+    ],
+    "test_tasks_covered": [
+      "architecture",
+      "benchmark",
+      "limitations",
+      "methodology",
+      "summary"
+    ],
+    "missing_from_val": [],
+    "missing_from_test": [],
+    "val_unique_papers": 22,
+    "test_unique_papers": 24
+  }
+}

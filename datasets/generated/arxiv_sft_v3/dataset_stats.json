@@ -1,0 +1,49 @@
+{
+  "total_samples": 2329,
+  "split_sizes": {
+    "train": 1874,
+    "val": 225,
+    "test": 230
+  },
+  "task_distribution": {
+    "architecture": 682,
+    "methodology": 623,
+    "benchmark": 362,
+    "summary": 299,
+    "limitations": 363
+  },
+  "task_pct": {
+    "summary": 0.1284,
+    "methodology": 0.2675,
+    "benchmark": 0.1554,
+    "limitations": 0.1559,
+    "architecture": 0.2928
+  },
+  "duplicate_count": 0,
+  "unknown_paper_id_count": 0,
+  "missing_fields_count": 0,
+  "schema_failure_count": 0,
+  "context_len_stats": {
+    "min": 421.0,
+    "max": 2560.0,
+    "mean": 1353.0,
+    "p50": 1114.0,
+    "p95": 2071.0
+  },
+  "response_len_stats": {
+    "min": 151.0,
+    "max": 1221.0,
+    "mean": 649.8,
+    "p50": 539.0,
+    "p95": 1060.0
+  },
+  "validation_passed": false,
+  "validation_failures": [
+    "Task imbalance [summary]: 12.8% (expected 15%–25%)",
+    "Task imbalance [methodology]: 26.8% (expected 15%–25%)",
+    "Task imbalance [architecture]: 29.3% (expected 15%–25%)",
+    "Total samples 2329 < required 2500",
+    "PRODUCTION FAIL: total samples 2329 < 2500",
+    "PRODUCTION FAIL: hard difficulty 7.2% < 8% minimum"
+  ]
+}

@@ -404,7 +404,7 @@ def select_contexts(
         # Graph boost
         chunk_source = getattr(chunk, "source", "dense")
         if chunk_source == "graph":
-            boost *= 1.10
+            boost *= 1.18
 
         item = ContextItem(
             text     = ctx,

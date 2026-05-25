@@ -1,0 +1,74 @@
+model:
+  name: "Qwen/Qwen2.5-7B-Instruct"
+  max_seq_length: 4096
+  load_in_4bit: true
+  dtype: null
+
+dataset:
+  train_path: "training/formatted/train_chat.jsonl"
+  val_path: "training/formatted/val_chat.jsonl"
+  test_path: "training/formatted/test_chat.jsonl"
+
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  bias: "none"
+  target_modules:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+    - gate_proj
+    - up_proj
+    - down_proj
+
+training:
+  output_dir: "training/outputs/checkpoints"
+
+  num_train_epochs: 2
+
+  per_device_train_batch_size: 1
+  per_device_eval_batch_size: 1
+
+  gradient_accumulation_steps: 8
+
+  learning_rate: 0.0002
+
+  warmup_ratio: 0.03
+
+  logging_steps: 10
+
+  eval_steps: 100
+
+  save_steps: 100
+
+  evaluation_strategy: "steps"
+
+  save_strategy: "steps"
+
+  save_total_limit: 2
+
+  load_best_model_at_end: true
+
+  optim: "paged_adamw_8bit"
+
+  lr_scheduler_type: "cosine"
+
+  weight_decay: 0.01
+
+  max_grad_norm: 1.0
+
+  bf16: true
+
+  fp16: false
+
+  report_to:
+    - tensorboard
+
+  seed: 42
+
+inference:
+  temperature: 0.2
+  top_p: 0.9
+  repetition_penalty: 1.05

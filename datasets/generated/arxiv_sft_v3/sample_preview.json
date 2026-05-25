@@ -1,0 +1,422 @@
+[
+  {
+    "instruction": "Under what conditions might this approach fail?",
+    "context": "Title: Structure-Guided Adversarial Training of Diffusion Models\n\nIntroduction:\nTo mitigate the challenges posed by existing instancelevel training methods, we propose Structure-guided Adversarial training of Diffusion Models (SADM). In contrast to conventional instance-level training illustrated in Fig. 1, our approach guides diffusion training at a structural level. During batch training, the model is facilitated to learn manifold structures within batch samples, represented by pair-wise relationships in a low-dimensional feature space. To accurately learn real manifold structures in the data distribution, we introduce a novel structure discriminator that distinguishes genuine manifold structures from generated ones. For clarity, we alternatively refer to the diffusion models optimized through our structure-guided training as joint sample diffusion, a concept theoretically proven to enhance diffusion model optimization. We assess the performance of our model across two pivotal tasks: image generation and cross-domain finetuning.",
+    "response": "To mitigate the challenges posed by existing instancelevel training methods, we propose Structure-guided Adversarial training of Diffusion Models (SADM). 1, our approach guides diffusion training at a structural level. During batch training, the model is facilitated to learn manifold structures within batch samples, represented by pair-wise relationships in a low-dimensional feature space.",
+    "metadata": {
+      "paper_id": "2402.17563v1",
+      "chunk_id": "2402.17563v1_8800_7cf13da2",
+      "task_type": "architecture",
+      "source_type": "paper",
+      "grounded": true,
+      "confidence": 1.0,
+      "version": "v3",
+      "style": "analytical",
+      "difficulty": "easy",
+      "length_bucket": "short",
+      "multi_context": false,
+      "is_contrastive": false,
+      "num_sections": 1,
+      "section_combo": ""
+    }
+  },
+  {
+    "instruction": "Provide an analytical overview of the research question, methodology, and findings.",
+    "context": "Title: SI-MIL: Taming Deep MIL for Self-Interpretability in Gigapixel Histopathology\n\nIntroduction:\nA standard MIL work flow takes in feature representations of patches from a WSI, embedded via a deep neural network, and aggregates them to define a slidelevel representation adept for a downstream task. While these deep neural network-reliant workflows have resulted in high performance, they often lack pathologist-friendly interpretability and reasoning in their predictions, which is crucial for building trust in routine clinical workflows and defining reliability and accountability of AI algorithms, particularly in clinical contexts. In computational pathology, efforts to achieve interpretability have predominantly focused on two directions: identifying salient regions in a WSI, and employing post-hoc techniques to elucidate the underlying patterns in salient regions.",
+    "response": "A standard MIL work flow takes in feature representations of patches from a WSI, embedded via a deep neural network, and aggregates them to define a slidelevel representation adept for a downstream task. While these deep neural network-reliant workflows have resulted in high performance, they often lack pathologist-friendly interpretability and reasoning in their predictions, which is crucial for building trust in routine cli",
+    "metadata": {
+      "paper_id": "2312.15010",
+      "chunk_id": "2312.15010_8800_f5ffe696",
+      "task_type": "summary",
+      "source_type": "paper",
+      "grounded": true,
+      "confidence": 1.0,
+      "version": "v3",
+      "style": "analytical",
+      "difficulty": "easy",
+      "length_bucket": "medium",
+      "multi_context": false,
+      "is_contrastive": false,
+      "num_sections": 1,
+      "section_combo": ""
+    }
+  },
+  {
+    "instruction": "What neural network architecture is introduced in this paper?",
+    "context": "Title: Dream Salon: A Staged Diffusion Framework for Preserving Identity-Context in Editable Face Generation\n\nIntroduction:\nRecent work on text-to-image (T2I) generation models has brought significant capabilities in the creation of visual content using textual prompts. A critical challenge known as \"identity re-contextualization\" (i.e., ID preservation, Fig. 1, left), requires modifying a subject's broad context while preserving its identity. However, a more nuanced task, \"identity fine editing\" (i.e., ID-context preservation, Fig. 1, right), which demands precise manipulations to a subject's specific features (like lip color or Figure 1 : Unlike \"identity re-contextualization\" (Dreambooth ), \"identity fine editing\" precisely manipulates details while preserving identity and con\n\nMethod:\nOur framework focuses on fast, fine editing and ID-context preservation. It begins by generating personalized weights for each identity. Once these weights are loaded into a pre-trained text-to-image model (Sec. 3), a noise-guided, staged-editing approach is employed for detailed editing and ID-context preservation (Sec. 3). Additionally, more precise editing is achieved by semantically mixing source and target prompts (Sec. 3).\n\nResults:\nWe first conduct experiments on the Celeb A-HQ dataset. Following existing works, we use 35 identities for image editing. Each identity is edited with 20 different prompts, and we randomly generated five edited images per identity-prompt combination, totaling 3, 500 images. Furthermore, acknowledging the performance on unaligned face images, we construct a Face-oriented Fine Editing Benchmark dataset from Fig. 5 ), which features 600 face images with six types: four views (front, side, top, upward) and two conditions (face-occlusion, background-interfering). get prompts, editing instructions, and an editing mask for metric calculations.",
+    "response": "[INTRODUCTION]\nRecent work on text-to-image (T2I) generation models has brought significant capabilities in the creation of visual content using textual prompts. Furthermore, acknowledging the performance on unaligned face images, we construct a Face-oriented Fine Editing Benchmark dataset from Fig. [METHOD]\nOur framework focuses on fast, fine editing and ID-context preservation. A critical challenge known as \"identity re-contextualization\" (i.e., ID preservation, Fig. Once these weights are loaded into a pre-trained text-to-image model (Sec. 1, left), requires modifying a subject's broad context while preserving its identity. However, a more nuanced task, \"identity fine editing\" (i.e., ID-context preservation, Fig. [RESULTS]\nWe first conduct experiments on the Celeb A-HQ dataset. 3), a noise-guided, staged-editing approach is employed for detailed editing and ID-context preservation (Sec.",
+    "metadata": {
+      "paper_id": "2403.19235",
+      "chunk_id": "a6851bd2fe8ebf0da106785e",
+      "task_type": "architecture",
+      "source_type": "paper",
+      "grounded": true,
+      "confidence": 1.0,
+      "version": "v3",
+      "style": "concise",
+      "difficulty": "medium",
+      "length_bucket": "long",
+      "multi_context": true,
+      "is_contrastive": false,
+      "num_sections": 3,
+      "section_combo": "introduction_method_results"
+    }
+  },
+  {
+    "instruction": "Under what conditions might this approach fail?",
+    "context": "Title: Differentiable Point-based Inverse Rendering Korea NRF Samsung Electronics Korea IITP MSIT Samsung Advanced\n\nIntroduction:\nNote that points are our only rendering primitives. The regularized representation consists of a per-position diffuse albedo and a specular reflectance component. The specular component is modeled with weighted specular-basis BRDFs by exploiting the spatial coherency of specular reflectance. This allows for overcoming the ill-posedness of inverse rendering under limited light-view angular samples. Also, we tackle the shadow detection problem through an efficient pointbased shadow detection method, bypassing the volumetric integration often used in learning-based inverse rendering methods. DPIR then jointly optimizes point locations, point radii, diffuse albedo, specular basis BRDFs, specular coefficients, and SDF, by leveraging point-based splatting as a forward renderer in the analysis-by-synthesis framework. Our extensive evaluations show that DPIR outperforms previous state-of-the-art inverse rendering methods, in accuracy, training speed, and memory footprint.",
+    "response": "Note that points are our only rendering primitives. This allows for overcoming the ill-posedness of inverse rendering under limited light-view angular samples. The regularized representation consists of a per-position diffuse albedo and a specular reflectance component. The specular component is modeled with weighted specular-basis BRDFs by exploiting the spatial coherency of specular reflectance.",
+    "metadata": {
+      "paper_id": "2312.02480",
+      "chunk_id": "2312.02480_8800_11198f8e",
+      "task_type": "architecture",
+      "source_type": "paper",
+      "grounded": true,
+      "confidence": 1.0,
+      "version": "v3",
+      "style": "analytical",
+      "difficulty": "easy",
+      "length_bucket": "medium",
+      "multi_context": false,
+      "is_contrastive": false,
+      "num_sections": 1,
+      "section_combo": ""
+    }
+  },
+  {
+    "instruction": "Under what conditions might this approach fail?",
+    "context": "Title: Towards Backward-Compatible Continual Learning of Image Compression\n\nIntroduction:\nRecent years have witnessed the rapid development of deep learning-based image compression. Most existing research in this field considers the offline learning setting, i.e., once a neural network model is trained, its parameters are fixed and kept unchanged when deployed. However, real-world applications are often complex and dynamic, and an ideal compressor should be capable of being incrementally learned and adapted to various scenarios. For example, consider an image storage application with a compressor pre-trained on natural images for certain predefined target bitrates. As new image sources (e.g., microscopy, remote sensing, and human face images) are encountered, one may want to update the compressor to improve its performance on the new data and to support different target rates. 1b ), i.e., the ability to decode bitstreams produced by the original model, due to a mismatch between the encoder (pre-trained model) and decoder (fine-tuned model).\n\nResults:\nOur experiments compare various fine-tuning strategies as well as various model architectures for continual learning of image compression. We begin by describing the setup (Sec. 5.1) and baseline methods (Sec. 5.2). Then, Sec. 5.3 presents the main experimental results for our proposed methods. Finally, we provide additional experiments to analyze the effectiveness of knowledge replay (Sec. 5.4) and our model architecture (Sec. 5.5). We consider two continual learning scenarios in image compression: data-incremental learning and rate-incremental learning. In the former, pre-trained models are fine-tuned on a new dataset, and in the latter, models are fine-tuned with a larger rate range (either going higher or lower). Detailed configurations are shown in Tab. 2, and the datasets and metrics used are listed below. Datasets: we use the COCO dataset train2017 split for pre-training all models. The dataset contains 118, 287 images with around 640 × 420 pixels.",
+    "response": "[INTRODUCTION]\nRecent years have witnessed the rapid development of deep learning-based image compression. However, real-world applications are often complex and dynamic, and an ideal compressor should be capable of being incrementally learned and adapted to various scenarios. 5.3 presents the main experimental results for our proposed methods. Most existing research in this field considers the offline learning setting, i.e., once a neural network model is trained, its parameters are fixed and kept unchanged when deployed. We begin by describing the setup (Sec. In the former, pre-trained models are fine-tuned on a new dataset, and in the latter, models are fine-tuned with a larger rate range (either going higher or lower). 5.1) and baseline methods (Sec. [RESULTS]\nOur experiments compare various fine-tuning strategies as well as various model architectures for continual learning of image compression. 5.4) and our model architecture (Sec.",
+    "metadata": {
+      "paper_id": "2402.18862",
+      "chunk_id": "6b33ca82092c27d461410f57",
+      "task_type": "summary",
+      "source_type": "paper",
+      "grounded": true,
+      "confidence": 1.0,
+      "version": "v3",
+      "style": "analytical",
+      "difficulty": "medium",
+      "length_bucket": "long",
+      "multi_context": true,
+      "is_contrastive": false,
+      "num_sections": 2,
+      "section_combo": "introduction_results"
+    }
+  },
+  {
+    "instruction": "Describe the limitations of the proposed approach and potential future work.",
+    "context": "Title: Q-Instruct: Improving Low-level Visual Abilities for Multi-modality\n\nAbstract:\nMulti-modality large language models (MLLMs), as represented by GPT-4V, have introduced a paradigm shift for visual perception and understanding tasks, that a variety of abilities can be achieved within one foundation model. While current MLLMs demonstrate primary low-level visual abilities from the identification of low-level visual attributes (e.g., clarity, brightness) to the evaluation on image quality, there's still an imperative to further improve the accuracy of MLLMs to substantially all\n\nContent:\nThe rationales for this format are as follows: Primarily, the descriptions can preserve what humans perceive more completely and precisely. For instance, if an image has both dark and bright areas such as Fig 3(a ) upper, the brightness score might not properly record this situation: the positional context cannot be preserved, and the reliability of the score could also be compromised, as neither labeling it as 'dark' nor as 'bright' is accurate. Moreover, unlike free-form text feedbacks, the order of the two parts in pathway feedbacks generally aligns with the human reasoning process. For instance, while human subjects are shown with an underexposed yet clear image, they can provide intuitive reasoning leading to eclectic conclusions like \"Thus, the quality of the image is acceptable\". This reasoning will help MLLMs to better emulate human perception and understanding related to low-level vision.",
+    "response": "The rationales for this format are as follows: Primarily, the descriptions can preserve what humans perceive more completely and precisely. For instance, if an image has both dark and bright areas such as Fig 3(a ) upper, the brightness score might not properly record this situation: the positional context cannot be preserved, and the reliability of the score could also be compromised, as neither labeling it as 'dark' nor as 'bright' is accurate. Moreover, unlike free-form text feedbacks, the order of the two parts in pathway feedbacks generally aligns with the human reasoning process. For instance, while human subjects are shown with an underexposed yet clear image, they can provide intuitive reasoning leading to eclectic conclusions like \"Thus, the quality of the image is acceptable\". This reasoning will help MLLMs to better emulate human perception and understanding related to low-level vision.",
+    "metadata": {
+      "paper_id": "2311.06783",
+      "chunk_id": "2311.06783_b64d_715cc798",
+      "task_type": "limitations",
+      "source_type": "paper",
+      "grounded": true,
+      "confidence": 1.0,
+      "version": "v3",
+      "style": "concise",
+      "difficulty": "easy",
+      "length_bucket": "long",
+      "multi_context": false,
+      "is_contrastive": false,
+      "num_sections": 1,
+      "section_combo": ""
+    }
+  },
+  {
+    "instruction": "What datasets and metrics are used to evaluate the proposed approach?",
+    "context": "Title: Learning to Rank Patches for Unbiased Image Redundancy Reduction\n\nResults:\nAll experiments are conducted on a server with 8 NVIDIA GTX 3090 GPUs and Intel(R) Xeon(R) Gold 6226R CPU. We compare LTRP with offthe-shelf models from the three classes mentioned previously (see Sec. 2.1). For CAM, we choose Grad-Cam with ViT. For self-supervised methods, we choose Mo Co with and DINO. For token reduction, we choose EVi T, Dynamic ViT, Ada ViT, DGE and To Me. For fair assessment, these methods are all trained (supervised) or pre-trained (unsupervised) on Image Net-1K.",
+    "response": "All experiments are conducted on a server with 8 NVIDIA GTX 3090 GPUs and Intel(R) Xeon(R) Gold 6226R CPU. We compare LTRP with offthe-shelf models from the three classes mentioned previously (see Sec. For CAM, we choose Grad-Cam with ViT.",
+    "metadata": {
+      "paper_id": "2404.00680",
+      "chunk_id": "2404.00680_53e6_d7508b6a",
+      "task_type": "benchmark",
+      "source_type": "paper",
+      "grounded": true,
+      "confidence": 1.0,
+      "version": "v3",
+      "style": "concise",
+      "difficulty": "easy",
+      "length_bucket": "short",
+      "multi_context": false,
+      "is_contrastive": false,
+      "num_sections": 1,
+      "section_combo": ""
+    }
+  },
+  {
+    "instruction": "Break down the methodology: core idea, implementation components, and tradeoffs.",
+    "context": "Title: Fully Geometric Panoramic Localization Korea government(MSIT)\n\nOverview:\nSimilarly, we denote the 3D line segments as L 3D = { l = (s, ẽ)}, with the start and end points s, ẽ ∈ R 3. LDL further extracts three principal directions for 2D and 3D, as shown in Figure 2a. 2D principal directions D 2D = {d i } are extracted by estimating the three vanishing point directions with the largest number of incident lines. 3D principal directions D 3D = { dj } are similarly extracted by voting on the three most common line directions. After discarding lines that largely deviate from the principal directions, LDL clusters lines in 2D and 3D into three sets, namely Each set contains the set of lines that are parallel to the designated principal direction.",
+    "response": "Similarly, we denote the 3D line segments as L 3D = { l = (s, ẽ)}, with the start and end points s, ẽ ∈ R 3. LDL further extracts three principal directions for 2D and 3D, as shown in Figure 2a. 2D principal directions D 2D = {d i } are extracted by estimating the three vanishing point directions with the largest number of incident lines.",
+    "metadata": {
+      "paper_id": "2403.19904",
+      "chunk_id": "2403.19904_bce0_fdd691e0",
+      "task_type": "methodology",
+      "source_type": "paper",
+      "grounded": true,
+      "confidence": 1.0,
+      "version": "v3",
+      "style": "analytical",
+      "difficulty": "easy",
+      "length_bucket": "short",
+      "multi_context": false,
+      "is_contrastive": false,
+      "num_sections": 1,
+      "section_combo": ""
+    }
+  },
+  {
+    "instruction": "Evaluate the method's design: what problems it solves and what limitations it may carry.",
+    "context": "Title: In2SET: Intra-Inter Similarity Exploiting Transformer for Dual-Camera Compressive Hyperspectral Imaging\n\nMethod:\nThe advent of deep learning has revolutionized the field of HSI reconstruction. Models such as Hyper Recon Net, λ-net, DNU, DGSMP and Pn P-DIP-HSI have markedly improved reconstruction quality by modeling HSI data prior knowledge. Furthermore, the introduction of Transformer-based methods like MST, CST, DAU, RDLUF, and PADUT has led to even more significant advances in reconstruction performance. Benefiting from the attention mechanism, Transformers can efficiently model both spatial and spectral similarities within HSI data, enabling a more flexible handling of input data and providing a richer feature representation for HSI reconstruction.",
+    "response": "The advent of deep learning has revolutionized the field of HSI reconstruction. Furthermore, the introduction of Transformer-based methods like MST, CST, DAU, RDLUF, and PADUT has led to even more significant advances in reconstruction performance. Benefiting from the attention mechanism, Transformers can efficiently model both spatial and spectral simil",
+    "metadata": {
+      "paper_id": "2312.13319",
+      "chunk_id": "2312.13319_bbe3_cffb963f",
+      "task_type": "methodology",
+      "source_type": "paper",
+      "grounded": true,
+      "confidence": 1.0,
+      "version": "v3",
+      "style": "analytical",
+      "difficulty": "easy",
+      "length_bucket": "short",
+      "multi_context": false,
+      "is_contrastive": false,
+      "num_sections": 1,
+      "section_combo": ""
+    }
+  },
+  {
+    "instruction": "How do the proposed methods in these two papers differ technically?",
+    "context": "Paper A: Dream Video: Composing Your Dream Videos with Customized Subject and Motion Alibaba DAMO\n\nMethod (Paper A):\nWhere to put these two adapters. We address this question by analyzing the change of all parameters within the fine-tuned model to determine the appropriate position of the adapters. These parameters are divided into four categories: cross-attention (only exists in spatial parameters), self-attention, feed-forward, and other remaining parameters. Following, we use ∆ l = ∥θ ′ l -θ l ∥ 2 / ∥θ l ∥ 2 to calculate the weight change rate of each layer, where θ ′ l and θ l are the updated and pre-trained model parameters of layer l. Specifically, to compute ∆ of spatial parameters, we only fine-tune the spatial parameters of the UNet while freezing temporal parameters, for which the ∆ of temporal parameters is computed in a similar way. We observe that the conclusions are different for spatial and temporal parameters. Instead, we tend to decouple the training of subject and motion by optimizing the identity and motion adapters independently according to Eq.\n\nPaper B: ior of the distilled dataset on the target task remains consistent with that of the complete dataset. The extremely\n\nOther (Paper B):\nior of the distilled dataset on the target task remains consistent with that of the complete dataset. The extremely compressed distilled dataset contains sufficiently valuable information and have the potential for fast model training, and have been become a popular choice for different downstream application, like federated learning, continual learning, neural architecture search and 3D point clouds. A persistent problem that researchers have been working to solve in DC is the substantial data synthesis overhead, which hinders its application in real-world large-scale datasets (e.g., Image Net-1k) training. Typical performance matching and trajectory matching unroll recursive computation graphs, requiring substantial GPU memory and resulting in prohibitive training costs. Zhao et al. proposed gradient matching to address this, synthesizing distilled datasets by matching gradients from synthetic and real data in a single step.",
+    "response": "Paper A emphasizes:\nWhere to put these two adapters. These parameters are divided into four categories: cross-attention (only exists in spatial parameters), self-attention, feed-forward, and other remaining parameters. Following, we use ∆ l = ∥θ ′ l -θ l ∥ 2 / ∥θ l ∥ 2 to calculate the weight change rate of each layer, where θ ′ l and θ l are the updated and pre-trained model parameters of layer l.\n\nPaper B differs by: ior of the distilled dataset on the target task remains consistent with that of the complete dataset. The extremely compressed distilled dataset contains sufficiently valuable information and have the potential for fast model training, and have been become a popular choice for different downstream application, like federated learning, continual learning, neural architecture search and 3D point clouds.",
+    "metadata": {
+      "paper_id": "2312.04433",
+      "chunk_id": "84b46b5badf74305f3cc4222",
+      "task_type": "methodology",
+      "source_type": "paper",
+      "grounded": true,
+      "confidence": 1.0,
+      "version": "v3",
+      "style": "concise",
+      "difficulty": "hard",
+      "length_bucket": "medium",
+      "multi_context": false,
+      "is_contrastive": true,
+      "num_sections": 2,
+      "section_combo": "contra:2311.17950"
+    }
+  },
+  {
+    "instruction": "Break down the methodology: core idea, implementation components, and tradeoffs.",
+    "context": "Title: FFF: Fixing Flawed Foundations in contrastive pre-training results in very strong Vision-Language models\n\nMethod:\nOur approach for fixing incorrect negative pairs (Sec. 4.1) and batch text augmentation (Sec. 4.2) can be naturally combined in order to define the total number of true positives per image. To this end, and without loss of generality, we assume k captions per image (original caption plus pseudo-captions), hence the total number of captions and images are related by N txt = k N img. Given this, the image-text similarity matrix has now (by construction) size S it ∈ R Nimg×Ntxt. Hence, the computation of S ii and S tt needs to be adjusted to reflect this change. For the image-image case, and as N img < N txt, to make the image-image similarity matrix S ii have the same dimensions as S it, i.e. S ii ∈ R Nimg×Ntxt, we replicate the scores k times. Hence, the computation of S ii and S tt needs to be adjusted to reflect this change. For the image-image case, and as N img < N txt, to make the image-image similarity matrix S ii have the same dimensions as S it, i.e. S ii ∈ R Nimg×Ntxt, we replicate the scores k times. In other words, a given image x i will share the score with each group of captions belonging to image x j, ∀i, j ∈ N img. For the text-text case, the similarity matrix is now of size S tt ∈ R Ntxt×Ntxt. Analogously, to make the S tt have the same dimensions as S it, we take the average score between each caption of image x i and all k captions of image x j. For the text-text case, the similarity matrix is now of size S tt ∈ R Ntxt×Ntxt. Analogously, to make the S tt have the same dimensions as S it, we take the average score between each caption of image x i and all k captions of image x j. Overall, we end up with similarity matrices of the same dimensions S it, S ii, S tt ∈ R Nimg×Ntext and hence the assignment matrix M can be again constructed by applying Eq. 1. The overall process is depicted in Fig. 6c.",
+    "response": "Our approach for fixing incorrect negative pairs (Sec. Hence, the computation of S ii and S tt needs to be adjusted to reflect this change. S ii ∈ R Nimg×Ntxt, we replicate the scores k times. Given this, the image-text similarity matrix has now (by construction) size S it ∈ R Nimg×Ntxt. To this end, and without loss of generality, we assume k captions per image (original caption plus pseudo-captions), hence the total number of captions and images are related by N txt = k N img. Hence, the computation of S ii and S tt needs to be adjusted to reflect this change. 4.1) and batch text augmentation (Sec. For the image-image case, and as N img < N txt, to make the image-image similarity matrix S ii have the same dimensions as S it, i.e. S ii ∈ R Nimg×Ntxt, we replicate the scores k times. 4.2) can be naturally combined in order to define the total number of true positives per image.",
+    "metadata": {
+      "paper_id": "2405.10286",
+      "chunk_id": "2405.10286_ea9f_171cd598",
+      "task_type": "methodology",
+      "source_type": "paper",
+      "grounded": true,
+      "confidence": 1.0,
+      "version": "v3",
+      "style": "analytical",
+      "difficulty": "easy",
+      "length_bucket": "long",
+      "multi_context": false,
+      "is_contrastive": false,
+      "num_sections": 1,
+      "section_combo": ""
+    }
+  },
+  {
+    "instruction": "Analyze the gaps and open problems this work leaves unresolved.",
+    "context": "Title: Diffusion-based Blind Text Image Super-Resolution\n\nContent:\nPrevious research demonstrates that the text priors play an important role in text structure enhancement. However, most of them do not fully utilize text prior information and cannot restore text images with diverse text styles, severe degradation, or complex strokes. Diffusion model has attracted great attention, due to its impressive performance in image synthesis, and controllable image generation. Benefiting from the powerful data distribution modeling capability of diffusion models, recent research [21, 22, 36, 39, 45 ] also achieves impressive performance in image super-resolution by utilizing the diffusion prior. In addition, existing research has shown that diffusion models are also suitable for modeling discrete data, such as text, segmentation map, etc. In this work, we aim to explore the collaboration between image diffusion models and text diffusion models, and achieve high-quality text image super-resolution with high text fidelity and style realness.",
+    "response": "Previous research demonstrates that the text priors play an important role in text structure enhancement. However, most of them do not fully utilize text prior information and cannot restore text images with diverse text styles, severe degradation, or complex strokes. Diffusion model has attracted great attention, due to its impressive performance in image synthesis, and controllable image generation. Benefiting from the powerful data distribution modeling capability of diffusion models, recent research [21, 22, 36, 39, 45 ] also achieves impressive performance in image super-resolution by utilizing the diffusion prior. In addition, existing research has shown that diffusion models are also suitable for modeling discrete data, such as text, segmentation map, etc. In this work, we aim to explore the collaboration between image diffusion models and text diffusion models, and achieve high-quality text image super-resolution with high text fidelity and style realness.",
+    "metadata": {
+      "paper_id": "2312.08886",
+      "chunk_id": "2312.08886_e59b_99a6bb7d",
+      "task_type": "limitations",
+      "source_type": "paper",
+      "grounded": true,
+      "confidence": 1.0,
+      "version": "v3",
+      "style": "analytical",
+      "difficulty": "easy",
+      "length_bucket": "long",
+      "multi_context": false,
+      "is_contrastive": false,
+      "num_sections": 1,
+      "section_combo": ""
+    }
+  },
+  {
+    "instruction": "Detail the specific technical limitations and the open engineering challenges noted.",
+    "context": "Title: Garment Recovery with Shape and Deformation Priors Swiss\n\nContent:\nDeep Garment, MGN, and BCNet train neural networks on synthetic images to predict the vertex positions of specific mesh templates. and leverage normal estimation to optimize the vertex position of the template and recover wrinkle details. Such methods are inherently limited in the range of shapes they can handle, and those being trained on synthetic data can easily fail when facing real images. To overcome these limitations, DIG, and Cloth Wild leverage Signed Distance Functions (SDF) to recover a wide array of garment meshes from RGB images and the corresponding segmentation masks. However, to represent non-watertight garment surfaces using an SDF, one has to wrap around them a watertight surface with a minimum thickness, which reduces accuracy.",
+    "response": "Deep Garment, MGN, and BCNet train neural networks on synthetic images to predict the vertex positions of specific mesh templates. and leverage normal estimation to optimize the vertex position of the template and recover wrinkle details. Such methods are inherently limited in the range of shapes they can handle, and those being trained on synthetic data can easily fail when facing real images. To overcome these limitations, DIG, and Cloth Wild leverage Signed Distance Functions (SDF) to recover a wide array of garment meshes from RGB images and the corresponding segmentation masks. However, to represent non-watertight garment surfaces using an SDF, one has to wrap around them a watertight surface with a minimum thickness, which reduces accuracy.",
+    "metadata": {
+      "paper_id": "2311.10356",
+      "chunk_id": "2311.10356_e59b_451d1077",
+      "task_type": "limitations",
+      "source_type": "paper",
+      "grounded": true,
+      "confidence": 1.0,
+      "version": "v3",
+      "style": "technical",
+      "difficulty": "easy",
+      "length_bucket": "medium",
+      "multi_context": false,
+      "is_contrastive": false,
+      "num_sections": 1,
+      "section_combo": ""
+    }
+  },
+  {
+    "instruction": "What algorithmic or architectural methods does this paper introduce?",
+    "context": "Title: Contrast Align: Toward Robust BEV Feature Alignment via Contrastive Learning for Multi-Modal 3D Object Detection\n\nOverview:\nThe overall framework, as described and shown in Figure 2, mainly consists of four modules: Multi-modal Encoders, C-Instance and L-Instance modules, Instance Fusion, and Detection Head. Contrast Align is built upon the foundation of Within the camera branch, we employ the Swim Transformer as a feature extractor for multi-camera setups, following LSS to obtain camera BEV features defined as, where B S represents the batch size, C C denotes the channels of features, and H B, W B are the height and the width of the features, respectively. In the LiDAR branch, we employ Trans Fusion-L to output LiDAR BEV features defined as, where C L denotes the channels of features. C-Instance and L-Instance Modules. Previous methods like directly concatenate F C B and F L B. The operation can not distinct instance features and background features in the BEV space.",
+    "response": "The overall framework, as described and shown in Figure 2, mainly consists of four modules: Multi-modal Encoders, C-Instance and L-Instance modules, Instance Fusion, and Detection Head. Contrast Align is built upon the foundation of Within the camera branch, we employ the Swim Transformer as a feature extractor for multi-camera setups, following LSS to obtain camera BEV features defined as, where B S represents the batch size, C C denotes the channels of features, an",
+    "metadata": {
+      "paper_id": "2405.16873",
+      "chunk_id": "2405.16873_bce0_97caf53b",
+      "task_type": "methodology",
+      "source_type": "paper",
+      "grounded": true,
+      "confidence": 1.0,
+      "version": "v3",
+      "style": "concise",
+      "difficulty": "easy",
+      "length_bucket": "medium",
+      "multi_context": false,
+      "is_contrastive": false,
+      "num_sections": 1,
+      "section_combo": ""
+    }
+  },
+  {
+    "instruction": "Critically describe the paper's main contribution: what gap it addresses and how.",
+    "context": "Title: MS-MANO: Enabling Hand Pose Tracking with Biomechanical Constraints\n\nIntroduction:\nThe evaluation is conducted in two separate parts: the accuracy of MS-MANO and the efficacy of Bio PR. To evaluate the accuracy of MS-MANO, we compare it with Myo Suite by calculating the difference in the trajectories generated. To evaluate Bio PR, we adopt two large-scale public datasets that support hand pose tracking: Dex YCB and Oak Ink as benchmarks. Two recent state-ofthe-art methods g SDF and Deformer are selected as the baseline methods. With Bio PR, the baseline methods are consistently improved quantitatively and qualitatively. We summarize our contributions as follows: • We present a musculoskeletal MANO (MS-MANO) hand model.",
+    "response": "The evaluation is conducted in two separate parts: the accuracy of MS-MANO and the efficacy of Bio PR. To evaluate Bio PR, we adopt two large-scale public datasets that support hand pose tracking: Dex YCB and Oak Ink as benchmarks. To evaluate the accuracy of MS-MANO, we compare it with Myo Suite by calculating the difference in the trajectories genera",
+    "metadata": {
+      "paper_id": "2404.10227",
+      "chunk_id": "2404.10227_8800_d5ac78af",
+      "task_type": "summary",
+      "source_type": "paper",
+      "grounded": true,
+      "confidence": 1.0,
+      "version": "v3",
+      "style": "analytical",
+      "difficulty": "easy",
+      "length_bucket": "short",
+      "multi_context": false,
+      "is_contrastive": false,
+      "num_sections": 1,
+      "section_combo": ""
+    }
+  },
+  {
+    "instruction": "What is the overall architecture and how are its components organized?",
+    "context": "Title: EMAGE: Towards Unified Holistic Co-Speech Gesture Generation via Expressive Masked Audio Gesture Modeling\n\nIntroduction:\nThe path towards full-body co-speech gesture generation presents many remaining challenges. Despite the development of various baselines, e.g., audio conditioned models for face, body, and hand movements, along with a few attempts at merged models, the limited availability of comprehensive data and models poses an ongoing obstacle. To make progress in this direction, we present a new framework that can incorporate partial spatial-temporal predefined gestures and autonomously complete the remaining frames in synchronization with the audio. This provides a new tool for creating realistic animations of digital humans. To achieve this, we first require a comprehensive gesture dataset. While several datasets are available for audioto-body, audio-to-body&face, body-to-hands, and common actions, integrating them poses challenges due to varying data formats and evaluation metrics across different sub-areas.\n\nMethod:\nWe propose a Masked Audio Gesture Transformer to leverage different training paths (see Fig. 5 for the motivation behind the architecture designs). Given temporal and spatially masked gestures g ∈ R T ×337, we first replace the masked tokens with learned masked embeddings e mask ∈ R 256, as the value zero still represents specific motion content, e.g., a T-pose. We linearly increase the ratio of masked joints and frames from 0 to 95% according to the training epochs. A spatial convolutional SC encoder initially summarizes the spatial information, and compress the spatial feature into R T ×256. We then employ a temporal self-attention (without feed-forward) T SA to refine the summarized spatial features h = T SA(SC(g) where h ∈ R T ×512 represents encoded body hints, and p t is the sum of a learned speaker embedding and PPE. A spatial convolutional SC encoder initially summarizes the spatial information, and compress the spatial feature into R T ×256.",
+    "response": "[INTRODUCTION]\nThe path towards full-body co-speech gesture generation presents many remaining challenges. Despite the development of various baselines, e.g., audio conditioned models for face, body, and hand movements, along with a few attempts at merged models, the limited availability of comprehensive data and models poses an ongoing obstacle. To make progress in this direction, we present a new framework that can incorporate partial spatial-temporal predefined gestures and autonomously complete the remaining frames in synchronization with the audio. We linearly increase the ratio of masked joints and frames from 0 to 95% according to the training epochs. Given temporal and spatially masked gestures g ∈ R T ×337, we first replace the masked tokens with learned masked embeddings e mask ∈ R 256, as the value zero still represents specific motion content, e.g., a T-pose. This provides a new tool for creating realistic animations of digital humans. [METHOD]\nWe propose a Masked Audio Gesture Transformer to leverage different training paths (see Fig.",
+    "metadata": {
+      "paper_id": "2401.00374",
+      "chunk_id": "e6981ebb3bbb14bf3cc399b6",
+      "task_type": "architecture",
+      "source_type": "paper",
+      "grounded": true,
+      "confidence": 1.0,
+      "version": "v3",
+      "style": "concise",
+      "difficulty": "medium",
+      "length_bucket": "long",
+      "multi_context": true,
+      "is_contrastive": false,
+      "num_sections": 2,
+      "section_combo": "introduction_method"
+    }
+  },
+  {
+    "instruction": "Describe the network structure and key design decisions in this paper.",
+    "context": "Title: Leveraging Cross-Modal Neighbor Representation for Improved CLIP Classification\n\nIntroduction:\nIn recent years, vision-language models have garnered widespread attention, with CLIP standing out as a notably powerful exemplar. Trained on a vast array of image-text pairs through the image-text contrastive learning tasks, CLIP boasts impressive cross-modal matching capabilities. And it has been applied to fields like image classification, object detection, semantic segmen-tation, video understanding, voice classification, text-to-image generation, model pretraining, and beyond. Some existing works extract image features directly from CLIP's image encoder for intra-modal operation, like calculating similarity between images in fewshot classification. However, these methods overlook CLIP's multi-modal capabilities, leading to a misalignment with CLIP's pre-training objectives. Furthermore, since CLIP isn't optimized for uni-modal scenarios, its performance in intra-modal tasks isn't guaranteed.\n\nMethod:\nTable 3 illustrates examples of image classification results corrected through the rerank step. Observing the samples in the table, we can see that using the classification scores gap based on one-to-one specific semantics for reranking can correct the original predictions. We believe this is primarily due to three reasons: 1. The semantics that distinctly differentiate a class from various other classes may vary. This leads to the oneto-one specific semantics generated by ATG having a more comprehensive description of the current class, thereby improving classification performance. For example, the most obvious difference between a \"cheetah\" and a \"cougar\" is whether there are spots on the body, while the most obvious difference between a \"cheetah\" and a \"snow leopard\" is the color of the fur. This means that the one-to-one specific semantics generated for \"cheetah\" need to focus on both the pattern and color of the fur.",
+    "response": "[INTRODUCTION]\nIn recent years, vision-language models have garnered widespread attention, with CLIP standing out as a notably powerful exemplar. And it has been applied to fields like image classification, object detection, semantic segmen-tation, video understanding, voice classification, text-to-image generation, model pretraining, and beyond. Observing the samples in the table, we can see that using the classification scores gap based on one-to-one specific semantics for reranking can correct the original predictions. [METHOD]\nTable 3 illustrates examples of image classification results corrected through the rerank step. This leads to the oneto-one specific semantics generated by ATG having a more comprehensive description of the current class, thereby improving classification performance. We believe this is primarily due to three reasons: 1.",
+    "metadata": {
+      "paper_id": "2404.17753",
+      "chunk_id": "51172a1c5382e8cdbcd2dc77",
+      "task_type": "architecture",
+      "source_type": "paper",
+      "grounded": true,
+      "confidence": 1.0,
+      "version": "v3",
+      "style": "concise",
+      "difficulty": "medium",
+      "length_bucket": "long",
+      "multi_context": true,
+      "is_contrastive": false,
+      "num_sections": 2,
+      "section_combo": "introduction_method"
+    }
+  },
+  {
+    "instruction": "Critically describe the paper's main contribution: what gap it addresses and how.",
+    "context": "Title: JDEC: JPEG Decoding via Enhanced Continuous Cosine Coefficients\n\nIntroduction:\nWithin the dynamic evolution of high-efficiency image compression, it is notable that JPEG maintains a pivotal position. JPEG, renowned for its compatibility and standardization, is the most famous image coder-decoder (CODEC) among conventional lossy compression methods. Therefore, a high-quality JPEG decoder applies to all existing compressed JPEG files. JPEG reduces file size through downsampling color components and quantizing the discrete cosine transform (DCT) spectra, which leads to a complicated loss of image information and distortion. Consequently, the design of a high-quality JPEG decoder presents a dual challenge: 1) the restoration of complex losses from the JPEG encoder and 2) the modeling of a network that employs a spectrum as an input and its image as an output. The property is explained in Appendix A. Due to the characteristics of the JPEG algorithm, it is non-trivial to design a neural network that takes spectra as inputs. Park et al. proposed a method of processing spectra to transformers. In the context of spectral processing, our approach extends beyond proposed classification networks by leveraging the capabilities of the embedding strategy, paving the way for more effective decoding. The spectrum conversion aligns with recent advancements in implicit neural representation (INR), where methods adopting sinusoidal functions have demonstrated significant advancement across various tasks. The CCF module estimates a continuous form of a given discrete cosine spectrum. The proposed model represents a considerable improvement in decoding JPEG bitstream. As shown in Fig. 2, our JDEC decodes high-quality images with fewer bit errors than the original JPEG decoder. In summary, our main contributions are as follows: • We propose a local implicit neural representation that decodes JPEG files across various quality factors (QF) with continuous cosine spectra.",
+    "response": "Within the dynamic evolution of high-efficiency image compression, it is notable that JPEG maintains a pivotal position. Therefore, a high-quality JPEG decoder applies to all existing compressed JPEG files. Consequently, the design of a high-quality JPEG decoder presents a dual challenge: 1) the restoration of complex losses from the JPEG encoder and 2) the modeling of a network that employs a spectrum as an input and its image as an output. In the context of spectral processing, our approach extends beyond proposed classification networks by leveraging the capabilities of the embedding strategy, paving the way for more effective decoding. JPEG, renowned for its compatibility and standardization, is the most famous image coder-decoder (CODEC) among conventional lossy compression methods. JPEG reduces file size through downsampling color components and quantizing the discrete cosine transform (DCT) spectra, which leads to a complicated loss of image information and distortion.",
+    "metadata": {
+      "paper_id": "2404.05558",
+      "chunk_id": "2404.05558_8800_b912bd40",
+      "task_type": "summary",
+      "source_type": "paper",
+      "grounded": true,
+      "confidence": 1.0,
+      "version": "v3",
+      "style": "analytical",
+      "difficulty": "easy",
+      "length_bucket": "long",
+      "multi_context": false,
+      "is_contrastive": false,
+      "num_sections": 1,
+      "section_combo": ""
+    }
+  },
+  {
+    "instruction": "What assumptions does this method rely on?",
+    "context": "Title: Rich Human Feedback for Text-to-Image Generation\n\nMethod:\nMulti-head A straightforward way to predict multiple heatmaps and scores is to use multiple prediction heads, with one head for each score and heatmap type. This will require seven prediction heads in total. Augmented prompt Another approach is to use a single head for each prediction type, i.e., three heads in total, for heatmap, score, and misalignment sequence, respectively. To inform the model of the fine-grained heatmap or score type, we augment the prompt with the output type. More specifically, we prepend a task string (e.g., 'implausibility heatmap') to the prompt for each particular task of one example and use the corresponding label as the training target. During inference, by augmenting the prompt with the corresponding task string, the single heatmap (score) head can predict different heatmaps (scores).\n\nConclusion:\nIn this work, we contributed Rich HF-18K, the first rich human feedback dataset for image generation. We designed and trained a multimodal Transformer to predict the rich human feedback, and demonstrated some instances to improve image generation with our rich human feedback. While some of our results are quite exciting and promising, there are several limitations to our work. First, the model performance on the misalignment heatmap is worse than that on the implausibility heatmaps, possibly due to the noise in the misalignment heatmap. It is somewhat ambiguous how to label some misalignment cases such as absent objects on the image. Improving the misalignment label quality is one of the future directions. Improving the misalignment label quality is one of the future directions. Second, it would be helpful to collect more data on generative models beyond Pick-a-Pic (Stable Diffusion) and investigate their effect on the RAHF models.",
+    "response": "[METHOD]\nMulti-head A straightforward way to predict multiple heatmaps and scores is to use multiple prediction heads, with one head for each score and heatmap type. We designed and trained a multimodal Transformer to predict the rich human feedback, and demonstrated some instances to improve image generation with our rich human feedback. [CONCLUSION]\nIn this work, we contributed Rich HF-18K, the first rich human feedback dataset for image generation. First, the model performance on the misalignment heatmap is worse than that on the implausibility heatmaps, possibly due to the noise in the misalignment heatmap. More specifically, we prepend a task string (e.g., 'implausibility heatmap') to the prompt for each particular task of one example and use the corresponding label as the training target. To inform the model of the fine-grained heatmap or score type, we augment the prompt with the output type.",
+    "metadata": {
+      "paper_id": "2312.10240",
+      "chunk_id": "6b8094c5027e4a672916e9a5",
+      "task_type": "summary",
+      "source_type": "paper",
+      "grounded": true,
+      "confidence": 1.0,
+      "version": "v3",
+      "style": "analytical",
+      "difficulty": "medium",
+      "length_bucket": "long",
+      "multi_context": true,
+      "is_contrastive": false,
+      "num_sections": 2,
+      "section_combo": "method_conclusion"
+    }
+  },
+  {
+    "instruction": "Break down the methodology: core idea, implementation components, and tradeoffs.",
+    "context": "Title: DSGG: Dense Relation Transformer for an End-to-end Scene Graph Generation\n\nMethod:\nIn this section, we present our proposed DSGG network for scene graph generation, illustrated in Fig. 2. We formulate the scene graph generation as a directed graph prediction task, where we denote the ground truth graph as G and the predicted graph as Ĝ. Our DSGG network is a single-stage transformer-based network consisting of a backbone network and an encoder decoder network module. In particular, the image undergoes an initial forward pass through a backbone network, utilizing Res Net-50, Swin-B, or Swin-L. Subsequently, positional encoding is added to the image features before they undergo processing through a transformer encoder. We introduce a graph-aware query Q, to extract the full graph structure from the transformer's output tokens. This query learns the object features as well as all the outgoing edge features for an object. The motivation and further details are in Sec. 3.3. The number of nodes in the predicted graph Ĝ and its ground truth counterpart G may vary.\n\nResults:\nScene Graph Generation: Table 1 shows scene graph detection results on the test split of the Visual Genome dataset. Our method achieves state-of-the-art recall without the need for any complex post-processing of scene graphs. Note that in this setting, the relation prediction is restricted to unbiased scene graph generation. However, following, we also applied logit adjustment (LA) as a post-processing step to fix the long-tailed issue with relations categories in the dataset. Note that this approach outperforms all the baselines, by a considerable margin in the case of mean recall and the mean@K metric. Specifically, we compare our method with Table 1. Evaluation on the Visual Genome dataset. The best and second best methods under each setting are marked according to formats. † shows DSGG results without logit adjustment. Comparisons to additional methods are included in the supplementary material. The best and second best methods under each setting are marked according to formats.",
+    "response": "[METHOD]\nIn this section, we present our proposed DSGG network for scene graph generation, illustrated in Fig. Subsequently, positional encoding is added to the image features before they undergo processing through a transformer encoder. However, following, we also applied logit adjustment (LA) as a post-processing step to fix the long-tailed issue with relations categories in the dataset. We formulate the scene graph generation as a directed graph prediction task, where we denote the ground truth graph as G and the predicted graph as Ĝ. Note that this approach outperforms all the baselines, by a considerable margin in the case of mean recall and the mean@K metric. Our DSGG network is a single-stage transformer-based network consisting of a backbone network and an encoder decoder network module. In particular, the image undergoes an initial forward pass through a backbone network, utilizing Res Net-50, Swin-B, or Swin-L. Evaluation on the Visual Genome dataset. Our method achieves state-of-the-art recall without the need for any complex post-processing of scene graphs.",
+    "metadata": {
+      "paper_id": "2403.14886",
+      "chunk_id": "85c01f7e5edf250891f59832",
+      "task_type": "methodology",
+      "source_type": "paper",
+      "grounded": true,
+      "confidence": 1.0,
+      "version": "v3",
+      "style": "analytical",
+      "difficulty": "medium",
+      "length_bucket": "long",
+      "multi_context": true,
+      "is_contrastive": false,
+      "num_sections": 2,
+      "section_combo": "method_results"
+    }
+  }
+]
