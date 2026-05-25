@@ -82,3 +82,7 @@ huggingface/
 
 datasets/pdfs/
 datasets/extracted/
+
+training/outputs/
+training/adapters/
+training/logs/

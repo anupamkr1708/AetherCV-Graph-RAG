@@ -1,0 +1,15 @@
+unsloth
+transformers
+datasets
+trl
+accelerate
+bitsandbytes
+sentencepiece
+protobuf
+tensorboard
+pyyaml
+scipy
+scikit-learn
+evaluate
+safetensors
+huggingface_hub
