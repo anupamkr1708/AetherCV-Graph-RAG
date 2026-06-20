@@ -86,3 +86,10 @@ datasets/extracted/
 training/outputs/
 training/adapters/
 training/logs/
+tests/logs/
+frontend/
+scripts/audit_summary.md
+scripts/benchmark_health.json
+scripts/benchmark_results.json
+scripts/benchmark_summary.csv
+scripts/failure_pack.md

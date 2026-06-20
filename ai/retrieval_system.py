@@ -617,9 +617,9 @@ def expand_query(query: str, query_type: QueryType, is_complex: bool = True) -> 
             seen.add(e)
             unique.append(e)
     if not is_complex:
-        limit = 2
-    else:
         limit = 3
+    else:
+        limit = 5
     return unique[:limit]
 
 
@@ -965,17 +965,40 @@ def compress_context(
         if not text:
             continue
 
-        sents = [
+        all_sents = [
             s.strip()
             for s in _SENT_SPLIT_RE.split(text)
             if len(s.strip()) > 30
         ]
 
-        if not sents:
+        if not all_sents:
             contexts.append(text[:500])
             continue
 
-        sents = sents[:8]
+        query_terms = {
+            t for t in _TOKEN_RE.findall(normalize_query(query)) if len(t) >= 4
+        } or set(_TOKEN_RE.findall(normalize_query(query)))
+
+        candidate_indices = list(range(min(8, len(all_sents))))
+        anchor_idx = None
+        anchor_overlap = 0
+
+        if query_terms:
+            for idx, sent in enumerate(all_sents):
+                sent_terms = set(_TOKEN_RE.findall(sent.lower()))
+                overlap = len(query_terms & sent_terms)
+                if overlap > anchor_overlap:
+                    anchor_overlap = overlap
+                    anchor_idx = idx
+
+            if (
+                anchor_idx is not None
+                and anchor_overlap > 0
+                and anchor_idx not in candidate_indices
+            ):
+                candidate_indices.append(anchor_idx)
+
+        sents = [all_sents[i] for i in candidate_indices]
 
         sent_embs = registry.embed_texts(sents)
         sims = cosine_similarity([query_emb], sent_embs)[0]
@@ -985,9 +1008,16 @@ def compress_context(
         selected = []
         selected_embs = []
 
+        if anchor_idx is not None and anchor_overlap > 0 and anchor_idx in candidate_indices:
+            anchor_pos = candidate_indices.index(anchor_idx)
+            selected.append(anchor_pos)
+            selected_embs.append(sent_embs[anchor_pos])
+
         for idx in top_idx:
             if len(selected) >= max_sents:
                 break
+            if idx in selected:
+                continue
 
             if selected_embs:
                 sim_to_selected = cosine_similarity(
@@ -1000,7 +1030,7 @@ def compress_context(
             selected.append(idx)
             selected_embs.append(sent_embs[idx])
 
-        selected = sorted(selected)
+        selected = sorted(selected, key=lambda i: candidate_indices[i])
         compressed = " ".join(sents[i] for i in selected)
         contexts.append(compressed)
 
@@ -1141,6 +1171,15 @@ def retrieve_pipeline(
     norm_query = normalize_query(query)
     cache_key = f"{norm_query}|complex={is_complex}"
 
+    log.info(
+        "[RETRIEVAL ENTRY] query='%s' complex=%s cache=%s rerank=%s compress=%s",
+        norm_query[:80],
+        is_complex,
+        use_cache,
+        allow_rerank,
+        compress,
+    )
+
     cache_enabled = use_cache and allow_rerank and compress
     if cache_enabled:
         cached = get_retrieval_cache(cache_key, registry=registry)
@@ -1161,13 +1200,24 @@ def retrieve_pipeline(
                 pass
 
     # ── QUERY TYPE (kept simple for stability) ──
-    qtype = QueryType.GENERAL
+    try:
+        qtype = classify_query(query)
+    except Exception as exc:
+        log.warning(f"Intent classification failed: {exc}")
+        qtype = QueryType.GENERAL
+
     path_label = "DEEP" if is_complex else "FAST"
 
     log.info(f"[{path_label}] complex={is_complex}")
 
     # ── EXPANSION ──
-    expanded = expand_query(norm_query, qtype, is_complex)[:3]
+    expanded = expand_query(norm_query, qtype, is_complex)
+    
+    log.info(
+        "[QUERY_EXPANSION] original='%s' expanded_count=%d",
+        query[:80],
+        len(expanded)
+    )
 
     # ── PATH CONFIG ──
     if is_complex:
@@ -1185,10 +1235,31 @@ def retrieve_pipeline(
     # ── DENSE ──
     dense = dense_retrieve(expanded, registry, top_k=faiss_k)
 
+    log.info(
+        "[DENSE] chunks=%s top=%.4f",
+        len(dense),
+        dense[0].score if dense else 0.0,
+    )
+    if dense:
+        log.info(
+            "[DENSE_TOP5] %s",
+            [(c.paper_id, round(c.score, 3)) for c in dense[:5]]
+        )
+
     # ── SPARSE GATING ──
-    use_sparse = is_complex
+    use_sparse = True
     if use_sparse:
         sparse = sparse_retrieve(expanded, registry, top_k=sparse_k)
+        log.info(
+            "[SPARSE] chunks=%s top=%.4f",
+            len(sparse),
+            sparse[0].score if sparse else 0.0,
+        )
+        if sparse:
+            log.info(
+                "[SPARSE_TOP5] %s",
+                [(c.paper_id, round(c.score, 3)) for c in sparse[:5]]
+            )
     else:
         sparse = []
 
@@ -1198,6 +1269,17 @@ def retrieve_pipeline(
 
     # ── FUSION ──
     fused = rrf_fusion(dense, sparse)
+
+    log.info(
+        "[FUSION] chunks=%s top=%.4f",
+        len(fused),
+        fused[0].score if fused else 0.0,
+    )
+    if fused:
+        log.info(
+            "[RRF_TOP5] %s",
+            [(c.paper_id, round(c.score, 3)) for c in fused[:5]]
+        )
 
     # symbolic = re.findall(
     #     r"\b[A-Z0-9_-]{4,}\b",
@@ -1244,6 +1326,18 @@ def retrieve_pipeline(
         top_chunks = fused[:3]
         contexts = compress_context(query, top_chunks, registry) if compress else []
 
+        log.info(
+            "[RETRIEVAL EXIT] chunks=%s contexts=%s papers=%s top_score=%.4f",
+            len(top_chunks),
+            len(contexts),
+            len({
+                getattr(c, "paper_id", None)
+                for c in top_chunks
+                if getattr(c, "paper_id", None)
+            }),
+            top_chunks[0].score if reranked else 0.0,
+        )
+
         return RetrievalResult(
             query=query,
             chunks=top_chunks,
@@ -1264,6 +1358,17 @@ def retrieve_pipeline(
         sim_threshold=SIM_THRESHOLD,
         max_per_paper=MAX_CHUNKS_PAPER,
     )
+
+    log.info(
+        "[DIVERSITY] before=%s after=%s",
+        len(fused),
+        len(diverse),
+    )
+    if diverse:
+        log.info(
+            "[DIVERSITY_TOP5] %s",
+            [(c.paper_id, round(c.score, 3)) for c in diverse[:5]]
+        )
 
     if len(diverse) < MIN_FINAL_CHUNKS:
         diverse = fused[:MIN_FINAL_CHUNKS]
@@ -1288,17 +1393,42 @@ def retrieve_pipeline(
         k = TOP_K_RERANK if is_complex else FAST_TOP_K_RERANK
         reranked = diverse[:k]
 
+    if reranked:
+        log.info(
+            "[RERANK_TOP5] used=%s top5=%s",
+            use_reranker,
+            [(c.paper_id, round(c.score, 3)) for c in reranked[:5]]
+        )
+
     # ── GRAPH (CONTROLLED) ──
     graph_should_run = (
         is_complex
-        and len(reranked) < 4
-        and reranked[0].score < 0.70
+        and reranked
+        and reranked[0].score < 0.20
+    )
+
+    log.info(
+        "[GRAPH GATE] complex=%s reranked=%s top_score=%.4f graph_run=%s",
+        is_complex,
+        len(reranked),
+        reranked[0].score if reranked else 0.0,
+        graph_should_run,
     )
 
     if graph_should_run and reranked:
         try:
+            log.info(
+                "[GRAPH RUN] activated query='%s'",
+                query[:80],
+            )
+
             reranked = _apply_graph_expansion_lazy(
                 query, reranked, qtype.value, query_emb=query_emb
+            )
+
+            log.info(
+                "[GRAPH RESULT] chunks_after=%s",
+                len(reranked),
             )
         except Exception:
             pass
@@ -1322,12 +1452,20 @@ def retrieve_pipeline(
         / max(1, len(query_terms))
     )
 
+    log.info(
+        "[COVERAGE] query_terms=%s overlap=%s coverage=%.4f",
+        len(query_terms),
+        len(query_terms & evidence_terms),
+        coverage,
+    )
+
     if coverage < 0.10:
 
         log.info(
             f"[GroundingGuard] "
             f"coverage={coverage:.2f}"
         )
+        log.info("[COVERAGE FAIL] query='%s'", query[:80],)
 
         reranked = []
 
@@ -1355,6 +1493,14 @@ def retrieve_pipeline(
         query_type=qtype,
         expanded_queries=expanded,
         is_grounded=len(reranked) > 0,
+    )
+
+    log.info(
+        "[FINAL_RETRIEVAL] chunks=%d papers=%d grounded=%s latency=%.3fs",
+        len(reranked),
+        len(result.papers),
+        result.is_grounded,
+        latency
     )
 
     if cache_enabled:

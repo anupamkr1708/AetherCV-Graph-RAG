@@ -1,46 +1,66 @@
 from sqlalchemy.orm import Session
 from datetime import datetime, timezone
-
+from uuid import UUID
 from app.db import models
 
 
 # ---------------- USERS ----------------
 
-def get_user_by_email(db: Session, email: str):
-    return db.query(models.User).filter(
-        models.User.email == email
-    ).first()
+def get_user_by_email(
+    db,
+    email: str
+):
+    email = email.strip().lower()
 
+    return (
+        db.query(models.User)
+        .filter(models.User.email == email)
+        .first()
+    )
 
-def get_user_by_id(db: Session, user_id: str):
-    return db.query(models.User).filter(
-        models.User.id == user_id
-    ).first()
+def get_user_by_id(
+    db: Session,
+    user_id: str,
+):
+    try:
+        user_id = UUID(str(user_id))
+    except Exception:
+        return None
 
+    return (
+        db.query(models.User)
+        .filter(models.User.id == user_id)
+        .first()
+    )
 
 def create_user(
     db: Session,
     email: str,
     hashed_password: str,
 ):
+    email = email.strip().lower()
+
     user = models.User(
         email=email,
         hashed_password=hashed_password,
     )
 
     db.add(user)
-    db.commit()
-    db.refresh(user)
+
+    # get UUID before commit
+    db.flush()
 
     usage = models.Usage(
         user_id=user.id
     )
 
     db.add(usage)
+
     db.commit()
 
-    return user
+    db.refresh(user)
 
+    return user
 
 # ---------------- CONVERSATIONS ----------------
 

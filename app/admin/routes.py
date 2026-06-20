@@ -2,11 +2,15 @@ from fastapi import APIRouter, Depends
 from sqlalchemy.orm import Session
 from app.db.session import get_db
 from app.db import models
+from app.auth.security import require_admin
 
 router = APIRouter(prefix="/admin", tags=["Admin"])
 
 @router.get("/stats")
-def platform_stats(db: Session = Depends(get_db)):
+def platform_stats(
+    admin=Depends(require_admin),
+    db: Session = Depends(get_db)
+):
     users = db.query(models.User).count()
     conversations = db.query(models.Conversation).count()
     messages = db.query(models.Message).count()

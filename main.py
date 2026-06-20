@@ -31,6 +31,7 @@ from app.usage.routes import router as usage_router
 from app.admin.routes import router as admin_router
 
 from app.auth.security import get_current_user
+from app.auth.security import require_admin
 
 from app.core.middleware import request_logger
 from app.core.exceptions import global_exception_handler
@@ -151,7 +152,7 @@ app.add_middleware(
 # ── MIDDLEWARE ─────────────────────────────────────────────────────────────
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=["http://localhost:3000"],
     allow_credentials=True,
     allow_methods=["GET", "POST", "OPTIONS"],
     allow_headers=["*"],
@@ -235,7 +236,7 @@ async def health():
 
 
 @app.get("/ready")
-async def ready(user = Depends(get_current_user),):
+async def ready(admin=Depends(require_admin),):
 
     from ai.retrieval_system import (
         get_registry,
@@ -259,7 +260,7 @@ async def ready(user = Depends(get_current_user),):
 
 
 @app.get("/cache/stats")
-async def cache_stats_endpoint(user = Depends(get_current_user),):
+async def cache_stats_endpoint(admin=Depends(require_admin),):
 
     from ai.cache import (
         cache_stats,
@@ -294,7 +295,7 @@ def read_me(
 
 
 @app.get("/stats")
-def platform_stats(user = Depends(get_current_user),):
+def platform_stats(user = Depends(require_admin),):
 
     return {
 

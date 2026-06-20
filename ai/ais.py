@@ -90,10 +90,7 @@ _FALLBACK_SIGNALS = (
     "from general knowledge",
     "as a general guideline",
     "general overview of",
-    "no evidence found in retrieved papers",
     "no strong evidence found",
-    "retrieved papers do not contain",
-    "not found in retrieved papers",
     "outside the research domain",
 
 )
@@ -291,11 +288,26 @@ def estimate_confidence(
             if token not in corpus_text
           ]
 
-          if len(missing) >= 2:
+          if missing:
             log.info(
-                f"[Grounding] missing entities={missing} → ungrounded"
+                f"[Grounding] missing entities={missing} "
+                f"total_symbolic={len(symbolic_tokens)}"
             )
-            return FALLBACK_CONFIDENCE
+            log.info(
+                "[AIS ENTITY] tokens=%s missing=%s",
+                symbolic_tokens,
+                missing
+            )
+            # Hard block only when ALL symbolic tokens are missing —
+            # that indicates the query is about something genuinely absent
+            # from the corpus (e.g. a phantom/hallucinated model name).
+            # Partial matches mean the corpus has partial coverage: apply
+            # a confidence penalty instead of collapsing to FALLBACK.
+            if len(missing) == len(symbolic_tokens):
+                return FALLBACK_CONFIDENCE
+            # Partial missing: apply proportional penalty
+            missing_ratio = len(missing) / len(symbolic_tokens)
+            conf = conf * (1.0 - missing_ratio * 0.35)
 
     except Exception as exc:
        log.debug(
@@ -305,6 +317,14 @@ def estimate_confidence(
 
     # if not is_grounded:
     #     conf = min(conf, FALLBACK_CONFIDENCE)
+
+    log.info(
+        "[AIS CONF] retrieval=%s coverage=%s diversity=%s final=%s",
+        retrieval_score,
+        coverage,
+        diversity,
+        conf
+    )
 
     return round(max(0.15, min(conf, 0.95)), 4)
 
@@ -625,12 +645,14 @@ NEVER explain what rule you followed.
 "If context is available (see CONTEXT section below):\n"
 "  -> Answer ONLY using the retrieved context.\n"
 "  -> If a sub-topic is NOT covered by retrieved context:\n"
-"     Write exactly: \"No evidence found in retrieved papers for [sub-topic].\"\n"
-"     STOP for that sub-topic. Do NOT continue with general knowledge.\n"
-"     Do NOT write \"However, based on general knowledge...\" after this line.\n"
+"     Briefly note that the available context does not contain sufficient\n"
+"     information for that part. Do not invent facts or use general knowledge.\n"
+"     Continue answering any other sub-topics that ARE supported by context.\n"
 "  -> ABSOLUTE RULE: When ANY context is present, general knowledge is FORBIDDEN.\n"
-"     This applies even to parts of the question that context does not cover.\n"
 "     A partial context-grounded answer is always better than a mixed answer.\n"
+"  -> If context is weak or indirect, state the evidence gap and summarize only\n"
+"     the retrieved evidence that is actually present. Do not fill gaps from\n"
+"     outside knowledge.\n"
 "\n"
 "If NO context is available at all (CONTEXT section is empty):\n"
 "  -> Use general knowledge ONLY as a last resort.\n"
@@ -961,20 +983,11 @@ def self_refine(
             query, ctx_items, plan.query_type, is_refinement=True
         )
 
-        
+        # P0 FIX: Skip verification only on strong retrieval, no phrase matching
         if (
-
             result.chunks
             and result.chunks[0].score > 0.95
-
-            and
-
-            len(ctx_items) >= 3
-            and
-            not any(
-                s in answer.lower()
-                for s in _FALLBACK_SIGNALS
-            )
+            and len(ctx_items) >= 3
         ):
             log.info("Strong retrieval → skipping verification")
             est_conf = estimate_confidence(result, ctx_items,query,)
@@ -1330,42 +1343,18 @@ def answer_pipeline(
     ctx_sections = [item.section for item in ctx_items]
     ctx_papers   = list(dict.fromkeys(item.paper_id for item in ctx_items))
 
-    _answer_lower = answer.lower()
-
-    _answer_opening = _answer_lower[:250]
-
-    _answer_uses_general_knowledge = any(
-        signal in _answer_opening
-        for signal in _FALLBACK_SIGNALS
-    )
-
+    # P0 FIX: Grounding based on verification verdict only, no phrase matching
     _is_grounded = (
         len(ctx_items) > 0
         and verification.verdict == "pass"
     )
 
-    if _answer_uses_general_knowledge:
-
-       detected = next(
-          (
-            s
-            for s in _FALLBACK_SIGNALS
-            if s in _answer_opening
-          ),
-          "fallback",
-        )
-
-       _is_grounded = False
-
-       log.info(
-
-        f"[Grounding] fallback detected: "
-
-        f"'{detected}' "
-
-        f"→ is_grounded=False"
-
-       )
+    log.info(
+        "[Grounding] contexts=%d verdict=%s is_grounded=%s",
+        len(ctx_items),
+        verification.verdict,
+        _is_grounded,
+    )
 
 
 
@@ -1511,6 +1500,14 @@ def answer_pipeline_json(
 
     total_start = time.perf_counter()
     registry = get_registry()
+    
+    log.info(
+        "[AIS_INPUT] query='%s' skip_retrieval=%s is_complex=%s force_fallback=%s",
+        query[:80],
+        skip_retrieval,
+        is_complex,
+        force_fallback
+    )
 
     # ─────────────────────────────────────────────────────────────
     # STEP 0 — CACHE
@@ -1794,51 +1791,18 @@ def answer_pipeline_json(
     #   1. No ctx_items (fallback mode — already handled above)
     #   2. All items have source == "fallback"
     #   3. Answer contains the general-knowledge label (LLM overrode context)
-    _answer_lower = answer.lower()
-
-    _answer_opening = _answer_lower[:250]
-
-    _answer_uses_general_knowledge = any(
-        signal in _answer_opening
-        for signal in _FALLBACK_SIGNALS
-    )
-
+    # P0 FIX: Grounding based on verification verdict only, no phrase matching
     _is_grounded = (
         len(ctx_items) > 0
         and verification.verdict == "pass"
     )
 
-    if _answer_uses_general_knowledge:
-
-        detected = next(
-            (
-                s
-                for s in _FALLBACK_SIGNALS
-                if s in _answer_opening
-            ),
-            "fallback",
-        )
-        _is_grounded = False
-
-        log.info(
-            f"[Grounding] fallback detected: "
-            f"'{detected}' "
-            f"→ is_grounded=False"
-        )
-   
-
-    _answer_lower = answer.lower()
-    if "no evidence found" in _answer_lower and "however" in _answer_lower:
-        _however_pos = answer.lower().find("however")
-        if _however_pos > 0:
-            answer = answer[:_however_pos].strip()
-            _is_grounded = False
-            log.info(
-                "[Grounding] 'no evidence + however' continuation blocked — "
-                "answer truncated at 'However'"
-            )
-        else:
-            _is_grounded = False
+    log.info(
+        "[Grounding] contexts=%d verdict=%s is_grounded=%s",
+        len(ctx_items),
+        verification.verdict,
+        _is_grounded,
+    )
 
 
     final_confidence = (verification.confidence)
@@ -1871,6 +1835,14 @@ def answer_pipeline_json(
         "refinement_rounds": 0,
         "is_grounded": _is_grounded,   
     }
+
+    log.info(
+        "[AIS_OUTPUT] grounded=%s conf=%.4f contexts=%d papers=%d",
+        _is_grounded,
+        final_confidence,
+        len(ctx_items),
+        len(output["papers"])
+    )
 
 
     synthetic_output = AISOutput(

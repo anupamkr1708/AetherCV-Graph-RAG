@@ -250,12 +250,12 @@ def generate_response(system_prompt, user_prompt):
             use_cache=True,
         )
 
-    decoded = tokenizer.decode(
-        outputs[0],
+    response = tokenizer.decode(
+        outputs[0][inputs["input_ids"].shape[1]:],
         skip_special_tokens=True,
-    )
+    ).strip()
 
-    return decoded
+    return response
 
 # ============================================================
 # RUN TESTS

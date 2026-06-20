@@ -76,6 +76,28 @@ def run_chat(user_id: str,query: str,conversation_id=None,)-> dict:
                 user_id=user_id,
                 force_complex=is_followup,          # force deep reasoning on follow-ups
             )
+
+            log.info(
+                "[AGENT RAW] type=%s",
+                type(result).__name__
+            )
+
+            log.info(
+                "[AGENT RAW] confidence=%s grounded=%s mode=%s",
+                getattr(result, "confidence", None),
+                getattr(result, "is_grounded", None),
+                getattr(result, "mode", None),
+            )
+
+            log.info(
+                "[AGENT RAW] citations=%s papers=%s followups=%s insights=%s",
+                len(getattr(result, "citations", []) or []),
+                len(getattr(result, "recommended_papers", []) or []),
+                len(getattr(result, "follow_ups", []) or []),
+                len(getattr(result, "insights", []) or []),
+            )
+
+
         except Exception as e:
             log.error(f"[ChatService] Agent failed: {e}")
 
@@ -104,6 +126,20 @@ def run_chat(user_id: str,query: str,conversation_id=None,)-> dict:
         # point) instead of `result.contexts`. All three priority branches now
         # correctly read from the result object, not the local `sources` var.
         sources = getattr(result, "sources", None) or []
+
+        log.info(
+            "[CHAT_RECEIVED] "
+            "mode=%s grounded=%s "
+            "conf=%.4f citations=%s "
+            "papers=%s followups=%s insights=%s",
+            mode,
+            is_grounded,
+            confidence,
+            len(citations),
+            len(recommended_papers),
+            len(follow_ups),
+            len(insights),
+        )
 
         if not sources:
             # Priority 1: contexts (best — full text with metadata)
@@ -182,6 +218,33 @@ def run_chat(user_id: str,query: str,conversation_id=None,)-> dict:
             log.error(f"[ChatService] Usage update failed: {e}")
 
         # ── 11. FINAL RESPONSE ─────────────────────
+
+        log.info(
+            "[META SERVICE] citations=%s",
+            len(citations)
+        )
+
+        log.info(
+            "[META SERVICE] papers=%s",
+            len(recommended_papers)
+        )
+
+        log.info(
+            "[META SERVICE] followups=%s",
+            len(follow_ups)
+        )
+
+        log.info(
+            "[META SERVICE] insights=%s",
+            len(insights)
+        )
+
+        log.info(
+            "[META SERVICE] confidence=%s grounded=%s",
+            confidence,
+            is_grounded
+        )
+
         return {
             "conversation_id": conversation_id,
             "answer": answer,

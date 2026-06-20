@@ -33,7 +33,7 @@ log = logging.getLogger("GraphAgent")
 
 def _get_rs():
     """Return the retrieval_system module, imported lazily on first use."""
-    import retrieval_system as _rs  # noqa: PLC0415
+    from ai import retrieval_system as _rs # noqa: PLC0415
     return _rs
 
 
@@ -693,8 +693,18 @@ class GraphAgent:
         Returns: (augmented_chunks, GraphExpansionStats)
         No-ops when graph not loaded, chunks empty, or all candidates filtered.
         """
+
+        log.info("[GRAPH EXEC] ENTERED")
+
+
         t0     = time.perf_counter()
         stats  = GraphExpansionStats()
+
+        log.info(
+            "[GRAPH EXEC] query='%s' input_chunks=%s",
+            query[:100],
+            len(chunks),
+        )
 
         if not self._enabled or not chunks:
             return chunks, stats
@@ -713,6 +723,11 @@ class GraphAgent:
 
         seeds_in_graph = sum(1 for p in seed_papers if p in self._graph)
         stats.seed_graph_coverage = seeds_in_graph / max(len(seed_papers), 1)
+
+        log.info(
+            "[GRAPH EXEC] seed_papers=%s",
+            len(seed_papers)
+        )
 
         # 🔥 SMART SKIP: strong retrieval → skip graph
         if chunks and getattr(chunks[0], "score", 0) > 0.85:
@@ -811,6 +826,14 @@ class GraphAgent:
         stats.latency_ms         = elapsed_ms
         stats.log()
         self._rolling.record(elapsed_ms)
+
+        log.info(
+            "[GRAPH EXIT] before=%s after=%s added=%s latency=%.2fms",
+            len(chunks),
+            len(merged),
+            stats.final_chunks_added,
+            stats.latency_ms,
+        )
 
         return merged, stats
 

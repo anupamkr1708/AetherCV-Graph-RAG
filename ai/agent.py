@@ -185,7 +185,6 @@ from ai.retrieval_system import (
     compress_context,
     global_rerank,
     QueryType,
-    domain_support_score,
 )
 
 # ─────────────────────────────────────────────────────────────────────────
@@ -206,14 +205,6 @@ log = logging.getLogger("Agent")
 _RERANKER_LOCK    = threading.Lock()
 _RERANKER_TIMEOUT = 60
 
-
-_GK_SIGNALS = (
-    "based on general knowledge",
-    "based on general context",
-    "based on my training",
-    "from my training data",
-    "general overview",
-)
 
 # ─────────────────────────────────────────────────────────────────────────
 # CONFIG
@@ -639,55 +630,153 @@ def _reasoning_shape(query: str) -> dict:
         ),
     }
 
+def _term_variants(term: str) -> set[str]:
+    """Small morphology normalizer for exact token matching."""
+    term = (term or "").lower().strip()
+    variants = {term} if term else set()
+    if len(term) > 4 and term.endswith("ies"):
+        variants.add(term[:-3] + "y")
+    if len(term) > 4 and term.endswith("es"):
+        variants.add(term[:-2])
+    if len(term) > 3 and term.endswith("s"):
+        variants.add(term[:-1])
+    return variants
+
+
 def _has_entity_specific_support(
     query: str,
     chunks: list,
 ) -> bool:
     """
-    True only if at least one meaningful query token
-    appears in retrieved evidence.
+    Verifies retrieved evidence actually contains
+    meaningful query entities.
 
-    Prevents generic CV chunks from falsely grounding
-    unknown entities like PHANTOM-VL or FAKEBENCH2024.
+    Prevents:
+      PHANTOM-VL-2025
+      FAKEBENCH2024
+
+    from becoming grounded simply because generic
+    words like "architecture" or "transformer"
+    appear in retrieved chunks.
     """
 
     if not chunks:
         return False
 
-    query_tokens = {
+    raw_tokens = re.findall(r"[A-Za-z0-9][A-Za-z0-9\-]{2,}", query or "")
+    token_pairs = []
+    seen_tokens = set()
+    for raw in raw_tokens:
+        token = raw.lower()
+        if token not in seen_tokens:
+            token_pairs.append((raw, token))
+            seen_tokens.add(token)
 
-        token.lower()
-
-        for token in re.findall(
-            r"[A-Za-z0-9\\-]{3,}",
-            query,
+    salient_pairs = [
+        (raw, token)
+        for raw, token in token_pairs
+        if (
+            len(token) >= 4
+            or "-" in raw
+            or any(ch.isdigit() for ch in raw)
+            or any(ch.isupper() for ch in raw)
         )
+    ] or token_pairs
 
-    }
+    query_tokens = [token for _, token in salient_pairs]
 
     if not query_tokens:
         return False
 
-    for chunk in chunks:
+    token_count = len(query_tokens)
 
-        text = str(
+    corpus_text = " ".join(
+        str(
             getattr(
                 chunk,
                 "text",
                 "",
             )
         ).lower()
+        for chunk in chunks
+    )
 
-        overlap = sum(
-            token in text
-            for token in query_tokens
+    corpus_tokens = set(re.findall(r"[a-z0-9][a-z0-9\-]{2,}", corpus_text))
+    corpus_variants = set()
+    for token in corpus_tokens:
+        corpus_variants.update(_term_variants(token))
+
+    overlap_tokens = [
+        token
+        for token in query_tokens
+        if _term_variants(token) & corpus_variants
+    ]
+
+    log.info(
+        "[ENTITY CHECK] query='%s'",
+        query[:80],
+    )
+
+    log.info(
+        "[ENTITY CHECK] query_tokens=%s",
+        sorted(query_tokens),
+    )
+
+    log.info(
+        "[ENTITY CHECK] overlap_tokens=%s",
+        overlap_tokens,
+    )
+
+    # --------------------------------------------------
+    # STRICT MODE FOR SPECIAL TOKENS
+    # --------------------------------------------------
+
+    special_tokens = [
+        token
+        for raw, token in salient_pairs
+        if (
+            "-" in raw
+            or any(ch.isdigit() for ch in raw)
+        )
+    ]
+
+    if special_tokens:
+
+        matched_special = [
+            token
+            for token in special_tokens
+            if _term_variants(token) & corpus_variants
+        ]
+
+        supported = len(matched_special) > 0
+
+        log.info(
+            "[ENTITY CHECK] special_tokens=%s matched=%s supported=%s",
+            special_tokens,
+            matched_special,
+            supported,
         )
 
-        if overlap >= 1:
-            return True
+        return supported
 
-    return False
+    # --------------------------------------------------
+    # NORMAL RESEARCH QUERIES
+    # --------------------------------------------------
 
+    if token_count <= 2:
+        required_overlap = 1
+    else:
+        required_overlap = min(2, max(1, (token_count + 1) // 2))
+
+    supported = len(overlap_tokens) >= required_overlap
+
+    log.info(
+        "[ENTITY CHECK] overlap=%s supported=%s",
+        len(overlap_tokens),
+        supported,
+    )
+
+    return supported
 
 # ── ROUTING HELPERS ───────────────────────────────────────────────────────
 #
@@ -823,7 +912,7 @@ def _domain_score_from_embedding(
     reg,
     query: str,
     query_embedding,
-) -> float:
+) -> tuple[float, RetrievalProbe, bool]:
 
     try:
 
@@ -869,11 +958,31 @@ def _domain_score_from_embedding(
                 centroid_score
             )
 
-        support_score = (
-            domain_support_score(
-                query
+        support_score = 0.0
+        support_probe = RetrievalProbe(chunks=[])
+        support_probe_available = False
+
+        try:
+            result = retrieve_pipeline(
+                query,
+                multi_hop=False,
+                is_complex=True,
+                allow_rerank=False,
+                compress=False,
+                use_cache=False,
             )
-        )
+            chunks = list(result.chunks or [])
+            support_probe = _probe_stats(chunks)
+            support_probe_available = True
+
+            scores = [
+                max(float(getattr(c, "score", 0.0)), 0.0)
+                for c in chunks[:3]
+            ]
+            if scores:
+                support_score = float(min(float(np.mean(scores)) / 0.05, 1.0))
+        except Exception as exc:
+            log.debug(f"[Domain] support probe failed: {exc}")
 
         final_score = (
 
@@ -889,16 +998,20 @@ def _domain_score_from_embedding(
 
         )
 
-        return float(
+        return (
+            float(
 
-            min(
-                max(
-                    final_score,
-                    0.0,
-                ),
-                1.0,
-            )
+                min(
+                    max(
+                        final_score,
+                        0.0,
+                    ),
+                    1.0,
+                )
 
+            ),
+            support_probe,
+            support_probe_available,
         )
 
     except Exception as exc:
@@ -907,7 +1020,7 @@ def _domain_score_from_embedding(
             f"[Domain] failed: {exc}"
         )
 
-        return 0.0
+        return 0.0, RetrievalProbe(chunks=[]), False
 
 
 def _probe_stats(chunks: list) -> RetrievalProbe:
@@ -1017,9 +1130,9 @@ def semantic_route(
         query
          ↓ embedding (provided by caller)
          ↓ Step 1 — Semantic Prior        (centroid + clusters + corpus support)
-         ↓ Step 2 — Hard OOD Fast Exit    (no retrieval for clear OOD)
-         ↓ Step 3 — Query-Shape Shortcut  (short acronym-like → skip probe)
-         ↓ Step 4 — Retrieval Confidence Probe
+         ↓ Step 2 — Hard OOD Fast Exit
+         ↓ Step 3 — Query-Shape Shortcut  (short acronym-like → reuse support probe)
+         ↓ Step 4 — Retrieval Confidence Probe  (reuse support probe when available)
          ↓ Step 5 — Threshold Decision    (router_thresholds.json)
          ↓ Step 6 — Simple / Complex / Comparison
          ↓ final SemanticRoute
@@ -1036,13 +1149,18 @@ def semantic_route(
 
     # ── Step 1: Semantic Prior ────────────────────────────────────────────
     # centroid * 0.45 + cluster * 0.20 + corpus support * 0.35
-    # Unchanged from existing _domain_score_from_embedding.
-    semantic_score = _domain_score_from_embedding(reg, query, query_embedding)
+    # The corpus-support call already performs a no-rerank/no-compress
+    # retrieval, so keep those chunks available as the routing probe.
+    semantic_score, support_probe, support_probe_available = _domain_score_from_embedding(
+        reg,
+        query,
+        query_embedding,
+    )
 
     # ── Step 2: Hard OOD Fast Exit ────────────────────────────────────────
-    # Queries well below the calibrated hard-block threshold are rejected here
-    # before any retrieval is attempted.  This saves a full FAISS+BM25+RRF
-    # round-trip on every clearly off-topic query and cuts p95 latency.
+    # Queries below the calibrated hard-block threshold are rejected here
+    # before synthesis or decomposition.  The semantic prior has already paid
+    # for the corpus-support probe, which is reused below for in-domain routes.
     if semantic_score < hard_block:
         log.info(
             f"[ROUTE] hard_OOD semantic={semantic_score:.4f} < hard={hard_block:.4f}"
@@ -1058,8 +1176,8 @@ def semantic_route(
     # ── Step 3: Query-Shape Shortcut ─────────────────────────────────────
     # Short acronym-like queries (≤4 tokens, capitalised) routinely score
     # low in retrieval because chunk text rarely matches a 3-letter name
-    # exactly.  The semantic prior already places them in-domain, so we trust
-    # it and skip the retrieval probe entirely for these shapes.
+    # exactly.  The semantic prior already places them in-domain, so we reuse
+    # its support probe and skip a second retrieval for these shapes.
     #
     # No model names are hardcoded — only the shape is inspected.
     shape = _query_shape(query)
@@ -1072,16 +1190,31 @@ def semantic_route(
         return SemanticRoute(
             label=shortcut_label,
             domain_score=semantic_score,
-            retrieval_score=semantic_score,   # proxy; no probe was run
+            retrieval_score=semantic_score,   # shape shortcut keeps semantic proxy
             uncertainty=0.0,
-            probe=_quick_retrieval_probe(query,is_complex=False,),
+            probe=(
+                support_probe
+                if support_probe_available
+                else _quick_retrieval_probe(query, is_complex=False)
+            ),
         )
 
     # ── Step 4: Retrieval Confidence Probe ───────────────────────────────
     # Only reached when semantic prior passed AND query is not short-acronym.
     # Probe may already be provided by the caller (legacy path); if not, run it.
     if probe is None:
-        probe = _quick_retrieval_probe(query, is_complex=False)
+        if support_probe_available:
+            probe = support_probe
+            log.info(
+                "[Probe] reused support retrieval chunks=%s top=%.3f gap=%.3f entropy=%.3f ambiguity=%.3f",
+                len(probe.chunks),
+                probe.score,
+                probe.gap,
+                probe.entropy,
+                probe.ambiguity,
+            )
+        else:
+            probe = _quick_retrieval_probe(query, is_complex=False)
 
     confidence, support, gap = _compute_retrieval_confidence(probe)
 
@@ -1267,20 +1400,9 @@ def _run_single_subquery(
     shared_contexts=None,
     chat_context: str | None = None,
 ) -> SubQueryResult:
-    """
-    Production-grade sub-query runner.
-
-    Features:
-    - AIS follow-up enrichment
-    - GK leakage truncation
-    - confidence correction
-    - defensive type cleanup
-    - fail-safe outputs
-    """
-
     t0 = time.perf_counter()
-
     del shared_contexts, chat_context
+    
     try:
         result = retrieve_pipeline(
             sub_query,
@@ -1289,9 +1411,18 @@ def _run_single_subquery(
             compress=False,
             use_cache=False,
         )
+
         chunks = list(result.chunks or [])
         probe = _probe_stats(chunks)
         latency = round(time.perf_counter() - t0, 3)
+
+        log.info(
+            "[SUBQUERY] '%s' chunks=%s top_score=%.4f",
+            sub_query[:50],
+            len(chunks),
+            probe.score,
+        )
+
         if not chunks:
             return SubQueryResult(
                 sub_query=sub_query,
@@ -1491,8 +1622,9 @@ def aggregate_contexts(
 def _collect_global_chunks(
     sub_results: List[SubQueryResult],
     seed_chunks: list | None = None,
+    preserve_order: bool = False,
 ) -> list:
-    """Deduplicate retrieved chunks before the single global rerank."""
+    """Deduplicate retrieved chunks before synthesis/global rerank."""
     candidates = list(seed_chunks or [])
     for result in sub_results:
         candidates.extend(getattr(result, "chunks", []) or [])
@@ -1510,7 +1642,14 @@ def _collect_global_chunks(
         if existing is None or float(getattr(chunk, "score", 0.0)) > float(getattr(existing, "score", 0.0)):
             deduped[key] = chunk
 
-    chunks = sorted(deduped.values(), key=lambda c: float(getattr(c, "score", 0.0)), reverse=True)
+    if preserve_order:
+        chunks = list(deduped.values())
+    else:
+        chunks = sorted(
+            deduped.values(),
+            key=lambda c: float(getattr(c, "score", 0.0)),
+            reverse=True,
+        )
     log.info(f"[Aggregation] chunks={len(candidates)} deduped={len(chunks)}")
     return chunks
 
@@ -1565,17 +1704,24 @@ _SYNTH_RULES = (
     "Synthesise the partial answers and context passages below into ONE "
     "coherent, structured final answer.\n\n"
     "STRICT RULES:\n"
-    "1. Use the provided information as PRIMARY source — no hallucination of specifics.\n"
+    "1. Use the provided context as your PRIMARY source — do not hallucinate specifics.\n"
     "2. State each fact exactly once — remove all redundancy.\n"
     "3. Use numbered sections or bullets where helpful.\n"
-    "4. ABSOLUTE GROUNDING POLICY — ZERO TOLERANCE FOR MIXING:\n"
-    "   - Context present -> use ONLY what the context says. No exceptions.\n"
-    "   - If a sub-topic is NOT covered by context:\n"
-    "     -> Write: 'No evidence found in retrieved papers for [sub-topic].'\n"
-    "     -> STOP for that sub-topic. DO NOT continue with general knowledge.\n"
-    "     -> NEVER write 'However, based on general knowledge...' after a no-evidence line.\n"
-    "   - General knowledge is ONLY allowed when the entire context block is empty.\n"
-    "   - A partial grounded answer is always better than a mixed answer.\n"
+    "4. GROUNDING POLICY:\n"
+    "   - Retrieved context present means evidence-only mode is active.\n"
+    "     General-knowledge mode is disabled for the entire answer.\n"
+    "   - Answer each sub-topic using only what the retrieved context supports.\n"
+    "   - If the context covers a sub-topic well, answer it fully and precisely.\n"
+    "   - If the context does not cover a sub-topic, briefly note that the available\n"
+    "     context does not contain sufficient information for that part, then continue\n"
+    "     with any other sub-topics that ARE supported. Do not stop the entire answer.\n"
+    "   - If all retrieved context is weak or indirect, say that directly and summarize\n"
+    "     only the evidence that is actually present. Do not add external background.\n"
+    "   - A supported sub-topic must be answered regardless of whether other sub-topics\n"
+    "     lack evidence. Never let an unsupported section invalidate a supported one.\n"
+    "   - Do NOT invent facts, citations, or experimental numbers not in the context.\n"
+    "   - Do NOT mix general knowledge into a context-grounded answer.\n"
+    "   - Do NOT pivot from an evidence gap into an unsupported explanation.\n"
     "5. Target 150–300 words unless more depth is genuinely needed.\n"
     "6. Do NOT reference 'partial answer', 'sub-question', or 'Step N'.\n"
     "7. Do NOT generate fake paper citations or experimental results.\n"
@@ -1681,6 +1827,12 @@ def _build_paper_scores(sub_results: List[SubQueryResult]) -> List[dict]:
             score = r.confidence * (1.0 / (i + 1))
             paper_scores[paper]    = paper_scores.get(paper, 0.0) + score
             paper_contexts.setdefault(paper, []).append(ctx[:200])
+    
+    log.info(
+        "[PAPER SCORE BUILD] "
+        "papers=%s",
+        list(paper_scores.keys())[:10]
+    )
 
     if not paper_scores:
         return []
@@ -1755,6 +1907,17 @@ def structure_output(
     # ══════════════════════════════════════════════════════════════════════
     # GUARD: ungrounded answers → no structured generation (no hallucination risk)
     # ══════════════════════════════════════════════════════════════════════
+    
+    log.info(
+        "[STRUCTURE ENTER] "
+        "grounded=%s "
+        "contexts=%s "
+        "sub_results=%s",
+        is_grounded,
+        len(contexts),
+        len(sub_results),
+    )
+
     if not is_grounded:
         log.info("[structure_output] is_grounded=False → skip LLM, follow_ups only")
         return {
@@ -1789,11 +1952,37 @@ def structure_output(
     # ══════════════════════════════════════════════════════════════════════
     paper_data = _build_paper_scores(sub_results)
 
+    log.info(
+        "[STRUCT INPUT] papers=%s valid_subresults=%s contexts=%s",
+        len(paper_data),
+        len([
+            r for r in sub_results
+            if not r.failed
+        ]),
+        len(contexts),
+    )
+    
+    log.info(
+        "[META_SOURCE] papers=%d contexts=%d answer_len=%d",
+        len(paper_data),
+        len(contexts),
+        len(answer)
+    )
+
     # Only include papers that actually exist in sub_results to prevent hallucination
     valid_paper_ids: set[str] = set()
+
     for r in sub_results:
         if not r.failed:
             valid_paper_ids.update(p for p in r.papers if p and p != "unknown")
+
+    log.info(
+        "[STRUCT INPUT DEBUG] "
+        "paper_data=%s "
+        "valid_paper_ids=%s",
+        len(paper_data),
+        len(valid_paper_ids),
+    )
 
     # Context block: traceable by paper_id
     _ctx_lines: list[str] = []
@@ -1814,11 +2003,25 @@ def structure_output(
     ctx_block = "\n\n".join(_ctx_lines) or "(no context available)"
 
     # Paper block: ranked list the LLM is allowed to cite from
+
+    log.info(
+        "[PAPER FILTER] "
+        "paper_data=%s "
+        "valid_ids=%s",
+        len(paper_data),
+        len(valid_paper_ids),
+    )
+
     paper_block = "\n".join(
         f"- {p['paper_id']} (relevance: {p['relevance_score']:.4f}): {p['snippet'][:150]}"
         for p in paper_data
         if p["paper_id"] in valid_paper_ids   # only real papers
     ) or "(no papers retrieved)"
+
+    log.info(
+        "[PAPER BLOCK] %s",
+        paper_block[:1000],
+    )
 
     # ══════════════════════════════════════════════════════════════════════
     # PROMPT — robust, grounded, anti-hallucination
@@ -1891,6 +2094,21 @@ def structure_output(
     structured: dict = {}
 
     try:
+        log.info(
+            "[STRUCT LLM] "
+            "answer_len=%s "
+            "paper_ids=%s",
+            len(answer),
+            len(valid_paper_ids),
+        )
+        log.info("[PAPER CANDIDATES] unique_valid=%s", len(valid_paper_ids))
+
+        log.info(
+            "[STRUCT LLM INPUT] "
+            "papers=%s",
+            paper_block[:1000],
+        )
+
         raw = call_llm(prompt, max_tokens=600, temperature=0.10)
 
         # Strip markdown fences (```json ... ``` or ``` ... ```)
@@ -1902,6 +2120,11 @@ def structure_output(
         raw = re.sub(r'\\([^"\\/bfnrtu])', r'\1', raw)
 
         structured = _json.loads(raw)
+
+        log.info(
+            "[STRUCT RAW OUTPUT] %s",
+            raw[:1500]
+        )
 
         # Ensure all keys present with correct types
         for key, default in (
@@ -1933,6 +2156,7 @@ def structure_output(
             f"followups={len(structured['follow_ups'])}"
         )
 
+
     except Exception as exc:
         log.warning(f"[structure_output] LLM/parse failed: {exc} — using safe fallback")
         structured = {
@@ -1950,6 +2174,18 @@ def structure_output(
         _STRUCTURE_CACHE.move_to_end(_cache_key)
         if len(_STRUCTURE_CACHE) > _STRUCTURE_CACHE_MAX:
             _STRUCTURE_CACHE.popitem(last=False)
+
+    log.info(
+        "[STRUCTURE EXIT] "
+        "citations=%s "
+        "papers=%s "
+        "followups=%s "
+        "insights=%s",
+        len(structured.get("citations", [])),
+        len(structured.get("recommended_papers", [])),
+        len(structured.get("follow_ups", [])),
+        len(structured.get("insights", [])),
+    )
 
     return structured
 
@@ -2054,9 +2290,6 @@ def _simple_rag(query: str, t0: float, chat_context: str | None = None, force_ge
 
         is_grounded = result.get("is_grounded", True)
 
-        if any(s in answer.lower() for s in _GK_SIGNALS):
-            is_grounded = False
-
         if not contexts:
             is_grounded = False
 
@@ -2070,12 +2303,34 @@ def _simple_rag(query: str, t0: float, chat_context: str | None = None, force_ge
             sections=[],
         )]
 
+        log.info(
+            "[STRUCTURE INPUT] "
+            "grounded=%s "
+            "contexts=%s "
+            "answer_len=%s",
+            is_grounded,
+            len(contexts),
+            len(answer.strip()),
+        )
+
         structured = structure_output(
             answer,
             contexts[:4],
             fake_sr,
             query,
             is_grounded=is_grounded,
+        )
+
+        log.info(
+            "[STRUCTURE OUTPUT] "
+            "citations=%s "
+            "papers=%s "
+            "followups=%s "
+            "insights=%s",
+            len(structured.get("citations", [])),
+            len(structured.get("recommended_papers", [])),
+            len(structured.get("follow_ups", [])),
+            len(structured.get("insights", [])),
         )
 
         output = AgentOutput(
@@ -2097,6 +2352,20 @@ def _simple_rag(query: str, t0: float, chat_context: str | None = None, force_ge
         # empty/error answers and the "no papers found" sentinel string.
         if not chat_context:
             _set_agent_cache(normalize_query(query), chat_context, output)
+
+            log.info(
+                "[SIMPLE_RAG_RETURN] "
+                "grounded=%s conf=%.4f "
+                "contexts=%s papers=%s "
+                "citations=%s followups=%s insights=%s",
+                output.is_grounded,
+                output.confidence,
+                len(contexts),
+                len(output.recommended_papers),
+                len(output.citations),
+                len(output.follow_ups),
+                len(output.insights),
+            )
 
         return output
 
@@ -2173,6 +2442,10 @@ def agent_pipeline(
         "synth_ms": 0.0,
     }
     query = (query or "").strip()
+    log.info(
+        "[AGENT ENTRY] query='%s'",
+        query[:120],
+    )
     history = history or []
     del history
 
@@ -2258,6 +2531,19 @@ def agent_pipeline(
         semantic_query,
         query_embedding,
     )
+    log.info(
+        "[ROUTE RESULT] "
+        "label=%s "
+        "domain=%.4f "
+        "retrieval=%.4f "
+        "uncertainty=%.4f "
+        "probe_chunks=%s",
+        route.label,
+        route.domain_score,
+        route.retrieval_score,
+        route.uncertainty,
+        len(route.probe.chunks),
+    )
     probe = route.probe          # populated by routing; empty for OOD/shortcut
     timers["routing_ms"] += _stage_ms(stage)
 
@@ -2327,7 +2613,14 @@ def agent_pipeline(
     candidates = _collect_global_chunks(
         sub_results,
         seed_chunks=probe.chunks if route.label == "simple" else None,
+        preserve_order=route.label == "simple",
     )
+    log.info(
+        "[GLOBAL CHUNKS] "
+        "candidate_chunks=%s",
+        len(candidates),
+    )
+
     if not candidates:
         result = _fallback_output(query, route.label, t0)
         _log_stage_timers(timers, t0)
@@ -2346,6 +2639,20 @@ def agent_pipeline(
             top_k=CFG.MAX_CONTEXTS_GLOBAL,
             confidence_threshold=CFG.GLOBAL_RERANK_CONF_THRESHOLD,
         )
+        log.info(
+            "[GLOBAL RERANK] "
+            "count=%s "
+            "top_score=%.4f",
+            len(final_chunks),
+            float(
+                getattr(
+                    final_chunks[0],
+                    "score",
+                    0.0,
+                )
+            ) if final_chunks else 0.0,
+        )
+
     else:
         final_chunks = candidates[: CFG.MAX_CONTEXTS_GLOBAL]
         log.info("[GlobalRerank] skipped high-confidence evidence")
@@ -2354,6 +2661,11 @@ def agent_pipeline(
     # Stage 12: grounded synthesis. If there is no grounded context, fallback only.
     stage = time.perf_counter()
     contexts = compress_context(semantic_query, final_chunks, reg)
+    log.info(
+        "[CONTEXT COMPRESS] chunks=%s contexts=%s",
+        len(final_chunks),
+        len(contexts),
+    )
     if not contexts:
         result = _fallback_output(query, route.label, t0)
         timers["synth_ms"] += _stage_ms(stage)
@@ -2374,30 +2686,73 @@ def agent_pipeline(
         final_chunks,
     )
 
-    is_grounded = (
+    # Grounding is primarily determined by whether evidence exists.
+    # Entity support is advisory: a weak entity match lowers confidence
+    # but does not veto a grounded answer when contexts are present.
+    # This prevents the failure mode where retrieval succeeds (coverage=0.8)
+    # but entity tokenisation mismatch marks the answer as ungrounded.
+    is_grounded = bool(contexts)
 
-        bool(contexts)
+    # When entity support is absent, cap confidence to signal lower certainty
+    # without discarding the retrieved evidence or suppressing metadata.
+    _entity_penalty = not entity_supported
 
-        and entity_supported
+    log.info(
+       "[GROUNDING INIT] "
+       "contexts=%s "
+       "entity_supported=%s "
+       "grounded=%s "
+       "entity_penalty=%s",
+       len(contexts),
+       entity_supported,
+       is_grounded,
+       _entity_penalty,
+    )
+    
+    log.info(
+        "[GROUNDING:BEFORE_AIS] grounded=%s entity_support=%s",
+        is_grounded,
+        entity_supported
+    )
+    
 
+    # P0 FIX: Phrase-based grounding removed — trust AIS verification only
+    log.info(
+        "[ANSWER DEBUG] %s",
+        answer[:500]
     )
 
-    if any(
-        s in answer.lower()
-        for s in _GK_SIGNALS
-    ):
-        is_grounded = False
-
-
-    if "no evidence found" in answer.lower():
-        is_grounded = False
+    log.info(
+        "[CONF INPUT] "
+        "grounded=%s "
+        "chunks=%s",
+        is_grounded,
+        len(final_chunks),
+    )
 
     confidence = _confidence_from_chunks(final_chunks) if is_grounded else CFG.FALLBACK_CONFIDENCE
+
+    # Advisory entity penalty: reduce confidence when query entities are
+    # not matched in corpus text, but do not collapse it to FALLBACK.
+    # Special-token queries (e.g. PHANTOM-VL-2025) where the entity is
+    # genuinely absent will still produce low confidence naturally because
+    # retrieval scores and coverage will be low.
+    if _entity_penalty and is_grounded:
+        confidence = max(confidence * 0.80, CFG.FALLBACK_CONFIDENCE + 0.05)
+        log.info("[CONF ENTITY PENALTY] entity_unsupported → conf adjusted to %.4f", confidence)
+    
+    log.info(
+        "[CONFIDENCE:BEFORE_AIS] conf=%.4f grounded=%s",
+        confidence,
+        is_grounded
+    )
+    
     if not is_grounded:
         confidence = min(confidence, CFG.FALLBACK_CONFIDENCE)
 
     # Stage 13: structured output only for sufficiently substantive grounded answers.
     structured = {"insights": [], "recommended_papers": [], "citations": [], "follow_ups": []}
+    log.info("[STRUCTURE GATE] grounded=%s answer_len=%s",is_grounded,len(answer))
     if is_grounded and len(answer.strip()) >= CFG.STRUCTURE_MIN_ANSWER_CHARS:
         structured = structure_output(
             answer,
@@ -2406,8 +2761,23 @@ def agent_pipeline(
             query,
             is_grounded=True,
         )
+    else:
+       # Always generate follow-ups — they don't require grounding
+       structured["follow_ups"] = _generate_followups_only(query)
 
     final_papers = list(dict.fromkeys(c.paper_id for c in final_chunks if getattr(c, "paper_id", None)))
+    log.info(
+        "[META BEFORE OUTPUT] "
+        "citations=%s "
+        "papers=%s "
+        "followups=%s "
+        "insights=%s",
+        len(structured.get("citations", [])),
+        len(structured.get("recommended_papers", [])),
+        len(structured.get("follow_ups", [])),
+        len(structured.get("insights", [])),
+    )
+
     result = AgentOutput(
         query=query,
         mode="multi_step_agent" if route.label == "complex" else "simple_rag",
@@ -2430,6 +2800,32 @@ def agent_pipeline(
         _set_agent_cache(query, None, result)
 
     _log_stage_timers(timers, t0)
+
+    log.info(
+        "[AGENT FINAL] "
+        "mode=%s "
+        "grounded=%s "
+        "conf=%.4f "
+        "citations=%s "
+        "papers=%s "
+        "followups=%s "
+        "insights=%s",
+        result.mode,
+        result.is_grounded,
+        result.confidence,
+        len(result.citations),
+        len(result.recommended_papers),
+        len(result.follow_ups),
+        len(result.insights),
+    )
+    
+    log.info(
+        "[OUTPUT] grounded=%s conf=%.4f citations=%d papers=%d",
+        result.is_grounded,
+        result.confidence,
+        len(result.citations),
+        len(result.recommended_papers)
+    )
     return result
 
 
