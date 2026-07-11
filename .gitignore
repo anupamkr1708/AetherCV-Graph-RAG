@@ -93,3 +93,5 @@ scripts/benchmark_health.json
 scripts/benchmark_results.json
 scripts/benchmark_summary.csv
 scripts/failure_pack.md
+docs/frontend/
+docs/product/

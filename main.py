@@ -4,11 +4,11 @@ main.py — FastAPI server for Autonomous AI Research System
 
 # ── OFFLINE FLAGS ──────────────────────────────────────────────────────────
 import os
-os.environ["TRANSFORMERS_OFFLINE"] = "1"
-os.environ["HF_HUB_OFFLINE"] = "1"
-os.environ["HF_DATASETS_OFFLINE"] = "1"
-os.environ["HF_EVALUATE_OFFLINE"] = "1"
-os.environ["DATASETS_OFFLINE"] = "1"
+# os.environ["TRANSFORMERS_OFFLINE"] = "1"
+# os.environ["HF_HUB_OFFLINE"] = "1"
+# os.environ["HF_DATASETS_OFFLINE"] = "1"
+# os.environ["HF_EVALUATE_OFFLINE"] = "1"
+# os.environ["DATASETS_OFFLINE"] = "1"
 os.environ["TOKENIZERS_PARALLELISM"] = "false"
 
 import asyncio

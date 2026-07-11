@@ -26,9 +26,9 @@ services:
     healthcheck:
       test: ["CMD", "/app/deployment/healthcheck.sh"]
       interval: 30s
-      timeout: 10s
-      start_period: 180s
-      retries: 5
+      timeout: 15s
+      start_period: 480s
+      retries: 10
     networks:
       - arxiv-rag
 

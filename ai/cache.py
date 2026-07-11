@@ -25,9 +25,12 @@ sem_misses = 0
 # CONFIG
 # =============================================================================
 
-REDIS_HOST  = "localhost"
-REDIS_PORT  = 6379
-REDIS_DB    = 0
+import os
+
+REDIS_HOST = os.getenv("REDIS_HOST", "localhost")
+REDIS_PORT = int(os.getenv("REDIS_PORT", "6379"))
+REDIS_DB = int(os.getenv("REDIS_DB", "0"))
+REDIS_PASSWORD = os.getenv("REDIS_PASSWORD")
 
 DEFAULT_TTL = 3600      # 1 hour
 EMBED_DIM   = 768       # BGE-base dimension — used to validate reconstructed embs
@@ -57,6 +60,7 @@ class RedisClient:
                     host=REDIS_HOST,
                     port=REDIS_PORT,
                     db=REDIS_DB,
+                    password=REDIS_PASSWORD or None,
                     decode_responses=True,
                     max_connections=50,
                     socket_timeout=2,

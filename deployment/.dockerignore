@@ -1,14 +1,58 @@
+# Python
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
+*$py.class
+
+# Virtual environments
 venv/
 .venv/
-mlruns/
-datasets/pdfs/
-archive/
+
+# Git
 .git/
-tests/
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# Notebook
+.ipynb_checkpoints/
+
+# Logs
 *.log
 terminal_logs.md
+
+# Database
 *.db
+*.sqlite
+*.sqlite3
+
+# Testing
+tests/
+
+# ML artifacts
+mlruns/
+wandb/
+tensorboard/
+
+# Local datasets
+datasets/pdfs/
+archive/
+
+# Documentation
+docs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.*
+
+# Docker
+docker-compose.override.yml
