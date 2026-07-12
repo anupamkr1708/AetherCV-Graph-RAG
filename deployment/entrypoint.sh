@@ -73,7 +73,7 @@ fi
 echo "[entrypoint] Starting API..."
 exec gunicorn main:app \
     --worker-class uvicorn.workers.UvicornWorker \
-    --workers "${WEB_CONCURRENCY:-2}" \
+    --workers "${WEB_CONCURRENCY:-1}" \
     --bind "0.0.0.0:${PORT:-8000}" \
     --timeout 300 \
     --keep-alive 5 \

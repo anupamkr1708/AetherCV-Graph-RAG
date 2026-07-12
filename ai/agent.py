@@ -199,14 +199,6 @@ logging.basicConfig(
 log = logging.getLogger("Agent")
 
 # ─────────────────────────────────────────────────────────────────────────
-# GLOBAL CROSS-ENCODER LOCK
-# ─────────────────────────────────────────────────────────────────────────
-
-_RERANKER_LOCK    = threading.Lock()
-_RERANKER_TIMEOUT = 60
-
-
-# ─────────────────────────────────────────────────────────────────────────
 # CONFIG
 # ─────────────────────────────────────────────────────────────────────────
 
@@ -274,11 +266,6 @@ def _submit_background(fn, *args, **kwargs) -> Future | None:
     except Exception as exc:
         log.debug(f"Background task submit failed (non-fatal): {exc}")
         return None
-
-# ── Registry warmup flag (process-level) ─────────────────────────────────
-_registry_warmed    = False
-_registry_warm_lock = threading.Lock()
-
 
 # ─────────────────────────────────────────────────────────────────────────
 # DATA TYPES
@@ -495,51 +482,6 @@ def _get_memory(user_id: str | None) -> ConversationMemory:
             _MEMORY_STORE[key] = ConversationMemory()
 
         return _MEMORY_STORE[key]
-
-# ─────────────────────────────────────────────────────────────────────────
-# REGISTRY WARMUP
-# ─────────────────────────────────────────────────────────────────────────
-
-def _warmup_registry() -> float:
-    """
-    Loads ModelRegistry, reranker, and GraphAgent singleton in the MAIN thread
-    before workers start. Returns seconds taken (0.0 on subsequent calls).
-    """
-    global _registry_warmed
-    with _registry_warm_lock:
-        if _registry_warmed:
-            return 0.0
-        t0 = time.perf_counter()
-        log.info("Pre-warming ModelRegistry in main thread ...")
-        reg = get_registry()
-
-        def _bg_warm_reranker():
-            try:
-                with _RERANKER_LOCK:
-                    reg.get_reranker()
-                log.info("Reranker pre-warmed (background thread).")
-            except Exception as e:
-                log.warning(f"Reranker background warmup failed (non-fatal): {e}")
-
-        _submit_background(_bg_warm_reranker)
-        log.info("Reranker warmup dispatched to shared background executor (~6s).")
-
-        try:
-            _GraphAgent()
-            log.info("GraphAgent pre-warmed.")
-        except Exception as e:
-            log.warning(f"GraphAgent pre-warm failed (non-fatal): {e}")
-
-        elapsed = round(time.perf_counter() - t0, 2)
-        _registry_warmed = True
-        log.info(f"Registry + reranker warm in {elapsed}s")
-        return elapsed
-
-
-def _compute_timeout() -> int:
-    """Dynamic per-future timeout: longer on first (cold) run."""
-    return CFG.SUB_QUERY_TIMEOUT_WARM if _registry_warmed else CFG.SUB_QUERY_TIMEOUT_COLD
-
 
 # ─────────────────────────────────────────────────────────────────────────
 # MODULE 1 — QUERY ROUTER
@@ -1367,9 +1309,6 @@ def decompose_query(query: str) -> List[str]:
 
 # Sub-query caching caused cache fragmentation and stale partial answers.
 # Agent cache + AIS cache are sufficient.
-
-
-from ai.graph_agent import GraphAgent as _GraphAgent
 
 
 def _normalise_shared_contexts(contexts) -> list | None:
