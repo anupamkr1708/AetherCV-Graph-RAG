@@ -8,13 +8,22 @@ Two phases, split along "required for every request" vs "optional / lazy":
                         and are needed for EVERY retrieval call. Blocking —
                         call this before the server accepts traffic.
 
-  warm_background()  — CrossEncoder reranker, GraphAgent, Redis connectivity
-                        check, LLM (Groq) connection prime. None of these
-                        are required for a request to succeed (all of them
-                        are already lazily-loaded / fail-open inside
-                        ai.retrieval_system and ai.graph_agent). Safe to run
-                        AFTER the server has already started accepting
-                        traffic.
+  warm_background()  — GraphAgent, Redis connectivity check, LLM (Groq)
+                        connection prime, plus a query-embedding cache
+                        pre-warm. None of these are required for a request
+                        to succeed (all of them are already lazily-loaded /
+                        fail-open inside ai.retrieval_system and
+                        ai.graph_agent). Safe to run AFTER the server has
+                        already started accepting traffic.
+
+                        NOTE: this deliberately does NOT force-load the
+                        CrossEncoder reranker. It used to (via
+                        ModelRegistry.warmup()), which guaranteed a
+                        ~1.1-1.5GB allocation on every single restart —
+                        fatal on memory-constrained deployments (see the
+                        OOM/502 incident report). The reranker now loads
+                        purely on first real demand, or never at all if
+                        AGENT_SKIP_RERANKER=1 is set.
 
 warm_all() is kept as a thin convenience wrapper (critical + background, in
 sequence) for any caller that wants the previous fully-synchronous,
@@ -88,17 +97,23 @@ def warm_background() -> dict:
     from ai.retrieval_system import get_registry
     registry = get_registry()  # already initialized by warm_critical(); no-op here
 
-    # 1. Reranker (CrossEncoder) + sample query embeds.
-    #    This is ModelRegistry.warmup()'s existing, unchanged behavior —
-    #    only WHEN it's called has moved (background instead of blocking).
+    # 1. Sample-query embedding cache pre-warm. Uses the already-resident
+    #    embed model — NOT the reranker. registry.warmup() used to also
+    #    force-load the CrossEncoder here; that call was removed (see
+    #    ai/retrieval_system.py's ModelRegistry.warmup() and the OOM/502
+    #    incident report) because it guaranteed a ~1.1-1.5GB allocation on
+    #    every single restart, which is fatal on memory-constrained
+    #    deployments. The reranker now loads only on first real demand from
+    #    an actual complex+low-confidence query, or never if
+    #    AGENT_SKIP_RERANKER=1 is set.
     t0 = time.perf_counter()
     try:
         registry.warmup()
-        timings["reranker_s"] = round(time.perf_counter() - t0, 2)
-        log.info(f"[Startup] Reranker + sample queries warm in {timings['reranker_s']}s (background)")
+        timings["sample_embed_s"] = round(time.perf_counter() - t0, 2)
+        log.info(f"[Startup] Sample query cache warm in {timings['sample_embed_s']}s (background)")
     except Exception as e:
-        log.warning(f"[Startup] Reranker warmup failed (non-fatal): {e}")
-        timings["reranker_s"] = -1
+        log.warning(f"[Startup] Sample query warmup failed (non-fatal): {e}")
+        timings["sample_embed_s"] = -1
 
     # 2. GraphAgent singleton
     t0 = time.perf_counter()
