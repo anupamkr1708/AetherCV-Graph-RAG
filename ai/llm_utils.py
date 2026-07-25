@@ -37,15 +37,15 @@ log = logging.getLogger("LLMUtils")
 
 # Model priority: highest TPM first
 _MODEL_PRIORITY = [
-    "meta-llama/llama-4-scout-17b-16e-instruct",   # 30K TPM
-    "llama-3.3-70b-versatile",                      # 12K TPM
-    "llama-3.1-8b-instant",                         # 6K TPM
+    "openai/gpt-oss-120b",   # 30K TPM
+    "openai/gpt-oss-20b",                      # 12K TPM
+    "qwen/qwen3.6-27b",                         # 6K TPM
 ]
 
 _TPM_BUDGETS = {
-    "meta-llama/llama-4-scout-17b-16e-instruct": 25500,  # 85% of 30K
-    "llama-3.3-70b-versatile":                   10200,  # 85% of 12K
-    "llama-3.1-8b-instant":                       5100,  # 85% of 6K
+    "openai/gpt-oss-120b":                  7200,  # 85% of 8K
+    "openai/gpt-oss-20b":                    7200,  # 85% of 8K
+    "qwen/qwen3.6-27b":                       7200,  # 85% of 8K
 }
 
 # AIS generation settings
@@ -208,14 +208,31 @@ def call_llm(
     temperature: float = AIS_TEMPERATURE,
     retries: int = 2,
     task_type: str = "ais",
+    response_format: Optional[dict] = None,
+    reasoning_effort: Optional[str] = None,
 ) -> str:
+    """
+    response_format: pass {"type": "json_object"} to force the provider's
+        grammar-constrained JSON mode instead of relying on prompt-only
+        compliance + regex post-processing. Opt-in, backward compatible —
+        omitted (None) for all pre-existing call sites, so behaviour is
+        unchanged unless a caller explicitly requests it.
+    reasoning_effort: for reasoning-capable models (openai/gpt-oss-*),
+        bounds how many tokens are spent on hidden chain-of-thought before
+        the model emits final content. "low" leaves more of max_tokens
+        available for the actual answer. Opt-in; only sent to the API when
+        not None, so unrelated call sites are unaffected.
+    Provenance: added 2026-07-24 as part of Workstream Zero (structured-
+        output JSON regression) — see Production Recovery & Implementation
+        Specification, ai/agent.py::structure_output().
+    """
 
     client = get_groq_client()
     estimated = _estimate_tokens(prompt, max_tokens)
 
     # 🔥 MODEL SELECTION
     if task_type == "ragas":
-        models = ["llama-3.1-8b-instant"]   # ✅ FIXED MODEL (FAST + STABLE)
+        models = ["openai/gpt-oss-20b"]   # ✅ FIXED MODEL (FAST + STABLE)
         temperature = 0.0                  # deterministic
         max_tokens = min(max_tokens, 80)   # keep small
     else:
@@ -228,12 +245,19 @@ def call_llm(
             try:
                 limiter.acquire(estimated)
 
+                _extra_kwargs = {}
+                if response_format is not None:
+                    _extra_kwargs["response_format"] = response_format
+                if reasoning_effort is not None:
+                    _extra_kwargs["reasoning_effort"] = reasoning_effort
+
                 resp = client.chat.completions.create(
                     model=model,
                     messages=[{"role": "user", "content": prompt}],
                     max_tokens=max_tokens,
                     temperature=temperature,
                     timeout=30,
+                    **_extra_kwargs,
                 )
 
                 content = (resp.choices[0].message.content or "").strip()

@@ -25,16 +25,6 @@ import os
 # os.environ.setdefault("HF_HUB_OFFLINE", "1")
 # os.environ.setdefault("HF_DATASETS_OFFLINE", "1")
 os.environ.setdefault("GIT_PYTHON_REFRESH", "quiet")
-
-# Emergency kill-switch for the CrossEncoder reranker on memory-constrained
-# deployments. ai/agent.py's AgentConfig already defines AGENT_SKIP_RERANKER
-# and prints it in CLI diagnostics ("set AGENT_SKIP_RERANKER=1 to skip
-# CrossEncoder"), but nothing ever actually checked it — the flag was
-# silently non-functional. Reading the same env var here (rather than
-# importing ai.agent, which would create a circular import) keeps this a
-# single, independent, honest toggle. Defaults to "0" — unless an operator
-# explicitly opts in, behavior is unchanged.
-SKIP_RERANKER = os.environ.get("AGENT_SKIP_RERANKER", "0") == "1"
 # ─────────────────────────────────────────────────────────────────────────────
 
 import faiss
@@ -389,10 +379,6 @@ class ModelRegistry:
 
     def get_reranker(self):
         """Double-checked locking — loads CrossEncoder ONCE per process."""
-        if SKIP_RERANKER:
-            raise RuntimeError(
-                "Reranker disabled via AGENT_SKIP_RERANKER=1 — refusing to load CrossEncoder."
-            )
         if self.reranker is None:
             with self._reranker_lock:
                 if self.reranker is None:
@@ -408,8 +394,7 @@ class ModelRegistry:
     def cached_query_embed(self, text: str):
         return self.embed_model.encode(
             [BGE_QUERY_PREFIX + text],
-            normalize_embeddings=True,
-            show_progress_bar=False,
+            normalize_embeddings=True
         )[0]
 
     def embed_queries(self, queries: list[str]) -> np.ndarray:
@@ -455,16 +440,6 @@ class ModelRegistry:
         return np.array([r for _, r in results])
 
     def warmup(self):
-        """
-        Pre-warms the query-embedding cache using the already-resident embed
-        model. Deliberately does NOT touch the reranker anymore (see the
-        OOM/502 incident report) — forcing the CrossEncoder to construct on
-        every single process start turns an occasional, request-triggered
-        ~1.1-1.5GB allocation into a guaranteed one on every restart, which
-        is fatal on memory-constrained deployments. The reranker now loads
-        purely on first real demand from rerank()/global_rerank() below, or
-        never at all if AGENT_SKIP_RERANKER=1 is set.
-        """
         sample_queries = [
             "research concept overview",
             "model architecture method",
@@ -472,6 +447,20 @@ class ModelRegistry:
         ]
         for q in sample_queries:
             self.cached_query_embed(q)
+
+
+        try:
+            self.get_reranker()
+
+            log.info(
+                "Reranker pre-warmed."
+            )
+
+        except Exception as e:
+
+            log.warning(
+                f"Reranker warmup failed: {e}"
+            )
 
 
 # ─────────────────────────────────────────────

@@ -87,7 +87,10 @@ training/outputs/
 training/adapters/
 training/logs/
 tests/logs/
-frontend/
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+frontend/.vite/
 scripts/audit_summary.md
 scripts/benchmark_health.json
 scripts/benchmark_results.json

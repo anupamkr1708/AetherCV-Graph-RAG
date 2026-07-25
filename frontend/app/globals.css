@@ -1,0 +1,140 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+:root.dark {
+  --surface-base: #0a0b10;
+  --surface-raised: #131420;
+  --surface-card: #1b1c2b;
+  --surface-card-hover: #212236;
+  --surface-overlay: rgba(19, 20, 32, 0.72);
+  --border-hairline: rgba(255, 255, 255, 0.08);
+  --text-primary: #f4f0e6;
+  --text-secondary: #a8a9be;
+  --text-tertiary: #6b6c82;
+
+  --accent-indigo: #4a3fcf;
+  --accent-violet: #8b6ff0;
+  --accent-blue: #5e86d6;
+
+  --state-grounded: #5fb6a6;
+  --state-caution: #d9a55b;
+  --state-danger: #d07868;
+}
+
+:root.light {
+  --surface-base: #f6f5f1;
+  --surface-raised: #ffffff;
+  --surface-card: #ffffff;
+  --surface-card-hover: #f1effe;
+  --surface-overlay: rgba(255, 255, 255, 0.78);
+  --border-hairline: rgba(15, 15, 25, 0.1);
+  --text-primary: #17181f;
+  --text-secondary: #4d4e60;
+  --text-tertiary: #7a7b8c;
+
+  --accent-indigo: #3d33b8;
+  --accent-violet: #6f4fe0;
+  --accent-blue: #3f66c2;
+
+  --state-grounded: #2f8a76;
+  --state-caution: #a9782f;
+  --state-danger: #b5493a;
+}
+
+* {
+  border-color: var(--border-hairline);
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+html.light {
+  color-scheme: light;
+}
+
+body {
+  background-color: var(--surface-base);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  transition: background-color 240ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    color 240ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+::selection {
+  background-color: rgba(139, 111, 240, 0.32);
+  color: var(--text-primary);
+}
+
+/* Visible keyboard focus everywhere — a soft ring that follows each
+   element's own radius rather than a fixed rectangular outline. */
+:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--surface-base), 0 0 0 4px rgba(139, 111, 240, 0.65);
+  transition: box-shadow 140ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* Scrollbars tuned to the surface palette */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background-color: rgba(168, 169, 190, 0.2);
+  border-radius: 999px;
+  border: 3px solid transparent;
+  background-clip: padding-box;
+  transition: background-color 160ms ease-out;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(168, 169, 190, 0.38);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Reusable eyebrow / label treatment — kept identical everywhere it's used. */
+.text-eyebrow {
+  font-family: var(--font-plex-sans);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+}
+
+.shimmer-bg {
+  background: linear-gradient(
+    100deg,
+    var(--surface-card) 30%,
+    var(--surface-card-hover) 50%,
+    var(--surface-card) 70%
+  );
+  background-size: 220% 100%;
+}
+
+/* A restrained inner top-highlight, layered under Tailwind's elevation
+   shadows to read as considered depth rather than a flat drop shadow. */
+.edge-highlight {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 120ms !important;
+    scroll-behavior: auto !important;
+  }
+}

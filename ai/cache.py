@@ -49,8 +49,24 @@ class RedisClient:
     _client: Optional[redis.Redis] = None
     _pool: Optional[redis.ConnectionPool] = None
 
+    # Circuit-breaker cooldown. Provenance (2026-07-24, Workstream Zero-B):
+    # observed in production — when REDIS_HOST does not resolve (DNS
+    # failure, not a connect-timeout, so socket_connect_timeout=2 does not
+    # bound it), every single cache touchpoint of every request repeated a
+    # ~5-10s reconnect-and-retry penalty for the entire session, inflating
+    # per-request latency ~6x (9.5s -> 58-64s) with no functional benefit
+    # (Redis was never coming back up mid-session). This does not fix a
+    # down Redis — it stops re-paying full DNS-resolution cost on every
+    # touchpoint once we already know it's down within the last
+    # _COOLDOWN_S seconds. Real fix is operational: verify REDIS_HOST
+    # resolves in the deployment network.
+    _last_failure_ts: float = 0.0
+    _COOLDOWN_S: float = 30.0
+
     @classmethod
     def get(cls) -> Optional[redis.Redis]:
+        if cls._client is None and (time.time() - cls._last_failure_ts) < cls._COOLDOWN_S:
+            return None
         if cls._client is None:
             try:
                 from redis import ConnectionPool
@@ -76,12 +92,20 @@ class RedisClient:
             except Exception as e:
                 log.warning(f"Redis unavailable: {e}")
                 cls._client = None
+                cls._last_failure_ts = time.time()
         return cls._client
 
     @classmethod
     def reset(cls) -> None:
         """Force reconnect on next access (useful after Redis restart)."""
         cls._client = None
+        cls._last_failure_ts = time.time()
+
+    @classmethod
+    def reset_now(cls) -> None:
+        """Clear the cooldown immediately (e.g. ops confirms Redis is back)."""
+        cls._client = None
+        cls._last_failure_ts = 0.0
 
 
 # =============================================================================

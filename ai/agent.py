@@ -199,6 +199,14 @@ logging.basicConfig(
 log = logging.getLogger("Agent")
 
 # ─────────────────────────────────────────────────────────────────────────
+# GLOBAL CROSS-ENCODER LOCK
+# ─────────────────────────────────────────────────────────────────────────
+
+_RERANKER_LOCK    = threading.Lock()
+_RERANKER_TIMEOUT = 60
+
+
+# ─────────────────────────────────────────────────────────────────────────
 # CONFIG
 # ─────────────────────────────────────────────────────────────────────────
 
@@ -238,6 +246,17 @@ class AgentConfig:
     SYNTH_MAX_TOKENS: int     = 512
     SYNTH_TEMPERATURE: float  = 0.10
 
+    # structured output (citations / insights / recommended_papers / follow_ups)
+    # Provenance: raised 600 -> 900 and added JSON-mode + reasoning_effort as
+    # part of Workstream Zero (2026-07-24) — see Production Recovery &
+    # Implementation Specification. Root cause: prompt-only JSON compliance
+    # with no provider-side grammar constraint is inherently probabilistic;
+    # 600 tokens left no headroom for reasoning-model chain-of-thought on the
+    # 4-field extraction schema. Additive/opt-in change — does not touch the
+    # returned schema, citation format, or any public interface.
+    STRUCTURE_MAX_TOKENS: int   = 900
+    STRUCTURE_TEMPERATURE: float = 0.10
+
     SKIP_RERANKER: bool = os.environ.get("AGENT_SKIP_RERANKER", "0") == "1"
 
 
@@ -266,6 +285,11 @@ def _submit_background(fn, *args, **kwargs) -> Future | None:
     except Exception as exc:
         log.debug(f"Background task submit failed (non-fatal): {exc}")
         return None
+
+# ── Registry warmup flag (process-level) ─────────────────────────────────
+_registry_warmed    = False
+_registry_warm_lock = threading.Lock()
+
 
 # ─────────────────────────────────────────────────────────────────────────
 # DATA TYPES
@@ -482,6 +506,51 @@ def _get_memory(user_id: str | None) -> ConversationMemory:
             _MEMORY_STORE[key] = ConversationMemory()
 
         return _MEMORY_STORE[key]
+
+# ─────────────────────────────────────────────────────────────────────────
+# REGISTRY WARMUP
+# ─────────────────────────────────────────────────────────────────────────
+
+def _warmup_registry() -> float:
+    """
+    Loads ModelRegistry, reranker, and GraphAgent singleton in the MAIN thread
+    before workers start. Returns seconds taken (0.0 on subsequent calls).
+    """
+    global _registry_warmed
+    with _registry_warm_lock:
+        if _registry_warmed:
+            return 0.0
+        t0 = time.perf_counter()
+        log.info("Pre-warming ModelRegistry in main thread ...")
+        reg = get_registry()
+
+        def _bg_warm_reranker():
+            try:
+                with _RERANKER_LOCK:
+                    reg.get_reranker()
+                log.info("Reranker pre-warmed (background thread).")
+            except Exception as e:
+                log.warning(f"Reranker background warmup failed (non-fatal): {e}")
+
+        _submit_background(_bg_warm_reranker)
+        log.info("Reranker warmup dispatched to shared background executor (~6s).")
+
+        try:
+            _GraphAgent()
+            log.info("GraphAgent pre-warmed.")
+        except Exception as e:
+            log.warning(f"GraphAgent pre-warm failed (non-fatal): {e}")
+
+        elapsed = round(time.perf_counter() - t0, 2)
+        _registry_warmed = True
+        log.info(f"Registry + reranker warm in {elapsed}s")
+        return elapsed
+
+
+def _compute_timeout() -> int:
+    """Dynamic per-future timeout: longer on first (cold) run."""
+    return CFG.SUB_QUERY_TIMEOUT_WARM if _registry_warmed else CFG.SUB_QUERY_TIMEOUT_COLD
+
 
 # ─────────────────────────────────────────────────────────────────────────
 # MODULE 1 — QUERY ROUTER
@@ -1311,6 +1380,9 @@ def decompose_query(query: str) -> List[str]:
 # Agent cache + AIS cache are sufficient.
 
 
+from ai.graph_agent import GraphAgent as _GraphAgent
+
+
 def _normalise_shared_contexts(contexts) -> list | None:
     """
     Normalise shared_contexts to List[dict] expected by answer_pipeline_json.
@@ -1800,17 +1872,30 @@ def _generate_followups_only(query: str) -> List[str]:
         "RULES:\n"
         "- Questions should be specific and researchable\n"
         "- Keep them semantically related to the user's question\n"
-        "- Return ONLY a JSON array of strings, no preamble\n\n"
-        f'QUESTION: {query}\n\nJSON array:\n'
+        '- Return ONLY a JSON object: {"follow_ups": ["question 1", "question 2"]}\n'
+        "- No preamble, no markdown fences.\n\n"
+        f'QUESTION: {query}\n\nJSON:\n'
     )
     try:
-        raw = call_llm(prompt, max_tokens=200, temperature=0.15)
+        raw = call_llm(
+            prompt,
+            max_tokens=200,
+            temperature=0.15,
+            response_format={"type": "json_object"},
+            reasoning_effort="low",
+        )
         raw = raw.strip().lstrip("```json").lstrip("```").rstrip("```").strip()
         result = _json.loads(raw)
         if isinstance(result, list):
             return [str(q) for q in result[:3]]
-    except Exception:
-        pass
+        # json_object mode returns an object, not a bare array — accept
+        # {"follow_ups": [...]} or the first list-valued key as a fallback.
+        if isinstance(result, dict):
+            for v in result.values():
+                if isinstance(v, list):
+                    return [str(q) for q in v[:3]]
+    except Exception as exc:
+        log.warning("[_generate_followups_only] LLM/parse failed: %s", exc)
     return []
 
 
@@ -2048,7 +2133,13 @@ def structure_output(
             paper_block[:1000],
         )
 
-        raw = call_llm(prompt, max_tokens=600, temperature=0.10)
+        raw = call_llm(
+            prompt,
+            max_tokens=CFG.STRUCTURE_MAX_TOKENS,
+            temperature=CFG.STRUCTURE_TEMPERATURE,
+            response_format={"type": "json_object"},
+            reasoning_effort="low",
+        )
 
         # Strip markdown fences (```json ... ``` or ``` ... ```)
         raw = raw.strip()
@@ -2097,7 +2188,17 @@ def structure_output(
 
 
     except Exception as exc:
-        log.warning(f"[structure_output] LLM/parse failed: {exc} — using safe fallback")
+        # Provenance (2026-07-24, Workstream Zero): previously this branch
+        # logged only the exception, not the text that failed to parse —
+        # made the citations=0/insights=0 regression unprovable from logs
+        # alone. `raw` may be undefined if call_llm() itself raised.
+        _raw_for_log = locals().get("raw", "<no response received>")
+        log.warning(
+            "[structure_output] LLM/parse failed: %s — using safe fallback | "
+            "raw_response=%r",
+            exc,
+            _raw_for_log[:800] if isinstance(_raw_for_log, str) else _raw_for_log,
+        )
         structured = {
             "insights":           [],
             "recommended_papers": paper_data[:3],

@@ -1,0 +1,31 @@
+{
+  "name": "aethercv-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AetherCV — an autonomous, evidence-grounded research workspace for computer vision literature. Built by Anupam Kumar.",
+  "author": "Anupam Kumar",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "15.1.11",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "lucide-react": "0.469.0",
+    "clsx": "2.1.1"
+  },
+  "devDependencies": {
+    "typescript": "5.7.3",
+    "@types/node": "22.10.5",
+    "@types/react": "19.0.7",
+    "@types/react-dom": "19.0.3",
+    "tailwindcss": "3.4.17",
+    "postcss": "8.4.49",
+    "autoprefixer": "10.4.20",
+    "eslint": "9.18.0",
+    "eslint-config-next": "15.1.11"
+  }
+}
